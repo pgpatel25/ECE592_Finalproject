@@ -1,0 +1,71 @@
+{
+  "command": [
+    "/home/pgpatel/ECE592_Finalproject/reordering/dlb/dpdk/dpdk-stable-25.11.2/build/app/dpdk-test-eventdev",
+    "-l",
+    "0,1,2,3,5,6,7,8,9,10,4",
+    "--main-lcore",
+    "0",
+    "--no-pci",
+    "--file-prefix=eventbench_2537990",
+    "--vdev=dlb2_event",
+    "--no-huge",
+    "--",
+    "--test=perf_queue",
+    "--dev=0",
+    "--socket_id=0",
+    "--plcores=1",
+    "--wlcores=2,3,5,6,7,8,9,10",
+    "--stlist=p,p",
+    "--nb_pkts=312897152",
+    "--nb_flows=64",
+    "--pool_sz=16384",
+    "--prod_enq_burst_sz=1",
+    "--worker_deq_depth=1"
+  ],
+  "wall_seconds": 43.21461419900879,
+  "returncode": 0,
+  "timeout": false,
+  "load_before": "11.78 10.07 8.30 2/3053 2548290\n",
+  "load_after": "11.30 10.17 8.41 1/3052 2548531\n",
+  "power_error": null,
+  "package0_joules": 5447.54123,
+  "package1_joules": 4587.627172,
+  "package_combined_joules": 10035.168402,
+  "package_combined_watts": 232.21700778784634,
+  "perf": {
+    "cycles": {
+      "value": 1158256772494.0,
+      "raw": "1158256772494,,cycles,429917828331,100.00,,"
+    },
+    "instructions": {
+      "value": 1489016879312.0,
+      "raw": "1489016879312,,instructions,429917828331,100.00,1.29,insn per cycle"
+    },
+    "cache-misses": {
+      "value": 1033159.0,
+      "raw": "1033159,,cache-misses,429917828331,100.00,,"
+    },
+    "context-switches": {
+      "value": 2675.0,
+      "raw": "2675,,context-switches,429917828331,100.00,,"
+    },
+    "cpu-migrations": {
+      "value": 12.0,
+      "raw": "12,,cpu-migrations,429917828331,100.00,,"
+    }
+  },
+  "workers": 8,
+  "burst": 1,
+  "schedule": "p",
+  "mode": "throughput",
+  "backend": "dlb",
+  "path": "/home/pgpatel/ECE592_Finalproject/reordering/results/research-20261128-sweep/p-w8-b1-throughput/dlb-rep0-attempt2",
+  "primary": false,
+  "completed": 312897152,
+  "samples": 43,
+  "reported_mpps": 7.277,
+  "forward_latency_us": null,
+  "valid": true,
+  "wall_mpps": 7.240540215378734,
+  "package_nj_per_event": 32071.779298266032
+}

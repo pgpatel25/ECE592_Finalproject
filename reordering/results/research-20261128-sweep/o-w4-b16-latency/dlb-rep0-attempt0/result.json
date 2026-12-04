@@ -1,0 +1,72 @@
+{
+  "command": [
+    "/home/pgpatel/ECE592_Finalproject/reordering/dlb/dpdk/dpdk-stable-25.11.2/build/app/dpdk-test-eventdev",
+    "-l",
+    "0,1,2,3,5,6,4",
+    "--main-lcore",
+    "0",
+    "--no-pci",
+    "--file-prefix=eventbench_2537990",
+    "--vdev=dlb2_event",
+    "--no-huge",
+    "--",
+    "--test=perf_queue",
+    "--dev=0",
+    "--socket_id=0",
+    "--plcores=1",
+    "--wlcores=2,3,5,6",
+    "--stlist=o,o",
+    "--nb_pkts=68436512",
+    "--nb_flows=64",
+    "--pool_sz=16384",
+    "--prod_enq_burst_sz=16",
+    "--worker_deq_depth=16",
+    "--fwd_latency"
+  ],
+  "wall_seconds": 28.219610122032464,
+  "returncode": 0,
+  "timeout": false,
+  "load_before": "11.63 11.74 11.89 3/3171 2602460\n",
+  "load_after": "11.25 11.63 11.85 3/3171 2602661\n",
+  "power_error": null,
+  "package0_joules": 3301.834748,
+  "package1_joules": 3000.845955,
+  "package_combined_joules": 6302.680703,
+  "package_combined_watts": 223.34400354026087,
+  "perf": {
+    "cycles": {
+      "value": 382925696914.0,
+      "raw": "382925696914,,cycles,142133180046,100.00,,"
+    },
+    "instructions": {
+      "value": 527280597336.0,
+      "raw": "527280597336,,instructions,142133180046,100.00,1.38,insn per cycle"
+    },
+    "cache-misses": {
+      "value": 1902239.0,
+      "raw": "1902239,,cache-misses,142133180046,100.00,,"
+    },
+    "context-switches": {
+      "value": 960.0,
+      "raw": "960,,context-switches,142133180046,100.00,,"
+    },
+    "cpu-migrations": {
+      "value": 8.0,
+      "raw": "8,,cpu-migrations,142133180046,100.00,,"
+    }
+  },
+  "workers": 4,
+  "burst": 16,
+  "schedule": "o",
+  "mode": "latency",
+  "backend": "dlb",
+  "path": "/home/pgpatel/ECE592_Finalproject/reordering/results/research-20261128-sweep/o-w4-b16-latency/dlb-rep0-attempt0",
+  "primary": false,
+  "completed": 68436512,
+  "samples": 28,
+  "reported_mpps": 2.444,
+  "forward_latency_us": 2.029,
+  "valid": true,
+  "wall_mpps": 2.4251402377302225,
+  "package_nj_per_event": 92095.29414649303
+}

@@ -1,0 +1,74 @@
+{
+  "command": [
+    "/home/pgpatel/ECE592_Finalproject/reordering/dlb/dpdk/dpdk-stable-25.11.2/build/app/dpdk-test-eventdev",
+    "-l",
+    "0,1,2,3,5,6,7,8,9,10,11,12,13,14,15,16,17,18,4",
+    "--main-lcore",
+    "0",
+    "--no-pci",
+    "--file-prefix=eventbench_2537990",
+    "--vdev=event_sw0",
+    "-S",
+    "4",
+    "--no-huge",
+    "--",
+    "--test=perf_queue",
+    "--dev=0",
+    "--socket_id=0",
+    "--plcores=1",
+    "--wlcores=2,3,5,6,7,8,9,10,11,12,13,14,15,16,17,18",
+    "--stlist=o,o",
+    "--nb_pkts=149294144",
+    "--nb_flows=64",
+    "--pool_sz=16384",
+    "--prod_enq_burst_sz=1",
+    "--worker_deq_depth=1",
+    "--fwd_latency"
+  ],
+  "wall_seconds": 61.06618733378127,
+  "returncode": 0,
+  "timeout": false,
+  "load_before": "21.34 19.02 15.12 2/3304 2586674\n",
+  "load_after": "22.69 19.89 15.67 1/3297 2586956\n",
+  "power_error": null,
+  "package0_joules": 8150.887398,
+  "package1_joules": 6484.062564,
+  "package_combined_joules": 14634.949961999999,
+  "package_combined_watts": 239.65717528764193,
+  "perf": {
+    "cycles": {
+      "value": 3120294849685.0,
+      "raw": "3120294849685,,cycles,1158541407565,100.00,,"
+    },
+    "instructions": {
+      "value": 2077190683110.0,
+      "raw": "2077190683110,,instructions,1158541407565,100.00,0.67,insn per cycle"
+    },
+    "cache-misses": {
+      "value": 15816440.0,
+      "raw": "15816440,,cache-misses,1158541407565,100.00,,"
+    },
+    "context-switches": {
+      "value": 4227.0,
+      "raw": "4227,,context-switches,1158541407565,100.00,,"
+    },
+    "cpu-migrations": {
+      "value": 20.0,
+      "raw": "20,,cpu-migrations,1158541407565,100.00,,"
+    }
+  },
+  "workers": 16,
+  "burst": 1,
+  "schedule": "o",
+  "mode": "latency",
+  "backend": "software",
+  "path": "/home/pgpatel/ECE592_Finalproject/reordering/results/research-20261128-sweep/o-w16-b1-latency/software-rep0-attempt1",
+  "primary": false,
+  "completed": 149294144,
+  "samples": 61,
+  "reported_mpps": 2.447,
+  "forward_latency_us": 2.921,
+  "valid": true,
+  "wall_mpps": 2.4447922904368355,
+  "package_nj_per_event": 98027.62231584916
+}

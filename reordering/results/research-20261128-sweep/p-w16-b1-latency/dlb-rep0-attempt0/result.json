@@ -1,0 +1,72 @@
+{
+  "command": [
+    "/home/pgpatel/ECE592_Finalproject/reordering/dlb/dpdk/dpdk-stable-25.11.2/build/app/dpdk-test-eventdev",
+    "-l",
+    "0,1,2,3,5,6,7,8,9,10,11,12,13,14,15,16,17,18,4",
+    "--main-lcore",
+    "0",
+    "--no-pci",
+    "--file-prefix=eventbench_2537990",
+    "--vdev=dlb2_event",
+    "--no-huge",
+    "--",
+    "--test=perf_queue",
+    "--dev=0",
+    "--socket_id=0",
+    "--plcores=1",
+    "--wlcores=2,3,5,6,7,8,9,10,11,12,13,14,15,16,17,18",
+    "--stlist=p,p",
+    "--nb_pkts=74558560",
+    "--nb_flows=64",
+    "--pool_sz=16384",
+    "--prod_enq_burst_sz=1",
+    "--worker_deq_depth=1",
+    "--fwd_latency"
+  ],
+  "wall_seconds": 10.229113423731178,
+  "returncode": 0,
+  "timeout": false,
+  "load_before": "20.00 17.03 12.52 1/2985 2550219\n",
+  "load_after": "18.26 16.81 12.52 1/2985 2550271\n",
+  "power_error": null,
+  "package0_joules": 1401.666089,
+  "package1_joules": 1089.375508,
+  "package_combined_joules": 2491.0415970000004,
+  "package_combined_watts": 243.5246823269036,
+  "perf": {
+    "cycles": {
+      "value": 483140063479.0,
+      "raw": "483140063479,,cycles,179348366510,100.00,,"
+    },
+    "instructions": {
+      "value": 612235777825.0,
+      "raw": "612235777825,,instructions,179348366510,100.00,1.27,insn per cycle"
+    },
+    "cache-misses": {
+      "value": 603475.0,
+      "raw": "603475,,cache-misses,179348366510,100.00,,"
+    },
+    "context-switches": {
+      "value": 826.0,
+      "raw": "826,,context-switches,179348366510,100.00,,"
+    },
+    "cpu-migrations": {
+      "value": 20.0,
+      "raw": "20,,cpu-migrations,179348366510,100.00,,"
+    }
+  },
+  "workers": 16,
+  "burst": 1,
+  "schedule": "p",
+  "mode": "latency",
+  "backend": "dlb",
+  "path": "/home/pgpatel/ECE592_Finalproject/reordering/results/research-20261128-sweep/p-w16-b1-latency/dlb-rep0-attempt0",
+  "primary": false,
+  "completed": 74558560,
+  "samples": 10,
+  "reported_mpps": 7.456,
+  "forward_latency_us": 0.689,
+  "valid": true,
+  "wall_mpps": 7.288858468127531,
+  "package_nj_per_event": 33410.53793152658
+}

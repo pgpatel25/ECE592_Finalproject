@@ -1,0 +1,72 @@
+{
+  "command": [
+    "/home/pgpatel/ECE592_Finalproject/reordering/dlb/dpdk/dpdk-stable-25.11.2/build/app/dpdk-test-eventdev",
+    "-l",
+    "0,1,2,3,5,6,4",
+    "--main-lcore",
+    "0",
+    "--no-pci",
+    "--file-prefix=eventbench_2537990",
+    "--vdev=dlb2_event",
+    "--no-huge",
+    "--",
+    "--test=perf_queue",
+    "--dev=0",
+    "--socket_id=0",
+    "--plcores=1",
+    "--wlcores=2,3,5,6",
+    "--stlist=p,p",
+    "--nb_pkts=625876736",
+    "--nb_flows=64",
+    "--pool_sz=16384",
+    "--prod_enq_burst_sz=16",
+    "--worker_deq_depth=16",
+    "--fwd_latency"
+  ],
+  "wall_seconds": 20.218685877975076,
+  "returncode": 0,
+  "timeout": false,
+  "load_before": "9.00 8.12 8.56 2/3181 2559317\n",
+  "load_after": "8.50 8.06 8.53 3/3180 2559390\n",
+  "power_error": null,
+  "package0_joules": 2565.858177,
+  "package1_joules": 2148.604729,
+  "package_combined_joules": 4714.462906000001,
+  "package_combined_watts": 233.1735570972805,
+  "perf": {
+    "cycles": {
+      "value": 321725665224.0,
+      "raw": "321725665224,,cycles,119417396810,100.00,,"
+    },
+    "instructions": {
+      "value": 408994555032.0,
+      "raw": "408994555032,,instructions,119417396810,100.00,1.27,insn per cycle"
+    },
+    "cache-misses": {
+      "value": 4879146.0,
+      "raw": "4879146,,cache-misses,119417396810,100.00,,"
+    },
+    "context-switches": {
+      "value": 1216.0,
+      "raw": "1216,,context-switches,119417396810,100.00,,"
+    },
+    "cpu-migrations": {
+      "value": 8.0,
+      "raw": "8,,cpu-migrations,119417396810,100.00,,"
+    }
+  },
+  "workers": 4,
+  "burst": 16,
+  "schedule": "p",
+  "mode": "latency",
+  "backend": "dlb",
+  "path": "/home/pgpatel/ECE592_Finalproject/reordering/results/research-20261128-sweep/p-w4-b16-latency/dlb-rep0-attempt3",
+  "primary": false,
+  "completed": 625876736,
+  "samples": 20,
+  "reported_mpps": 31.294,
+  "forward_latency_us": 1.686,
+  "valid": true,
+  "wall_mpps": 30.95536177659249,
+  "package_nj_per_event": 7532.574123349427
+}

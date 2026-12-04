@@ -1,0 +1,73 @@
+{
+  "command": [
+    "/home/pgpatel/ECE592_Finalproject/reordering/dlb/dpdk/dpdk-stable-25.11.2/build/app/dpdk-test-eventdev",
+    "-l",
+    "0,1,2,3,5,6,4",
+    "--main-lcore",
+    "0",
+    "--no-pci",
+    "--file-prefix=eventbench_2537990",
+    "--vdev=event_sw0",
+    "-S",
+    "4",
+    "--no-huge",
+    "--",
+    "--test=perf_queue",
+    "--dev=0",
+    "--socket_id=0",
+    "--plcores=1",
+    "--wlcores=2,3,5,6",
+    "--stlist=p,p",
+    "--nb_pkts=136817984",
+    "--nb_flows=64",
+    "--pool_sz=16384",
+    "--prod_enq_burst_sz=1",
+    "--worker_deq_depth=1"
+  ],
+  "wall_seconds": 90.0828174748458,
+  "returncode": 0,
+  "timeout": false,
+  "load_before": "7.53 6.48 4.23 2/2970 2540705\n",
+  "load_after": "7.75 6.83 4.56 2/2968 2540846\n",
+  "power_error": null,
+  "package0_joules": 10661.366383,
+  "package1_joules": 9564.963062,
+  "package_combined_joules": 20226.329445000003,
+  "package_combined_watts": 224.53038228569935,
+  "perf": {
+    "cycles": {
+      "value": 1694383898302.0,
+      "raw": "1694383898302,,cycles,628915349817,100.00,,"
+    },
+    "instructions": {
+      "value": 990821324757.0,
+      "raw": "990821324757,,instructions,628915349817,100.00,0.58,insn per cycle"
+    },
+    "cache-misses": {
+      "value": 4880834.0,
+      "raw": "4880834,,cache-misses,628915349817,100.00,,"
+    },
+    "context-switches": {
+      "value": 5633.0,
+      "raw": "5633,,context-switches,628915349817,100.00,,"
+    },
+    "cpu-migrations": {
+      "value": 8.0,
+      "raw": "8,,cpu-migrations,628915349817,100.00,,"
+    }
+  },
+  "workers": 4,
+  "burst": 1,
+  "schedule": "p",
+  "mode": "throughput",
+  "backend": "software",
+  "path": "/home/pgpatel/ECE592_Finalproject/reordering/results/research-20261128-sweep/p-w4-b1-throughput/software-rep1-attempt0",
+  "primary": true,
+  "completed": 136817984,
+  "samples": 90,
+  "reported_mpps": 1.52,
+  "forward_latency_us": null,
+  "valid": true,
+  "wall_mpps": 1.518802229273127,
+  "package_nj_per_event": 147833.85088469074
+}

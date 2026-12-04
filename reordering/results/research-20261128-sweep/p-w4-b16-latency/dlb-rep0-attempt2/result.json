@@ -1,0 +1,72 @@
+{
+  "command": [
+    "/home/pgpatel/ECE592_Finalproject/reordering/dlb/dpdk/dpdk-stable-25.11.2/build/app/dpdk-test-eventdev",
+    "-l",
+    "0,1,2,3,5,6,4",
+    "--main-lcore",
+    "0",
+    "--no-pci",
+    "--file-prefix=eventbench_2537990",
+    "--vdev=dlb2_event",
+    "--no-huge",
+    "--",
+    "--test=perf_queue",
+    "--dev=0",
+    "--socket_id=0",
+    "--plcores=1",
+    "--wlcores=2,3,5,6",
+    "--stlist=p,p",
+    "--nb_pkts=312938368",
+    "--nb_flows=64",
+    "--pool_sz=16384",
+    "--prod_enq_burst_sz=16",
+    "--worker_deq_depth=16",
+    "--fwd_latency"
+  ],
+  "wall_seconds": 10.17502245400101,
+  "returncode": 0,
+  "timeout": false,
+  "load_before": "7.56 7.70 8.48 2/3174 2558703\n",
+  "load_after": "7.32 7.64 8.45 2/3165 2558727\n",
+  "power_error": null,
+  "package0_joules": 1247.811015,
+  "package1_joules": 1080.408612,
+  "package_combined_joules": 2328.219627,
+  "package_combined_watts": 228.8171488097798,
+  "perf": {
+    "cycles": {
+      "value": 160776035125.0,
+      "raw": "160776035125,,cycles,59676649360,100.00,,"
+    },
+    "instructions": {
+      "value": 205169702258.0,
+      "raw": "205169702258,,instructions,59676649360,100.00,1.28,insn per cycle"
+    },
+    "cache-misses": {
+      "value": 661708.0,
+      "raw": "661708,,cache-misses,59676649360,100.00,,"
+    },
+    "context-switches": {
+      "value": 662.0,
+      "raw": "662,,context-switches,59676649360,100.00,,"
+    },
+    "cpu-migrations": {
+      "value": 8.0,
+      "raw": "8,,cpu-migrations,59676649360,100.00,,"
+    }
+  },
+  "workers": 4,
+  "burst": 16,
+  "schedule": "p",
+  "mode": "latency",
+  "backend": "dlb",
+  "path": "/home/pgpatel/ECE592_Finalproject/reordering/results/research-20261128-sweep/p-w4-b16-latency/dlb-rep0-attempt2",
+  "primary": false,
+  "completed": 312938368,
+  "samples": 10,
+  "reported_mpps": 31.294,
+  "forward_latency_us": 1.695,
+  "valid": true,
+  "wall_mpps": 30.755545691886585,
+  "package_nj_per_event": 7439.866328567292
+}

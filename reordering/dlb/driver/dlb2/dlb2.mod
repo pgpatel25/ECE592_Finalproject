@@ -1,0 +1,14 @@
+./dlb2_main.o
+./dlb2_file.o
+./dlb2_ioctl.o
+./base/dlb2_resource.o
+./base/dlb2_migration.o
+./dlb2_pf_ops.o
+./dlb2_intr.o
+./dlb2_dp.o
+./dlb2_sriov.o
+./dlb2_vf_ops.o
+./dlb2_vdcm.o
+./dlb2_perf.o
+./dlb2_vdcm_lm.o
+./dlb2_sdev.o

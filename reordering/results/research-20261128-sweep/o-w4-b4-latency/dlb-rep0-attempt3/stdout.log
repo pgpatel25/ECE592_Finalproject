@@ -1,0 +1,14 @@
+EAL: Detected CPU lcores: 111
+EAL: Detected NUMA nodes: 2
+EAL: Detected static linkage of DPDK
+EAL: Cannot create lock on '/run/user/393440/dpdk/eventbench_2537990/config'. Is another primary process running?
+EAL: Cannot init config
+EAL: PANIC in main():
+invalid EAL arguments
+0: /home/pgpatel/ECE592_Finalproject/reordering/dlb/dpdk/dpdk-stable-25.11.2/build/app/dpdk-test-eventdev (rte_dump_stack+0x2b) [a652fb]
+1: /home/pgpatel/ECE592_Finalproject/reordering/dlb/dpdk/dpdk-stable-25.11.2/build/app/dpdk-test-eventdev (__rte_panic+0xc5) [541224]
+2: /home/pgpatel/ECE592_Finalproject/reordering/dlb/dpdk/dpdk-stable-25.11.2/build/app/dpdk-test-eventdev (400000+0x11976c) [51976c]
+3: /lib64/libc.so.6 (7fddac200000+0x2a610) [7fddac22a610]
+4: /lib64/libc.so.6 (__libc_start_main+0x80) [7fddac22a6c0]
+5: /home/pgpatel/ECE592_Finalproject/reordering/dlb/dpdk/dpdk-stable-25.11.2/build/app/dpdk-test-eventdev (_start+0x25) [82ad75]
+/home/pgpatel/ECE592_Finalproject/reordering/dlb/dpdk/dpdk-stable-25.11.2/build/app/dpdk-test-eventdev: Aborted

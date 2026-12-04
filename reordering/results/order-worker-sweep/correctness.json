@@ -1,0 +1,51 @@
+[
+  {
+    "backend": "software",
+    "mode": "correctness",
+    "repetition": 0,
+    "command": [
+      "/home/pgpatel/ECE592_Finalproject/reordering/dlb/dpdk/dpdk-stable-25.11.2/build/app/dpdk-test-eventdev",
+      "-l",
+      "0,1,2,4",
+      "--main-lcore",
+      "0",
+      "--no-pci",
+      "--file-prefix=eventbench_2509171",
+      "--vdev=event_sw0",
+      "-S",
+      "4",
+      "--no-huge",
+      "--",
+      "--test=order_queue",
+      "--dev=0",
+      "--socket_id=0",
+      "--plcores=1",
+      "--wlcores=2",
+      "--stlist=o,o",
+      "--nb_pkts=1000000",
+      "--nb_flows=1024",
+      "--pool_sz=16384",
+      "--prod_enq_burst_sz=1",
+      "--worker_deq_depth=1"
+    ],
+    "log": "results/order-worker-sweep/correctness-w1/correctness-software-0.log",
+    "wall_seconds": 2.1054469919763505,
+    "returncode": 0,
+    "completed": 1000000,
+    "samples": 0,
+    "reported_mpps": null,
+    "forward_latency_us": null,
+    "package_joules": {
+      "package-0": 253.029443,
+      "package-1": 224.092932
+    },
+    "job_package_joules": 477.122375,
+    "power_error": null,
+    "job_package_watts": 226.6133399787627,
+    "job_package_nj_per_event": 477122.375,
+    "job_events_per_second": 474958.5260568899,
+    "workers": 1,
+    "passed": true,
+    "count_basis": "order_queue Success after outstanding count reaches zero"
+  }
+]

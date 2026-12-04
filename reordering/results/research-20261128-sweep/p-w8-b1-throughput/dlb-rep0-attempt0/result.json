@@ -1,0 +1,71 @@
+{
+  "command": [
+    "/home/pgpatel/ECE592_Finalproject/reordering/dlb/dpdk/dpdk-stable-25.11.2/build/app/dpdk-test-eventdev",
+    "-l",
+    "0,1,2,3,5,6,7,8,9,10,4",
+    "--main-lcore",
+    "0",
+    "--no-pci",
+    "--file-prefix=eventbench_2537990",
+    "--vdev=dlb2_event",
+    "--no-huge",
+    "--",
+    "--test=perf_queue",
+    "--dev=0",
+    "--socket_id=0",
+    "--plcores=1",
+    "--wlcores=2,3,5,6,7,8,9,10",
+    "--stlist=p,p",
+    "--nb_pkts=78224288",
+    "--nb_flows=64",
+    "--pool_sz=16384",
+    "--prod_enq_burst_sz=1",
+    "--worker_deq_depth=1"
+  ],
+  "wall_seconds": 11.183466870337725,
+  "returncode": 0,
+  "timeout": false,
+  "load_before": "9.08 7.93 7.26 1/3051 2547576\n",
+  "load_after": "9.45 8.05 7.31 1/3055 2547651\n",
+  "power_error": null,
+  "package0_joules": 1413.476423,
+  "package1_joules": 1184.115743,
+  "package_combined_joules": 2597.5921660000004,
+  "package_combined_watts": 232.2707436000619,
+  "perf": {
+    "cycles": {
+      "value": 295596852804.0,
+      "raw": "295596852804,,cycles,109718701294,100.00,,"
+    },
+    "instructions": {
+      "value": 380220804736.0,
+      "raw": "380220804736,,instructions,109718701294,100.00,1.29,insn per cycle"
+    },
+    "cache-misses": {
+      "value": 513052.0,
+      "raw": "513052,,cache-misses,109718701294,100.00,,"
+    },
+    "context-switches": {
+      "value": 710.0,
+      "raw": "710,,context-switches,109718701294,100.00,,"
+    },
+    "cpu-migrations": {
+      "value": 12.0,
+      "raw": "12,,cpu-migrations,109718701294,100.00,,"
+    }
+  },
+  "workers": 8,
+  "burst": 1,
+  "schedule": "p",
+  "mode": "throughput",
+  "backend": "dlb",
+  "path": "/home/pgpatel/ECE592_Finalproject/reordering/results/research-20261128-sweep/p-w8-b1-throughput/dlb-rep0-attempt0",
+  "primary": false,
+  "completed": 78224288,
+  "samples": 11,
+  "reported_mpps": 7.111,
+  "forward_latency_us": null,
+  "valid": true,
+  "wall_mpps": 6.994636717481306,
+  "package_nj_per_event": 33206.97742880064
+}

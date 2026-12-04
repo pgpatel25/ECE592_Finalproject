@@ -1,0 +1,74 @@
+{
+  "command": [
+    "/home/pgpatel/ECE592_Finalproject/reordering/dlb/dpdk/dpdk-stable-25.11.2/build/app/dpdk-test-eventdev",
+    "-l",
+    "0,1,2,3,5,6,7,8,9,10,11,12,13,14,15,16,17,18,4",
+    "--main-lcore",
+    "0",
+    "--no-pci",
+    "--file-prefix=eventbench_2537990",
+    "--vdev=event_sw0",
+    "-S",
+    "4",
+    "--no-huge",
+    "--",
+    "--test=perf_queue",
+    "--dev=0",
+    "--socket_id=0",
+    "--plcores=1",
+    "--wlcores=2,3,5,6,7,8,9,10,11,12,13,14,15,16,17,18",
+    "--stlist=o,o",
+    "--nb_pkts=74647072",
+    "--nb_flows=64",
+    "--pool_sz=16384",
+    "--prod_enq_burst_sz=1",
+    "--worker_deq_depth=1",
+    "--fwd_latency"
+  ],
+  "wall_seconds": 31.10444249585271,
+  "returncode": 0,
+  "timeout": false,
+  "load_before": "21.34 18.68 14.84 2/3300 2586500\n",
+  "load_after": "21.40 18.95 15.06 3/3300 2586626\n",
+  "power_error": null,
+  "package0_joules": 4160.975309,
+  "package1_joules": 3289.833436,
+  "package_combined_joules": 7450.808745,
+  "package_combined_watts": 239.54162644109275,
+  "perf": {
+    "cycles": {
+      "value": 1585294363305.0,
+      "raw": "1585294363305,,cycles,588496038511,100.00,,"
+    },
+    "instructions": {
+      "value": 1076694711993.0,
+      "raw": "1076694711993,,instructions,588496038511,100.00,0.68,insn per cycle"
+    },
+    "cache-misses": {
+      "value": 7470882.0,
+      "raw": "7470882,,cache-misses,588496038511,100.00,,"
+    },
+    "context-switches": {
+      "value": 2231.0,
+      "raw": "2231,,context-switches,588496038511,100.00,,"
+    },
+    "cpu-migrations": {
+      "value": 20.0,
+      "raw": "20,,cpu-migrations,588496038511,100.00,,"
+    }
+  },
+  "workers": 16,
+  "burst": 1,
+  "schedule": "o",
+  "mode": "latency",
+  "backend": "software",
+  "path": "/home/pgpatel/ECE592_Finalproject/reordering/results/research-20261128-sweep/o-w16-b1-latency/software-rep0-attempt0",
+  "primary": false,
+  "completed": 74647072,
+  "samples": 31,
+  "reported_mpps": 2.408,
+  "forward_latency_us": 2.977,
+  "valid": true,
+  "wall_mpps": 2.3998845827232884,
+  "package_nj_per_event": 99813.81111639584
+}

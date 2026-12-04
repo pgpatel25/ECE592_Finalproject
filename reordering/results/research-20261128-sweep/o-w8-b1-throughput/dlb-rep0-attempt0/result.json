@@ -1,0 +1,71 @@
+{
+  "command": [
+    "/home/pgpatel/ECE592_Finalproject/reordering/dlb/dpdk/dpdk-stable-25.11.2/build/app/dpdk-test-eventdev",
+    "-l",
+    "0,1,2,3,5,6,7,8,9,10,4",
+    "--main-lcore",
+    "0",
+    "--no-pci",
+    "--file-prefix=eventbench_2537990",
+    "--vdev=dlb2_event",
+    "--no-huge",
+    "--",
+    "--test=perf_queue",
+    "--dev=0",
+    "--socket_id=0",
+    "--plcores=1",
+    "--wlcores=2,3,5,6,7,8,9,10",
+    "--stlist=o,o",
+    "--nb_pkts=78220384",
+    "--nb_flows=64",
+    "--pool_sz=16384",
+    "--prod_enq_burst_sz=1",
+    "--worker_deq_depth=1"
+  ],
+  "wall_seconds": 11.179126825649291,
+  "returncode": 0,
+  "timeout": false,
+  "load_before": "11.41 10.46 10.09 1/3286 2579108\n",
+  "load_after": "11.73 10.56 10.13 1/3287 2579174\n",
+  "power_error": null,
+  "package0_joules": 1407.248472,
+  "package1_joules": 1185.063068,
+  "package_combined_joules": 2592.3115399999997,
+  "package_combined_watts": 231.88855269556677,
+  "perf": {
+    "cycles": {
+      "value": 295517680267.0,
+      "raw": "295517680267,,cycles,109690719932,100.00,,"
+    },
+    "instructions": {
+      "value": 383327589235.0,
+      "raw": "383327589235,,instructions,109690719932,100.00,1.30,insn per cycle"
+    },
+    "cache-misses": {
+      "value": 532363.0,
+      "raw": "532363,,cache-misses,109690719932,100.00,,"
+    },
+    "context-switches": {
+      "value": 748.0,
+      "raw": "748,,context-switches,109690719932,100.00,,"
+    },
+    "cpu-migrations": {
+      "value": 12.0,
+      "raw": "12,,cpu-migrations,109690719932,100.00,,"
+    }
+  },
+  "workers": 8,
+  "burst": 1,
+  "schedule": "o",
+  "mode": "throughput",
+  "backend": "dlb",
+  "path": "/home/pgpatel/ECE592_Finalproject/reordering/results/research-20261128-sweep/o-w8-b1-throughput/dlb-rep0-attempt0",
+  "primary": false,
+  "completed": 78220384,
+  "samples": 11,
+  "reported_mpps": 7.111,
+  "forward_latency_us": null,
+  "valid": true,
+  "wall_mpps": 6.997003005684829,
+  "package_nj_per_event": 33141.12520848785
+}

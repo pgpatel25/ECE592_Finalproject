@@ -1,0 +1,37 @@
+EAL: Detected CPU lcores: 111
+EAL: Detected NUMA nodes: 2
+EAL: Detected static linkage of DPDK
+EAL: Multi-process socket /run/user/393440/dpdk/eventbench_2537990/mp_socket
+EAL: Selected IOVA mode 'VA'
+EAL: VFIO support initialized
+EAL: Initialising DLB2 dlb2_event on NUMA node 0	driver               : dlb2_event
+	test                 : perf_queue
+	dev                  : 0
+	verbose_level        : 1
+	socket_id            : 0
+	pool_sz              : 16384
+	main lcore           : 0
+	nb_pkts              : 1251642368
+	nb_timers            : 100000000
+	available lcores     : {0 1 2 3 4 5 6 }
+	nb_flows             : 64
+	worker deq depth     : 16
+	fwd_latency          : false
+	nb_prod_lcores       : 1
+	producer lcores      : {1 }
+	nb_worker_lcores     : 4
+	worker lcores        : {2 3 5 6 }
+	nb_stages            : 2
+	nb_evdev_ports       : 5
+	nb_evdev_queues      : 2
+	queue_priority       : false
+	sched_type_list      : {P P }
+	prod_type            : Synthetic producer lcores
+	prod_enq_burst_sz    : 16
+[32m39.026 mpps avg 39.026 mpps[0m[32m38.995 mpps avg 39.011 mpps[0m[32m39.002 mpps avg 39.008 mpps[0m[32m38.936 mpps avg 38.990 mpps[0m[32m38.921 mpps avg 38.976 mpps[0m[32m38.992 mpps avg 38.979 mpps[0m[32m39.064 mpps avg 38.991 mpps[0m[32m39.098 mpps avg 39.004 mpps[0m[32m39.114 mpps avg 39.017 mpps[0m[32m39.076 mpps avg 39.023 mpps[0m[32m39.078 mpps avg 39.028 mpps[0m[32m39.106 mpps avg 39.034 mpps[0m[32m39.101 mpps avg 39.039 mpps[0m[32m39.146 mpps avg 39.047 mpps[0m[32m39.149 mpps avg 39.054 mpps[0m[32m39.068 mpps avg 39.055 mpps[0m[32m39.099 mpps avg 39.057 mpps[0m[32m39.084 mpps avg 39.059 mpps[0m[32m39.060 mpps avg 39.059 mpps[0m[32m39.082 mpps avg 39.060 mpps[0m[32m39.103 mpps avg 39.062 mpps[0m[32m39.092 mpps avg 39.063 mpps[0m[32m39.084 mpps avg 39.064 mpps[0m[32m39.092 mpps avg 39.065 mpps[0m[32m39.090 mpps avg 39.066 mpps[0m[32m39.084 mpps avg 39.067 mpps[0m[32m39.124 mpps avg 39.069 mpps[0m[32m39.102 mpps avg 39.070 mpps[0m[32m39.056 mpps avg 39.070 mpps[0m[32m39.115 mpps avg 39.071 mpps[0m[32m39.008 mpps avg 39.069 mpps[0m[32m39.036 mpps avg 39.068 mpps[0m[32m1.459 mpps avg 37.929 mpps[0m
+Packet distribution across worker cores :
+Worker 0 packets: [32m12ad33bb [0mpercentage:[32m 25.03[0m
+Worker 1 packets: [32m129fd117 [0mpercentage:[32m 24.96[0m
+Worker 2 packets: [32m12ac7158 [0mpercentage:[32m 25.03[0m
+Worker 3 packets: [32m12a115d6 [0mpercentage:[32m 24.97[0m
+Result: [32mSuccess[0m

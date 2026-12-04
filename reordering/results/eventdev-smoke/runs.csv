@@ -1,0 +1,5 @@
+backend,mode,repetition,log,wall_seconds,returncode,completed,samples,reported_mpps,forward_latency_us,power_error,job_package_watts,job_package_nj_per_event,job_events_per_second
+software,latency,0,results/eventdev-smoke/latency-software-0.log,9.119164853356779,0,10000000,9,1.111,0.873,,226.10186712887707,206186.02,1096591.6463632067
+dlb,latency,0,results/eventdev-smoke/latency-dlb-0.log,6.2123468508943915,0,10000000,6,1.667,26.424,,222.75739301336137,138384.61889999997,1609697.6295778302
+software,throughput,0,results/eventdev-smoke/throughput-software-0.log,12.027365177869797,0,10000000,12,0.833,,,223.7857996489892,269155.35339999996,831437.2975387723
+dlb,throughput,0,results/eventdev-smoke/throughput-dlb-0.log,6.214920753613114,0,10000000,6,1.667,,,223.50440706624508,138906.2178,1609030.9750428253

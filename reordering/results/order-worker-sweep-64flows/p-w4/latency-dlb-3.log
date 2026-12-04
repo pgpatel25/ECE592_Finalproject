@@ -1,0 +1,38 @@
+EAL: Detected CPU lcores: 111
+EAL: Detected NUMA nodes: 2
+EAL: Detected static linkage of DPDK
+EAL: Multi-process socket /run/user/393440/dpdk/eventbench_2509478/mp_socket
+EAL: Selected IOVA mode 'VA'
+EAL: VFIO support initialized
+EAL: Initialising DLB2 dlb2_event on NUMA node 0[33menabled queue priority for latency measurement[0m
+	driver               : dlb2_event
+	test                 : perf_queue
+	dev                  : 0
+	verbose_level        : 1
+	socket_id            : 0
+	pool_sz              : 16384
+	main lcore           : 0
+	nb_pkts              : 32000000
+	nb_timers            : 100000000
+	available lcores     : {0 1 2 3 4 5 6 }
+	nb_flows             : 64
+	worker deq depth     : 1
+	fwd_latency          : true
+	nb_prod_lcores       : 1
+	producer lcores      : {1 }
+	nb_worker_lcores     : 4
+	worker lcores        : {2 3 5 6 }
+	nb_stages            : 2
+	nb_evdev_ports       : 5
+	nb_evdev_queues      : 2
+	queue_priority       : true
+	sched_type_list      : {P P }
+	prod_type            : Synthetic producer lcores
+	prod_enq_burst_sz    : 1
+[32m3.457 mpps avg 3.457 mpps [avg fwd latency 81.918 us] [0m[32m3.456 mpps avg 3.456 mpps [avg fwd latency 148.714 us] [0m[32m3.455 mpps avg 3.456 mpps [avg fwd latency 282.947 us] [0m[32m3.453 mpps avg 3.455 mpps [avg fwd latency 461.876 us] [0m[32m3.452 mpps avg 3.455 mpps [avg fwd latency 721.960 us] [0m[32m3.453 mpps avg 3.454 mpps [avg fwd latency 970.206 us] [0m[32m3.455 mpps avg 3.454 mpps [avg fwd latency 1148.713 us] [0m[32m3.457 mpps avg 3.455 mpps [avg fwd latency 1283.399 us] [0m[32m3.453 mpps avg 3.454 mpps [avg fwd latency 1387.550 us] [0m[32m0.910 mpps avg 3.200 mpps [avg fwd latency 1411.385 us] [0m
+Packet distribution across worker cores :
+Worker 0 packets: [32m7ad89a [0mpercentage:[32m 25.16[0m
+Worker 1 packets: [32m796594 [0mpercentage:[32m 24.86[0m
+Worker 2 packets: [32m7a01bc [0mpercentage:[32m 24.99[0m
+Worker 3 packets: [32m7a0816 [0mpercentage:[32m 24.99[0m
+Result: [32mSuccess[0m

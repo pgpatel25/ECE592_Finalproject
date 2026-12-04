@@ -1,0 +1,72 @@
+{
+  "command": [
+    "/home/pgpatel/ECE592_Finalproject/reordering/dlb/dpdk/dpdk-stable-25.11.2/build/app/dpdk-test-eventdev",
+    "-l",
+    "0,1,2,3,5,6,4",
+    "--main-lcore",
+    "0",
+    "--no-pci",
+    "--file-prefix=eventbench_2537990",
+    "--vdev=dlb2_event",
+    "--no-huge",
+    "--",
+    "--test=perf_queue",
+    "--dev=0",
+    "--socket_id=0",
+    "--plcores=1",
+    "--wlcores=2,3,5,6",
+    "--stlist=p,p",
+    "--nb_pkts=136730112",
+    "--nb_flows=64",
+    "--pool_sz=16384",
+    "--prod_enq_burst_sz=1",
+    "--worker_deq_depth=1",
+    "--fwd_latency"
+  ],
+  "wall_seconds": 41.20091732265428,
+  "returncode": 0,
+  "timeout": false,
+  "load_before": "7.95 7.63 6.42 2/2973 2543570\n",
+  "load_after": "7.25 7.48 6.43 2/2976 2543830\n",
+  "power_error": null,
+  "package0_joules": 4889.743891,
+  "package1_joules": 4366.229362,
+  "package_combined_joules": 9255.973253,
+  "package_combined_watts": 224.65454301694913,
+  "perf": {
+    "cycles": {
+      "value": 660551543677.0,
+      "raw": "660551543677,,cycles,245181879309,100.00,,"
+    },
+    "instructions": {
+      "value": 810759109978.0,
+      "raw": "810759109978,,instructions,245181879309,100.00,1.23,insn per cycle"
+    },
+    "cache-misses": {
+      "value": 1804518.0,
+      "raw": "1804518,,cache-misses,245181879309,100.00,,"
+    },
+    "context-switches": {
+      "value": 2660.0,
+      "raw": "2660,,context-switches,245181879309,100.00,,"
+    },
+    "cpu-migrations": {
+      "value": 8.0,
+      "raw": "8,,cpu-migrations,245181879309,100.00,,"
+    }
+  },
+  "workers": 4,
+  "burst": 1,
+  "schedule": "p",
+  "mode": "latency",
+  "backend": "dlb",
+  "path": "/home/pgpatel/ECE592_Finalproject/reordering/results/research-20261128-sweep/p-w4-b1-latency/dlb-rep0-attempt1",
+  "primary": true,
+  "completed": 136730112,
+  "samples": 41,
+  "reported_mpps": 3.335,
+  "forward_latency_us": 1552.865,
+  "valid": true,
+  "wall_mpps": 3.3186181494269573,
+  "package_nj_per_event": 67695.20713184233
+}

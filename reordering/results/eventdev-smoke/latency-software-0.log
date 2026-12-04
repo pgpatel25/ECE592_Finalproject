@@ -1,0 +1,36 @@
+EAL: Detected CPU lcores: 111
+EAL: Detected NUMA nodes: 2
+EAL: Detected static linkage of DPDK
+EAL: Multi-process socket /run/user/393440/dpdk/eventbench_2507048/mp_socket
+EAL: Selected IOVA mode 'VA'
+EAL: VFIO support initialized
+[33menabled queue priority for latency measurement[0m
+	driver               : event_sw
+	test                 : perf_queue
+	dev                  : 0
+	verbose_level        : 1
+	socket_id            : 0
+	pool_sz              : 16384
+	main lcore           : 0
+	nb_pkts              : 10000000
+	nb_timers            : 100000000
+	available lcores     : {0 1 2 3 }
+	nb_flows             : 1024
+	worker deq depth     : 1
+	fwd_latency          : true
+	nb_prod_lcores       : 1
+	producer lcores      : {1 }
+	nb_worker_lcores     : 2
+	worker lcores        : {2 3 }
+	nb_stages            : 2
+	nb_evdev_ports       : 3
+	nb_evdev_queues      : 2
+	queue_priority       : true
+	sched_type_list      : {A A }
+	prod_type            : Synthetic producer lcores
+	prod_enq_burst_sz    : 1
+[32m1.164 mpps avg 1.164 mpps [avg fwd latency 0.911 us] [0m[32m1.070 mpps avg 1.117 mpps [avg fwd latency 0.961 us] [0m[32m1.184 mpps avg 1.139 mpps [avg fwd latency 0.923 us] [0m[32m1.116 mpps avg 1.133 mpps [avg fwd latency 0.928 us] [0m[32m1.194 mpps avg 1.146 mpps [avg fwd latency 0.908 us] [0m[32m1.187 mpps avg 1.153 mpps [avg fwd latency 0.890 us] [0m[32m1.043 mpps avg 1.137 mpps [avg fwd latency 0.894 us] [0m[32m1.235 mpps avg 1.149 mpps [avg fwd latency 0.877 us] [0m[32m0.807 mpps avg 1.111 mpps [avg fwd latency 0.873 us] [0m
+Packet distribution across worker cores :
+Worker 0 packets: [32m4c4b61 [0mpercentage:[32m 50.00[0m
+Worker 1 packets: [32m4c4b1f [0mpercentage:[32m 50.00[0m
+Result: [32mSuccess[0m

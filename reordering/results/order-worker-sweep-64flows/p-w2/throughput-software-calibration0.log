@@ -1,0 +1,35 @@
+EAL: Detected CPU lcores: 111
+EAL: Detected NUMA nodes: 2
+EAL: Detected static linkage of DPDK
+EAL: Multi-process socket /run/user/393440/dpdk/eventbench_2509478/mp_socket
+EAL: Selected IOVA mode 'VA'
+EAL: VFIO support initialized
+	driver               : event_sw
+	test                 : perf_queue
+	dev                  : 0
+	verbose_level        : 1
+	socket_id            : 0
+	pool_sz              : 16384
+	main lcore           : 0
+	nb_pkts              : 16000000
+	nb_timers            : 100000000
+	available lcores     : {0 1 2 3 }
+	nb_flows             : 64
+	worker deq depth     : 1
+	fwd_latency          : false
+	nb_prod_lcores       : 1
+	producer lcores      : {1 }
+	nb_worker_lcores     : 2
+	worker lcores        : {2 3 }
+	nb_stages            : 2
+	nb_evdev_ports       : 3
+	nb_evdev_queues      : 2
+	queue_priority       : false
+	sched_type_list      : {P P }
+	prod_type            : Synthetic producer lcores
+	prod_enq_burst_sz    : 1
+[32m1.042 mpps avg 1.042 mpps[0m[32m1.042 mpps avg 1.042 mpps[0m[32m1.010 mpps avg 1.031 mpps[0m[32m1.007 mpps avg 1.025 mpps[0m[32m1.007 mpps avg 1.021 mpps[0m[32m1.006 mpps avg 1.019 mpps[0m[32m1.008 mpps avg 1.017 mpps[0m[32m1.005 mpps avg 1.016 mpps[0m[32m1.006 mpps avg 1.015 mpps[0m[32m1.006 mpps avg 1.014 mpps[0m[32m1.007 mpps avg 1.013 mpps[0m[32m1.008 mpps avg 1.013 mpps[0m[32m1.005 mpps avg 1.012 mpps[0m[32m1.008 mpps avg 1.012 mpps[0m[32m0.998 mpps avg 1.011 mpps[0m[32m0.837 mpps avg 1.000 mpps[0m
+Packet distribution across worker cores :
+Worker 0 packets: [32m7a223d [0mpercentage:[32m 50.03[0m
+Worker 1 packets: [32m7a01c3 [0mpercentage:[32m 49.97[0m
+Result: [32mSuccess[0m

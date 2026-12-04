@@ -1,0 +1,74 @@
+{
+  "command": [
+    "/home/pgpatel/ECE592_Finalproject/reordering/dlb/dpdk/dpdk-stable-25.11.2/build/app/dpdk-test-eventdev",
+    "-l",
+    "0,1,2,3,5,6,4",
+    "--main-lcore",
+    "0",
+    "--no-pci",
+    "--file-prefix=eventbench_2537990",
+    "--vdev=event_sw0",
+    "-S",
+    "4",
+    "--no-huge",
+    "--",
+    "--test=perf_queue",
+    "--dev=0",
+    "--socket_id=0",
+    "--plcores=1",
+    "--wlcores=2,3,5,6",
+    "--stlist=p,p",
+    "--nb_pkts=78234592",
+    "--nb_flows=64",
+    "--pool_sz=16384",
+    "--prod_enq_burst_sz=16",
+    "--worker_deq_depth=16",
+    "--fwd_latency"
+  ],
+  "wall_seconds": 9.0729138571769,
+  "returncode": 0,
+  "timeout": false,
+  "load_before": "7.42 7.70 8.54 2/3161 2558531\n",
+  "load_after": "7.44 7.69 8.53 2/3164 2558558\n",
+  "power_error": null,
+  "package0_joules": 1084.776398,
+  "package1_joules": 966.771085,
+  "package_combined_joules": 2051.547483,
+  "package_combined_watts": 226.11781785817075,
+  "perf": {
+    "cycles": {
+      "value": 169736986002.0,
+      "raw": "169736986002,,cycles,63002501804,100.00,,"
+    },
+    "instructions": {
+      "value": 175440615242.0,
+      "raw": "175440615242,,instructions,63002501804,100.00,1.03,insn per cycle"
+    },
+    "cache-misses": {
+      "value": 621000.0,
+      "raw": "621000,,cache-misses,63002501804,100.00,,"
+    },
+    "context-switches": {
+      "value": 589.0,
+      "raw": "589,,context-switches,63002501804,100.00,,"
+    },
+    "cpu-migrations": {
+      "value": 8.0,
+      "raw": "8,,cpu-migrations,63002501804,100.00,,"
+    }
+  },
+  "workers": 4,
+  "burst": 16,
+  "schedule": "p",
+  "mode": "latency",
+  "backend": "software",
+  "path": "/home/pgpatel/ECE592_Finalproject/reordering/results/research-20261128-sweep/p-w4-b16-latency/software-rep0-attempt0",
+  "primary": false,
+  "completed": 78234592,
+  "samples": 9,
+  "reported_mpps": 8.693,
+  "forward_latency_us": 3.284,
+  "valid": true,
+  "wall_mpps": 8.622873889419163,
+  "package_nj_per_event": 26223.022713533162
+}

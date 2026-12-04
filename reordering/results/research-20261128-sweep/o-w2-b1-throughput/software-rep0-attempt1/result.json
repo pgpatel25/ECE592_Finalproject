@@ -1,0 +1,73 @@
+{
+  "command": [
+    "/home/pgpatel/ECE592_Finalproject/reordering/dlb/dpdk/dpdk-stable-25.11.2/build/app/dpdk-test-eventdev",
+    "-l",
+    "0,1,2,3,4",
+    "--main-lcore",
+    "0",
+    "--no-pci",
+    "--file-prefix=eventbench_2537990",
+    "--vdev=event_sw0",
+    "-S",
+    "4",
+    "--no-huge",
+    "--",
+    "--test=perf_queue",
+    "--dev=0",
+    "--socket_id=0",
+    "--plcores=1",
+    "--wlcores=2,3",
+    "--stlist=o,o",
+    "--nb_pkts=74720896",
+    "--nb_flows=64",
+    "--pool_sz=16384",
+    "--prod_enq_burst_sz=1",
+    "--worker_deq_depth=1"
+  ],
+  "wall_seconds": 70.0722267460078,
+  "returncode": 0,
+  "timeout": false,
+  "load_before": "7.78 7.89 8.25 3/3185 2563505\n",
+  "load_after": "7.74 7.84 8.21 3/3185 2563775\n",
+  "power_error": null,
+  "package0_joules": 8128.790652,
+  "package1_joules": 7442.804799,
+  "package_combined_joules": 15571.595451,
+  "package_combined_watts": 222.22207248304912,
+  "perf": {
+    "cycles": {
+      "value": 941428535779.0,
+      "raw": "941428535779,,cycles,349437828956,100.00,,"
+    },
+    "instructions": {
+      "value": 606772062249.0,
+      "raw": "606772062249,,instructions,349437828956,100.00,0.64,insn per cycle"
+    },
+    "cache-misses": {
+      "value": 2496568.0,
+      "raw": "2496568,,cache-misses,349437828956,100.00,,"
+    },
+    "context-switches": {
+      "value": 4329.0,
+      "raw": "4329,,context-switches,349437828956,100.00,,"
+    },
+    "cpu-migrations": {
+      "value": 6.0,
+      "raw": "6,,cpu-migrations,349437828956,100.00,,"
+    }
+  },
+  "workers": 2,
+  "burst": 1,
+  "schedule": "o",
+  "mode": "throughput",
+  "backend": "software",
+  "path": "/home/pgpatel/ECE592_Finalproject/reordering/results/research-20261128-sweep/o-w2-b1-throughput/software-rep0-attempt1",
+  "primary": false,
+  "completed": 74720896,
+  "samples": 70,
+  "reported_mpps": 1.067,
+  "forward_latency_us": null,
+  "valid": true,
+  "wall_mpps": 1.0663411093077193,
+  "package_nj_per_event": 208396.79774450243
+}

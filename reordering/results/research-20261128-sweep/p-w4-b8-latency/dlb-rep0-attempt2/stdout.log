@@ -1,0 +1,38 @@
+EAL: Detected CPU lcores: 111
+EAL: Detected NUMA nodes: 2
+EAL: Detected static linkage of DPDK
+EAL: Multi-process socket /run/user/393440/dpdk/eventbench_2537990/mp_socket
+EAL: Selected IOVA mode 'VA'
+EAL: VFIO support initialized
+EAL: Initialising DLB2 dlb2_event on NUMA node 0[33menabled queue priority for latency measurement[0m
+	driver               : dlb2_event
+	test                 : perf_queue
+	dev                  : 0
+	verbose_level        : 1
+	socket_id            : 0
+	pool_sz              : 16384
+	main lcore           : 0
+	nb_pkts              : 312753408
+	nb_timers            : 100000000
+	available lcores     : {0 1 2 3 4 5 6 }
+	nb_flows             : 64
+	worker deq depth     : 8
+	fwd_latency          : true
+	nb_prod_lcores       : 1
+	producer lcores      : {1 }
+	nb_worker_lcores     : 4
+	worker lcores        : {2 3 5 6 }
+	nb_stages            : 2
+	nb_evdev_ports       : 5
+	nb_evdev_queues      : 2
+	queue_priority       : true
+	sched_type_list      : {P P }
+	prod_type            : Synthetic producer lcores
+	prod_enq_burst_sz    : 8
+[32m22.520 mpps avg 22.520 mpps [avg fwd latency 1.896 us] [0m[32m22.645 mpps avg 22.582 mpps [avg fwd latency 1.847 us] [0m[32m22.737 mpps avg 22.634 mpps [avg fwd latency 1.837 us] [0m[32m22.605 mpps avg 22.627 mpps [avg fwd latency 1.909 us] [0m[32m22.484 mpps avg 22.598 mpps [avg fwd latency 2.031 us] [0m[32m22.642 mpps avg 22.606 mpps [avg fwd latency 2.121 us] [0m[32m22.509 mpps avg 22.592 mpps [avg fwd latency 2.218 us] [0m[32m22.519 mpps avg 22.583 mpps [avg fwd latency 2.309 us] [0m[32m22.488 mpps avg 22.572 mpps [avg fwd latency 2.333 us] [0m[32m22.532 mpps avg 22.568 mpps [avg fwd latency 2.348 us] [0m[32m22.677 mpps avg 22.578 mpps [avg fwd latency 2.328 us] [0m[32m22.478 mpps avg 22.570 mpps [avg fwd latency 2.309 us] [0m[32m22.419 mpps avg 22.558 mpps [avg fwd latency 2.289 us] [0m[32m19.498 mpps avg 22.340 mpps [avg fwd latency 2.249 us] [0m
+Packet distribution across worker cores :
+Worker 0 packets: [32m4a86887 [0mpercentage:[32m 24.99[0m
+Worker 1 packets: [32m49978be [0mpercentage:[32m 24.67[0m
+Worker 2 packets: [32m4bc5c85 [0mpercentage:[32m 25.40[0m
+Worker 3 packets: [32m4a5ff36 [0mpercentage:[32m 24.94[0m
+Result: [32mSuccess[0m

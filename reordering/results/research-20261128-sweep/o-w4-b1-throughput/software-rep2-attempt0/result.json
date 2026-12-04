@@ -1,0 +1,73 @@
+{
+  "command": [
+    "/home/pgpatel/ECE592_Finalproject/reordering/dlb/dpdk/dpdk-stable-25.11.2/build/app/dpdk-test-eventdev",
+    "-l",
+    "0,1,2,3,5,6,4",
+    "--main-lcore",
+    "0",
+    "--no-pci",
+    "--file-prefix=eventbench_2537990",
+    "--vdev=event_sw0",
+    "-S",
+    "4",
+    "--no-huge",
+    "--",
+    "--test=perf_queue",
+    "--dev=0",
+    "--socket_id=0",
+    "--plcores=1",
+    "--wlcores=2,3,5,6",
+    "--stlist=o,o",
+    "--nb_pkts=136938688",
+    "--nb_flows=64",
+    "--pool_sz=16384",
+    "--prod_enq_burst_sz=1",
+    "--worker_deq_depth=1"
+  ],
+  "wall_seconds": 95.04856518190354,
+  "returncode": 0,
+  "timeout": false,
+  "load_before": "10.42 9.16 8.61 2/3103 2565675\n",
+  "load_after": "11.30 9.79 8.89 2/3098 2565832\n",
+  "power_error": null,
+  "package0_joules": 11248.668774,
+  "package1_joules": 10088.563773,
+  "package_combined_joules": 21337.232547,
+  "package_combined_watts": 224.48768696471004,
+  "perf": {
+    "cycles": {
+      "value": 1789391759726.0,
+      "raw": "1789391759726,,cycles,664180225501,100.00,,"
+    },
+    "instructions": {
+      "value": 1110580246148.0,
+      "raw": "1110580246148,,instructions,664180225501,100.00,0.62,insn per cycle"
+    },
+    "cache-misses": {
+      "value": 4995765.0,
+      "raw": "4995765,,cache-misses,664180225501,100.00,,"
+    },
+    "context-switches": {
+      "value": 6317.0,
+      "raw": "6317,,context-switches,664180225501,100.00,,"
+    },
+    "cpu-migrations": {
+      "value": 8.0,
+      "raw": "8,,cpu-migrations,664180225501,100.00,,"
+    }
+  },
+  "workers": 4,
+  "burst": 1,
+  "schedule": "o",
+  "mode": "throughput",
+  "backend": "software",
+  "path": "/home/pgpatel/ECE592_Finalproject/reordering/results/research-20261128-sweep/o-w4-b1-throughput/software-rep2-attempt0",
+  "primary": true,
+  "completed": 136938688,
+  "samples": 95,
+  "reported_mpps": 1.441,
+  "forward_latency_us": null,
+  "valid": true,
+  "wall_mpps": 1.4407233579794427,
+  "package_nj_per_event": 155815.955729034
+}

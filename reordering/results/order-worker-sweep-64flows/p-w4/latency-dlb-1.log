@@ -1,0 +1,38 @@
+EAL: Detected CPU lcores: 111
+EAL: Detected NUMA nodes: 2
+EAL: Detected static linkage of DPDK
+EAL: Multi-process socket /run/user/393440/dpdk/eventbench_2509478/mp_socket
+EAL: Selected IOVA mode 'VA'
+EAL: VFIO support initialized
+EAL: Initialising DLB2 dlb2_event on NUMA node 0[33menabled queue priority for latency measurement[0m
+	driver               : dlb2_event
+	test                 : perf_queue
+	dev                  : 0
+	verbose_level        : 1
+	socket_id            : 0
+	pool_sz              : 16384
+	main lcore           : 0
+	nb_pkts              : 32000000
+	nb_timers            : 100000000
+	available lcores     : {0 1 2 3 4 5 6 }
+	nb_flows             : 64
+	worker deq depth     : 1
+	fwd_latency          : true
+	nb_prod_lcores       : 1
+	producer lcores      : {1 }
+	nb_worker_lcores     : 4
+	worker lcores        : {2 3 5 6 }
+	nb_stages            : 2
+	nb_evdev_ports       : 5
+	nb_evdev_queues      : 2
+	queue_priority       : true
+	sched_type_list      : {P P }
+	prod_type            : Synthetic producer lcores
+	prod_enq_burst_sz    : 1
+[32m3.371 mpps avg 3.371 mpps [avg fwd latency 15.550 us] [0m[32m3.375 mpps avg 3.373 mpps [avg fwd latency 45.545 us] [0m[32m3.376 mpps avg 3.374 mpps [avg fwd latency 71.656 us] [0m[32m3.374 mpps avg 3.374 mpps [avg fwd latency 62.938 us] [0m[32m3.375 mpps avg 3.374 mpps [avg fwd latency 61.476 us] [0m[32m3.372 mpps avg 3.374 mpps [avg fwd latency 54.127 us] [0m[32m3.380 mpps avg 3.375 mpps [avg fwd latency 47.986 us] [0m[32m3.373 mpps avg 3.375 mpps [avg fwd latency 46.597 us] [0m[32m3.374 mpps avg 3.375 mpps [avg fwd latency 48.833 us] [0m[32m1.629 mpps avg 3.200 mpps [avg fwd latency 51.770 us] [0m
+Packet distribution across worker cores :
+Worker 0 packets: [32m7a214b [0mpercentage:[32m 25.01[0m
+Worker 1 packets: [32m7a1207 [0mpercentage:[32m 25.00[0m
+Worker 2 packets: [32m79e428 [0mpercentage:[32m 24.96[0m
+Worker 3 packets: [32m7a3086 [0mpercentage:[32m 25.02[0m
+Result: [32mSuccess[0m

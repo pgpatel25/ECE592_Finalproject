@@ -1,0 +1,38 @@
+EAL: Detected CPU lcores: 111
+EAL: Detected NUMA nodes: 2
+EAL: Detected static linkage of DPDK
+EAL: Multi-process socket /run/user/393440/dpdk/eventbench_2509478/mp_socket
+EAL: Selected IOVA mode 'VA'
+EAL: VFIO support initialized
+EAL: Initialising DLB2 dlb2_event on NUMA node 0[33menabled queue priority for latency measurement[0m
+	driver               : dlb2_event
+	test                 : perf_queue
+	dev                  : 0
+	verbose_level        : 1
+	socket_id            : 0
+	pool_sz              : 16384
+	main lcore           : 0
+	nb_pkts              : 32000000
+	nb_timers            : 100000000
+	available lcores     : {0 1 2 3 4 5 6 }
+	nb_flows             : 64
+	worker deq depth     : 1
+	fwd_latency          : true
+	nb_prod_lcores       : 1
+	producer lcores      : {1 }
+	nb_worker_lcores     : 4
+	worker lcores        : {2 3 5 6 }
+	nb_stages            : 2
+	nb_evdev_ports       : 5
+	nb_evdev_queues      : 2
+	queue_priority       : true
+	sched_type_list      : {O O }
+	prod_type            : Synthetic producer lcores
+	prod_enq_burst_sz    : 1
+[32m3.383 mpps avg 3.383 mpps [avg fwd latency 25.132 us] [0m[32m3.387 mpps avg 3.385 mpps [avg fwd latency 20.093 us] [0m[32m3.387 mpps avg 3.386 mpps [avg fwd latency 24.303 us] [0m[32m3.382 mpps avg 3.385 mpps [avg fwd latency 34.584 us] [0m[32m3.387 mpps avg 3.385 mpps [avg fwd latency 62.324 us] [0m[32m3.384 mpps avg 3.385 mpps [avg fwd latency 96.773 us] [0m[32m3.384 mpps avg 3.385 mpps [avg fwd latency 121.922 us] [0m[32m3.385 mpps avg 3.385 mpps [avg fwd latency 133.976 us] [0m[32m3.384 mpps avg 3.385 mpps [avg fwd latency 140.269 us] [0m[32m1.537 mpps avg 3.200 mpps [avg fwd latency 141.656 us] [0m
+Packet distribution across worker cores :
+Worker 0 packets: [32m7a980b [0mpercentage:[32m 25.11[0m
+Worker 1 packets: [32m79be42 [0mpercentage:[32m 24.93[0m
+Worker 2 packets: [32m79b9da [0mpercentage:[32m 24.93[0m
+Worker 3 packets: [32m7a37d9 [0mpercentage:[32m 25.03[0m
+Result: [32mSuccess[0m

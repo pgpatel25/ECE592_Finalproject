@@ -1,0 +1,74 @@
+{
+  "command": [
+    "/home/pgpatel/ECE592_Finalproject/reordering/dlb/dpdk/dpdk-stable-25.11.2/build/app/dpdk-test-eventdev",
+    "-l",
+    "0,1,2,3,4",
+    "--main-lcore",
+    "0",
+    "--no-pci",
+    "--file-prefix=eventbench_2537990",
+    "--vdev=event_sw0",
+    "-S",
+    "4",
+    "--no-huge",
+    "--",
+    "--test=perf_queue",
+    "--dev=0",
+    "--socket_id=0",
+    "--plcores=1",
+    "--wlcores=2,3",
+    "--stlist=o,o",
+    "--nb_pkts=2000000",
+    "--nb_flows=64",
+    "--pool_sz=16384",
+    "--prod_enq_burst_sz=1",
+    "--worker_deq_depth=1",
+    "--fwd_latency"
+  ],
+  "wall_seconds": 3.0598500072956085,
+  "returncode": 0,
+  "timeout": false,
+  "load_before": "8.27 8.01 8.25 2/3218 2563909\n",
+  "load_after": "8.33 8.02 8.25 1/3183 2563937\n",
+  "power_error": null,
+  "package0_joules": 356.072941,
+  "package1_joules": 322.688688,
+  "package_combined_joules": 678.7616290000001,
+  "package_combined_watts": 221.82839922925206,
+  "perf": {
+    "cycles": {
+      "value": 38358534251.0,
+      "raw": "38358534251,,cycles,14238063462,100.00,,"
+    },
+    "instructions": {
+      "value": 21504020752.0,
+      "raw": "21504020752,,instructions,14238063462,100.00,0.56,insn per cycle"
+    },
+    "cache-misses": {
+      "value": 486734.0,
+      "raw": "486734,,cache-misses,14238063462,100.00,,"
+    },
+    "context-switches": {
+      "value": 229.0,
+      "raw": "229,,context-switches,14238063462,100.00,,"
+    },
+    "cpu-migrations": {
+      "value": 6.0,
+      "raw": "6,,cpu-migrations,14238063462,100.00,,"
+    }
+  },
+  "workers": 2,
+  "burst": 1,
+  "schedule": "o",
+  "mode": "latency",
+  "backend": "software",
+  "path": "/home/pgpatel/ECE592_Finalproject/reordering/results/research-20261128-sweep/o-w2-b1-latency/software-pilot",
+  "primary": false,
+  "completed": 2000000,
+  "samples": 3,
+  "reported_mpps": 0.667,
+  "forward_latency_us": 1.217,
+  "valid": true,
+  "wall_mpps": 0.6536268102133748,
+  "package_nj_per_event": 339380.81450000004
+}

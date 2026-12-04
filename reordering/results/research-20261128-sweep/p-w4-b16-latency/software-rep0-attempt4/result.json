@@ -1,0 +1,74 @@
+{
+  "command": [
+    "/home/pgpatel/ECE592_Finalproject/reordering/dlb/dpdk/dpdk-stable-25.11.2/build/app/dpdk-test-eventdev",
+    "-l",
+    "0,1,2,3,5,6,4",
+    "--main-lcore",
+    "0",
+    "--no-pci",
+    "--file-prefix=eventbench_2537990",
+    "--vdev=event_sw0",
+    "-S",
+    "4",
+    "--no-huge",
+    "--",
+    "--test=perf_queue",
+    "--dev=0",
+    "--socket_id=0",
+    "--plcores=1",
+    "--wlcores=2,3,5,6",
+    "--stlist=p,p",
+    "--nb_pkts=1251753472",
+    "--nb_flows=64",
+    "--pool_sz=16384",
+    "--prod_enq_burst_sz=16",
+    "--worker_deq_depth=16",
+    "--fwd_latency"
+  ],
+  "wall_seconds": 141.0641574859619,
+  "returncode": 0,
+  "timeout": false,
+  "load_before": "8.50 8.06 8.53 3/3180 2559390\n",
+  "load_after": "7.97 8.09 8.47 1/3177 2560162\n",
+  "power_error": null,
+  "package0_joules": 17108.000698,
+  "package1_joules": 14973.504942,
+  "package_combined_joules": 32081.50564,
+  "package_combined_watts": 227.4249264430804,
+  "perf": {
+    "cycles": {
+      "value": 2657830647642.0,
+      "raw": "2657830647642,,cycles,986522608095,100.00,,"
+    },
+    "instructions": {
+      "value": 2758755551413.0,
+      "raw": "2758755551413,,instructions,986522608095,100.00,1.04,insn per cycle"
+    },
+    "cache-misses": {
+      "value": 34483070.0,
+      "raw": "34483070,,cache-misses,986522608095,100.00,,"
+    },
+    "context-switches": {
+      "value": 8208.0,
+      "raw": "8208,,context-switches,986522608095,100.00,,"
+    },
+    "cpu-migrations": {
+      "value": 8.0,
+      "raw": "8,,cpu-migrations,986522608095,100.00,,"
+    }
+  },
+  "workers": 4,
+  "burst": 16,
+  "schedule": "p",
+  "mode": "latency",
+  "backend": "software",
+  "path": "/home/pgpatel/ECE592_Finalproject/reordering/results/research-20261128-sweep/p-w4-b16-latency/software-rep0-attempt4",
+  "primary": false,
+  "completed": 1251753472,
+  "samples": 141,
+  "reported_mpps": 8.878,
+  "forward_latency_us": 3.272,
+  "valid": true,
+  "wall_mpps": 8.873646532958373,
+  "package_nj_per_event": 25629.2523708694
+}

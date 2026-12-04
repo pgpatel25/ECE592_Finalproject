@@ -1,0 +1,72 @@
+{
+  "command": [
+    "/home/pgpatel/ECE592_Finalproject/reordering/dlb/dpdk/dpdk-stable-25.11.2/build/app/dpdk-test-eventdev",
+    "-l",
+    "0,1,2,3,5,6,4",
+    "--main-lcore",
+    "0",
+    "--no-pci",
+    "--file-prefix=eventbench_2537990",
+    "--vdev=dlb2_event",
+    "--no-huge",
+    "--",
+    "--test=perf_queue",
+    "--dev=0",
+    "--socket_id=0",
+    "--plcores=1",
+    "--wlcores=2,3,5,6",
+    "--stlist=o,o",
+    "--nb_pkts=136873856",
+    "--nb_flows=64",
+    "--pool_sz=16384",
+    "--prod_enq_burst_sz=1",
+    "--worker_deq_depth=1",
+    "--fwd_latency"
+  ],
+  "wall_seconds": 41.19249342009425,
+  "returncode": 0,
+  "timeout": false,
+  "load_before": "9.83 10.02 9.71 7/3464 2571377\n",
+  "load_after": "11.50 10.50 9.89 2/3627 2577157\n",
+  "power_error": null,
+  "package0_joules": 5265.266856,
+  "package1_joules": 4375.003143,
+  "package_combined_joules": 9640.269999,
+  "package_combined_watts": 234.02977578185028,
+  "perf": {
+    "cycles": {
+      "value": 662088215445.0,
+      "raw": "662088215445,,cycles,245752823045,100.00,,"
+    },
+    "instructions": {
+      "value": 806550194441.0,
+      "raw": "806550194441,,instructions,245752823045,100.00,1.22,insn per cycle"
+    },
+    "cache-misses": {
+      "value": 17693060.0,
+      "raw": "17693060,,cache-misses,245752823045,100.00,,"
+    },
+    "context-switches": {
+      "value": 2746.0,
+      "raw": "2746,,context-switches,245752823045,100.00,,"
+    },
+    "cpu-migrations": {
+      "value": 8.0,
+      "raw": "8,,cpu-migrations,245752823045,100.00,,"
+    }
+  },
+  "workers": 4,
+  "burst": 1,
+  "schedule": "o",
+  "mode": "latency",
+  "backend": "dlb",
+  "path": "/home/pgpatel/ECE592_Finalproject/reordering/results/research-20261128-sweep/o-w4-b1-latency/dlb-rep3-attempt0",
+  "primary": true,
+  "completed": 136873856,
+  "samples": 41,
+  "reported_mpps": 3.338,
+  "forward_latency_us": 56.891,
+  "valid": true,
+  "wall_mpps": 3.3227863777051936,
+  "package_nj_per_event": 70431.78500794191
+}

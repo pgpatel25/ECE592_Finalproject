@@ -1,0 +1,167 @@
+{
+  "command": [
+    "/home/pgpatel/ECE592_Finalproject/reordering/benchmarks/research/build/arrival",
+    "-l",
+    "8,9,11,14,16,18,26",
+    "--main-lcore",
+    "8",
+    "--no-huge",
+    "--no-pci",
+    "--file-prefix=arrival_2859949",
+    "--vdev=event_sw0",
+    "-S",
+    "11",
+    "--",
+    "--workers=14,16,18,26",
+    "--producer=9",
+    "--service=11",
+    "--schedule=p",
+    "--rate=1261201",
+    "--seconds=30",
+    "--burst=1",
+    "--flows=64",
+    "--sequences=64",
+    "--priority=0"
+  ],
+  "wall_seconds": 30.241436079144478,
+  "returncode": 0,
+  "timeout": false,
+  "load_before": "15.77 13.24 10.50 8/3867 2869694\n",
+  "load_after": "15.46 13.40 10.64 8/3798 2869832\n",
+  "power_error": null,
+  "package0_joules": 4694.239142,
+  "package1_joules": 3205.099461,
+  "package_combined_joules": 7899.338603,
+  "package_combined_watts": 261.20910998825394,
+  "perf": {
+    "cycles": {
+      "value": 485433657325.0,
+      "raw": "485433657325,,cycles,180280334874,100.00,,"
+    },
+    "instructions": {
+      "value": 308964965997.0,
+      "raw": "308964965997,,instructions,180280334874,100.00,0.64,insn per cycle"
+    },
+    "cache-misses": {
+      "value": 84489788.0,
+      "raw": "84489788,,cache-misses,180280334874,100.00,,"
+    },
+    "context-switches": {
+      "value": 28675.0,
+      "raw": "28675,,context-switches,180280334874,100.00,,"
+    },
+    "cpu-migrations": {
+      "value": 8.0,
+      "raw": "8,,cpu-migrations,180280334874,100.00,,"
+    }
+  },
+  "offered": 37836030,
+  "accepted": 37836030,
+  "completed": 37836030,
+  "window_completed": 37832124,
+  "drops": 0,
+  "undrained": 0,
+  "invalid": 0,
+  "backwards": 0,
+  "rate": 1261201,
+  "seconds": 30.0,
+  "measurement_and_drain_wall_seconds": 30.00150092,
+  "producer_retries": 241349433,
+  "worker_retries": 0,
+  "allocation_failures": 0,
+  "max_producer_lateness_us": 254.85,
+  "end_to_end": {
+    "count": 37836030,
+    "mean_us": 3091.933874508,
+    "p50_us": 3096.5755,
+    "p95_us": 3112.9595,
+    "p99_us": 3121.1515,
+    "max_us": 3348.882
+  },
+  "first_attempt": {
+    "count": 37836030,
+    "mean_us": 3090.184684705,
+    "p50_us": 3096.5755,
+    "p95_us": 3104.7675,
+    "p99_us": 3112.9595,
+    "max_us": 3345.627
+  },
+  "forward": {
+    "count": 37836030,
+    "mean_us": 3087.00591037,
+    "p50_us": 3088.3835,
+    "p95_us": 3104.7675,
+    "p99_us": 3112.9595,
+    "max_us": 3337.4
+  },
+  "backend": "software",
+  "schedule": "p",
+  "tag": "near_common-rep1",
+  "priority": 0,
+  "path": "/home/pgpatel/ECE592_Finalproject/reordering/results/research-20261129-controlled/p-near_common-rep1-software",
+  "clocks": [
+    {
+      "cpu": 9,
+      "samples": 1000,
+      "outside_bracket": 0,
+      "best_offset_low_cycles": -128,
+      "best_offset_high_cycles": 264,
+      "best_rtt_cycles": 392
+    },
+    {
+      "cpu": 14,
+      "samples": 1000,
+      "outside_bracket": 0,
+      "best_offset_low_cycles": -154,
+      "best_offset_high_cycles": 138,
+      "best_rtt_cycles": 292
+    },
+    {
+      "cpu": 16,
+      "samples": 1000,
+      "outside_bracket": 0,
+      "best_offset_low_cycles": -136,
+      "best_offset_high_cycles": 276,
+      "best_rtt_cycles": 412
+    },
+    {
+      "cpu": 18,
+      "samples": 1000,
+      "outside_bracket": 0,
+      "best_offset_low_cycles": -146,
+      "best_offset_high_cycles": 256,
+      "best_rtt_cycles": 402
+    },
+    {
+      "cpu": 26,
+      "samples": 1000,
+      "outside_bracket": 0,
+      "best_offset_low_cycles": -158,
+      "best_offset_high_cycles": 266,
+      "best_rtt_cycles": 424
+    }
+  ],
+  "clock_bracket_violations": 0,
+  "phase_events_per_second": 1261070.8,
+  "wall_events_per_second": 1251132.0527563507,
+  "drop_fraction": 0.0,
+  "package_nj_per_event": 208778.2096324588,
+  "end_to_end_count": 37836030,
+  "end_to_end_mean_us": 3091.933874508,
+  "end_to_end_p50_us": 3096.5755,
+  "end_to_end_p95_us": 3112.9595,
+  "end_to_end_p99_us": 3121.1515,
+  "end_to_end_max_us": 3348.882,
+  "first_attempt_count": 37836030,
+  "first_attempt_mean_us": 3090.184684705,
+  "first_attempt_p50_us": 3096.5755,
+  "first_attempt_p95_us": 3104.7675,
+  "first_attempt_p99_us": 3112.9595,
+  "first_attempt_max_us": 3345.627,
+  "forward_count": 37836030,
+  "forward_mean_us": 3087.00591037,
+  "forward_p50_us": 3088.3835,
+  "forward_p95_us": 3104.7675,
+  "forward_p99_us": 3112.9595,
+  "forward_max_us": 3337.4
+}

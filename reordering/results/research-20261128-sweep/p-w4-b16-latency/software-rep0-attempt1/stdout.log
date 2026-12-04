@@ -1,0 +1,38 @@
+EAL: Detected CPU lcores: 111
+EAL: Detected NUMA nodes: 2
+EAL: Detected static linkage of DPDK
+EAL: Multi-process socket /run/user/393440/dpdk/eventbench_2537990/mp_socket
+EAL: Selected IOVA mode 'VA'
+EAL: VFIO support initialized
+[33menabled queue priority for latency measurement[0m
+	driver               : event_sw
+	test                 : perf_queue
+	dev                  : 0
+	verbose_level        : 1
+	socket_id            : 0
+	pool_sz              : 16384
+	main lcore           : 0
+	nb_pkts              : 156469184
+	nb_timers            : 100000000
+	available lcores     : {0 1 2 3 5 6 }
+	nb_flows             : 64
+	worker deq depth     : 16
+	fwd_latency          : true
+	nb_prod_lcores       : 1
+	producer lcores      : {1 }
+	nb_worker_lcores     : 4
+	worker lcores        : {2 3 5 6 }
+	nb_stages            : 2
+	nb_evdev_ports       : 5
+	nb_evdev_queues      : 2
+	queue_priority       : true
+	sched_type_list      : {P P }
+	prod_type            : Synthetic producer lcores
+	prod_enq_burst_sz    : 16
+[32m8.853 mpps avg 8.853 mpps [avg fwd latency 3.303 us] [0m[32m8.858 mpps avg 8.855 mpps [avg fwd latency 3.294 us] [0m[32m8.835 mpps avg 8.849 mpps [avg fwd latency 3.293 us] [0m[32m8.780 mpps avg 8.831 mpps [avg fwd latency 3.307 us] [0m[32m8.815 mpps avg 8.828 mpps [avg fwd latency 3.309 us] [0m[32m8.876 mpps avg 8.836 mpps [avg fwd latency 3.299 us] [0m[32m8.902 mpps avg 8.846 mpps [avg fwd latency 3.299 us] [0m[32m8.868 mpps avg 8.848 mpps [avg fwd latency 3.297 us] [0m[32m8.980 mpps avg 8.863 mpps [avg fwd latency 3.293 us] [0m[32m8.902 mpps avg 8.867 mpps [avg fwd latency 3.296 us] [0m[32m8.908 mpps avg 8.871 mpps [avg fwd latency 3.293 us] [0m[32m8.669 mpps avg 8.854 mpps [avg fwd latency 3.293 us] [0m[32m8.903 mpps avg 8.858 mpps [avg fwd latency 3.295 us] [0m[32m8.891 mpps avg 8.860 mpps [avg fwd latency 3.293 us] [0m[32m8.956 mpps avg 8.866 mpps [avg fwd latency 3.290 us] [0m[32m9.021 mpps avg 8.876 mpps [avg fwd latency 3.285 us] [0m[32m8.769 mpps avg 8.870 mpps [avg fwd latency 3.286 us] [0m[32m5.684 mpps avg 8.693 mpps [avg fwd latency 3.289 us] [0m
+Packet distribution across worker cores :
+Worker 0 packets: [32m254fae0 [0mpercentage:[32m 25.00[0m
+Worker 1 packets: [32m254d3b7 [0mpercentage:[32m 25.00[0m
+Worker 2 packets: [32m254feba [0mpercentage:[32m 25.00[0m
+Worker 3 packets: [32m254ba6f [0mpercentage:[32m 24.99[0m
+Result: [32mSuccess[0m

@@ -1,0 +1,1 @@
+savedcmd_Module.symvers :=  /usr/src/kernels/6.17.8-1.el9.elrepo.x86_64/scripts/mod/modpost -M -m -b  -a      -o Module.symvers -T modules.order -i /usr/src/kernels/6.17.8-1.el9.elrepo.x86_64/Module.symvers -e 

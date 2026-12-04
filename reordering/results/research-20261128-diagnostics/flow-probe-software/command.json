@@ -1,0 +1,25 @@
+{
+  "argv": [
+    "/home/pgpatel/ECE592_Finalproject/reordering/benchmarks/research/build/arrival",
+    "-l",
+    "0,1,4,2,3,5,6",
+    "--main-lcore",
+    "0",
+    "--no-pci",
+    "--no-huge",
+    "--file-prefix=probe_2579812",
+    "--vdev=event_sw0",
+    "-S",
+    "4",
+    "--",
+    "--workers=2,3,5,6",
+    "--schedule=o",
+    "--rate=10000",
+    "--seconds=2",
+    "--flows=1024",
+    "--sequences=64",
+    "--burst=1"
+  ],
+  "env_overrides": {},
+  "cwd": "/home/pgpatel/ECE592_Finalproject/reordering"
+}

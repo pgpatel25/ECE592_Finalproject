@@ -1,0 +1,36 @@
+EAL: Detected CPU lcores: 111
+EAL: Detected NUMA nodes: 2
+EAL: Detected static linkage of DPDK
+EAL: Multi-process socket /run/user/393440/dpdk/eventbench_2537990/mp_socket
+EAL: Selected IOVA mode 'VA'
+EAL: VFIO support initialized
+EAL: Initialising DLB2 dlb2_event on NUMA node 0[33menabled queue priority for latency measurement[0m
+	driver               : dlb2_event
+	test                 : perf_queue
+	dev                  : 0
+	verbose_level        : 1
+	socket_id            : 0
+	pool_sz              : 16384
+	main lcore           : 0
+	nb_pkts              : 2000000
+	nb_timers            : 100000000
+	available lcores     : {0 1 2 3 4 }
+	nb_flows             : 64
+	worker deq depth     : 1
+	fwd_latency          : true
+	nb_prod_lcores       : 1
+	producer lcores      : {1 }
+	nb_worker_lcores     : 2
+	worker lcores        : {2 3 }
+	nb_stages            : 2
+	nb_evdev_ports       : 3
+	nb_evdev_queues      : 2
+	queue_priority       : true
+	sched_type_list      : {P P }
+	prod_type            : Synthetic producer lcores
+	prod_enq_burst_sz    : 1
+[32m1.700 mpps avg 1.700 mpps [avg fwd latency 7.608 us] [0m[32m0.300 mpps avg 1.000 mpps [avg fwd latency 6.982 us] [0m
+Packet distribution across worker cores :
+Worker 0 packets: [32mf4329 [0mpercentage:[32m 50.01[0m
+Worker 1 packets: [32mf4157 [0mpercentage:[32m 49.99[0m
+Result: [32mSuccess[0m

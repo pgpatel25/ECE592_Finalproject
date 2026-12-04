@@ -1,0 +1,58 @@
+{
+  "command": [
+    "/home/pgpatel/ECE592_Finalproject/reordering/dlb/dpdk/dpdk-stable-25.11.2/build/app/dpdk-test-eventdev",
+    "-l",
+    "0,1,2,3,5,6,4",
+    "--main-lcore",
+    "0",
+    "--no-pci",
+    "--file-prefix=eventbench_2537990",
+    "--vdev=dlb2_event",
+    "--no-huge",
+    "--",
+    "--test=perf_queue",
+    "--dev=0",
+    "--socket_id=0",
+    "--plcores=1",
+    "--wlcores=2,3,5,6",
+    "--stlist=p,p",
+    "--nb_pkts=136730112",
+    "--nb_flows=64",
+    "--pool_sz=16384",
+    "--prod_enq_burst_sz=1",
+    "--worker_deq_depth=1",
+    "--fwd_latency"
+  ],
+  "wall_seconds": 41.20694210194051,
+  "returncode": 0,
+  "timeout": false,
+  "load_before": "7.68 7.62 7.13 3/3051 2547338\n",
+  "load_after": "7.19 7.49 7.10 2/3048 2547410\n",
+  "power_error": null,
+  "package0_joules": 4870.324446,
+  "package1_joules": 4375.173736,
+  "package_combined_joules": 9245.498182,
+  "package_combined_watts": 224.36749029151113,
+  "perf": {
+    "cycles": {
+      "value": 660414412620.0,
+      "raw": "660414412620,,cycles,245130882693,100.00,,"
+    },
+    "instructions": {
+      "value": 808968742223.0,
+      "raw": "808968742223,,instructions,245130882693,100.00,1.22,insn per cycle"
+    },
+    "cache-misses": {
+      "value": 1827351.0,
+      "raw": "1827351,,cache-misses,245130882693,100.00,,"
+    },
+    "context-switches": {
+      "value": 2624.0,
+      "raw": "2624,,context-switches,245130882693,100.00,,"
+    },
+    "cpu-migrations": {
+      "value": 8.0,
+      "raw": "8,,cpu-migrations,245130882693,100.00,,"
+    }
+  }
+}

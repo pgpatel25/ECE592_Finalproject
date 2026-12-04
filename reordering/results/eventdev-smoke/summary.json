@@ -1,0 +1,34 @@
+{
+  "latency": {
+    "forward_latency_us": {
+      "verdict": "inconclusive: need at least 5 pairs with >=5 reporting intervals each",
+      "pairs": 1
+    },
+    "reported_mpps": {
+      "verdict": "inconclusive: need at least 5 pairs with >=5 reporting intervals each",
+      "pairs": 1
+    },
+    "job_package_watts": {
+      "verdict": "inconclusive: need at least 5 pairs with >=5 reporting intervals each",
+      "pairs": 1
+    },
+    "job_package_nj_per_event": {
+      "verdict": "inconclusive: need at least 5 pairs with >=5 reporting intervals each",
+      "pairs": 1
+    }
+  },
+  "throughput": {
+    "reported_mpps": {
+      "verdict": "inconclusive: need at least 5 pairs with >=5 reporting intervals each",
+      "pairs": 1
+    },
+    "job_package_watts": {
+      "verdict": "inconclusive: need at least 5 pairs with >=5 reporting intervals each",
+      "pairs": 1
+    },
+    "job_package_nj_per_event": {
+      "verdict": "inconclusive: need at least 5 pairs with >=5 reporting intervals each",
+      "pairs": 1
+    }
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "command": [
+    "/home/pgpatel/ECE592_Finalproject/reordering/dlb/dpdk/dpdk-stable-25.11.2/build/app/dpdk-test-eventdev",
+    "-l",
+    "0,1,2,3,5,6,7,8,9,10,11,12,13,14,15,16,17,18,4",
+    "--main-lcore",
+    "0",
+    "--no-pci",
+    "--file-prefix=eventbench_2537990",
+    "--vdev=dlb2_event",
+    "--no-huge",
+    "--",
+    "--test=perf_queue",
+    "--dev=0",
+    "--socket_id=0",
+    "--plcores=1",
+    "--wlcores=2,3,5,6,7,8,9,10,11,12,13,14,15,16,17,18",
+    "--stlist=p,p",
+    "--nb_pkts=2000000",
+    "--nb_flows=64",
+    "--pool_sz=16384",
+    "--prod_enq_burst_sz=1",
+    "--worker_deq_depth=1"
+  ],
+  "wall_seconds": 1.207510735373944,
+  "returncode": 0,
+  "timeout": false,
+  "load_before": "12.51 11.60 9.60 3/2984 2549313\n",
+  "load_after": "12.51 11.60 9.60 1/2984 2549336\n",
+  "power_error": null,
+  "package0_joules": 158.463584,
+  "package1_joules": 129.698154,
+  "package_combined_joules": 288.161738,
+  "package_combined_watts": 238.64113962577864,
+  "perf": {
+    "cycles": {
+      "value": 46506115562.0,
+      "raw": "46506115562,,cycles,17268563440,100.00,,"
+    },
+    "instructions": {
+      "value": 67750297729.0,
+      "raw": "67750297729,,instructions,17268563440,100.00,1.46,insn per cycle"
+    },
+    "cache-misses": {
+      "value": 239443.0,
+      "raw": "239443,,cache-misses,17268563440,100.00,,"
+    },
+    "context-switches": {
+      "value": 184.0,
+      "raw": "184,,context-switches,17268563440,100.00,,"
+    },
+    "cpu-migrations": {
+      "value": 20.0,
+      "raw": "20,,cpu-migrations,17268563440,100.00,,"
+    }
+  },
+  "workers": 16,
+  "burst": 1,
+  "schedule": "p",
+  "mode": "throughput",
+  "backend": "dlb",
+  "path": "/home/pgpatel/ECE592_Finalproject/reordering/results/research-20261128-sweep/p-w16-b1-throughput/dlb-pilot",
+  "primary": false,
+  "completed": 2000000,
+  "samples": 1,
+  "reported_mpps": 2.0,
+  "forward_latency_us": null,
+  "valid": true,
+  "wall_mpps": 1.6562999743274633,
+  "package_nj_per_event": 144080.869
+}

@@ -1,0 +1,49 @@
+EAL: Detected CPU lcores: 111
+EAL: Detected NUMA nodes: 2
+EAL: Detected static linkage of DPDK
+EAL: Multi-process socket /run/user/393440/dpdk/eventbench_2537990/mp_socket
+EAL: Selected IOVA mode 'VA'
+EAL: VFIO support initialized
+EAL: Initialising DLB2 dlb2_event on NUMA node 0	driver               : dlb2_event
+	test                 : perf_queue
+	dev                  : 0
+	verbose_level        : 1
+	socket_id            : 0
+	pool_sz              : 16384
+	main lcore           : 0
+	nb_pkts              : 74564288
+	nb_timers            : 100000000
+	available lcores     : {0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 }
+	nb_flows             : 64
+	worker deq depth     : 1
+	fwd_latency          : false
+	nb_prod_lcores       : 1
+	producer lcores      : {1 }
+	nb_worker_lcores     : 16
+	worker lcores        : {2 3 5 6 7 8 9 10 11 12 13 14 15 16 17 18 }
+	nb_stages            : 2
+	nb_evdev_ports       : 17
+	nb_evdev_queues      : 2
+	queue_priority       : false
+	sched_type_list      : {P P }
+	prod_type            : Synthetic producer lcores
+	prod_enq_burst_sz    : 1
+[32m8.127 mpps avg 8.127 mpps[0m[32m8.131 mpps avg 8.129 mpps[0m[32m8.132 mpps avg 8.130 mpps[0m[32m8.148 mpps avg 8.134 mpps[0m[32m8.136 mpps avg 8.135 mpps[0m[32m8.140 mpps avg 8.136 mpps[0m[32m8.156 mpps avg 8.139 mpps[0m[32m8.138 mpps avg 8.138 mpps[0m[32m8.138 mpps avg 8.138 mpps[0m[32m1.319 mpps avg 7.456 mpps[0m
+Packet distribution across worker cores :
+Worker 0 packets: [32m4d1cfe [0mpercentage:[32m 6.78[0m
+Worker 1 packets: [32m54f88a [0mpercentage:[32m 7.47[0m
+Worker 2 packets: [32m4a5979 [0mpercentage:[32m 6.53[0m
+Worker 3 packets: [32m4b4608 [0mpercentage:[32m 6.62[0m
+Worker 4 packets: [32m492172 [0mpercentage:[32m 6.43[0m
+Worker 5 packets: [32m457bab [0mpercentage:[32m 6.11[0m
+Worker 6 packets: [32m4ca436 [0mpercentage:[32m 6.74[0m
+Worker 7 packets: [32m441782 [0mpercentage:[32m 5.98[0m
+Worker 8 packets: [32m35a892 [0mpercentage:[32m 4.72[0m
+Worker 9 packets: [32m3ecc38 [0mpercentage:[32m 5.52[0m
+Worker 10 packets: [32m40d68b [0mpercentage:[32m 5.70[0m
+Worker 11 packets: [32m4cfc00 [0mpercentage:[32m 6.77[0m
+Worker 12 packets: [32m46ecdf [0mpercentage:[32m 6.23[0m
+Worker 13 packets: [32m441b13 [0mpercentage:[32m 5.99[0m
+Worker 14 packets: [32m4557b0 [0mpercentage:[32m 6.09[0m
+Worker 15 packets: [32m480deb [0mpercentage:[32m 6.33[0m
+Result: [32mSuccess[0m

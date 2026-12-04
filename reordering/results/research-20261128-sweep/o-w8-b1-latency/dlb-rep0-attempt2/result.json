@@ -1,0 +1,72 @@
+{
+  "command": [
+    "/home/pgpatel/ECE592_Finalproject/reordering/dlb/dpdk/dpdk-stable-25.11.2/build/app/dpdk-test-eventdev",
+    "-l",
+    "0,1,2,3,5,6,7,8,9,10,4",
+    "--main-lcore",
+    "0",
+    "--no-pci",
+    "--file-prefix=eventbench_2537990",
+    "--vdev=dlb2_event",
+    "--no-huge",
+    "--",
+    "--test=perf_queue",
+    "--dev=0",
+    "--socket_id=0",
+    "--plcores=1",
+    "--wlcores=2,3,5,6,7,8,9,10",
+    "--stlist=o,o",
+    "--nb_pkts=312761344",
+    "--nb_flows=64",
+    "--pool_sz=16384",
+    "--prod_enq_burst_sz=1",
+    "--worker_deq_depth=1",
+    "--fwd_latency"
+  ],
+  "wall_seconds": 43.225423007272184,
+  "returncode": 0,
+  "timeout": false,
+  "load_before": "14.25 14.13 12.35 1/3298 2584487\n",
+  "load_after": "13.51 13.94 12.37 1/3297 2584607\n",
+  "power_error": null,
+  "package0_joules": 5442.825727,
+  "package1_joules": 4582.81212,
+  "package_combined_joules": 10025.637847,
+  "package_combined_watts": 231.93845541577005,
+  "perf": {
+    "cycles": {
+      "value": 1157733582960.0,
+      "raw": "1157733582960,,cycles,429724741725,100.00,,"
+    },
+    "instructions": {
+      "value": 1380388955188.0,
+      "raw": "1380388955188,,instructions,429724741725,100.00,1.19,insn per cycle"
+    },
+    "cache-misses": {
+      "value": 2878559.0,
+      "raw": "2878559,,cache-misses,429724741725,100.00,,"
+    },
+    "context-switches": {
+      "value": 2784.0,
+      "raw": "2784,,context-switches,429724741725,100.00,,"
+    },
+    "cpu-migrations": {
+      "value": 12.0,
+      "raw": "12,,cpu-migrations,429724741725,100.00,,"
+    }
+  },
+  "workers": 8,
+  "burst": 1,
+  "schedule": "o",
+  "mode": "latency",
+  "backend": "dlb",
+  "path": "/home/pgpatel/ECE592_Finalproject/reordering/results/research-20261128-sweep/o-w8-b1-latency/dlb-rep0-attempt2",
+  "primary": false,
+  "completed": 312761344,
+  "samples": 43,
+  "reported_mpps": 7.274,
+  "forward_latency_us": 645.618,
+  "valid": true,
+  "wall_mpps": 7.235587814777,
+  "package_nj_per_event": 32055.23329315275
+}

@@ -1,0 +1,72 @@
+{
+  "command": [
+    "/home/pgpatel/ECE592_Finalproject/reordering/dlb/dpdk/dpdk-stable-25.11.2/build/app/dpdk-test-eventdev",
+    "-l",
+    "0,1,2,3,5,6,4",
+    "--main-lcore",
+    "0",
+    "--no-pci",
+    "--file-prefix=eventbench_2537990",
+    "--vdev=dlb2_event",
+    "--no-huge",
+    "--",
+    "--test=perf_queue",
+    "--dev=0",
+    "--socket_id=0",
+    "--plcores=1",
+    "--wlcores=2,3,5,6",
+    "--stlist=p,p",
+    "--nb_pkts=625921536",
+    "--nb_flows=64",
+    "--pool_sz=16384",
+    "--prod_enq_burst_sz=4",
+    "--worker_deq_depth=4",
+    "--fwd_latency"
+  ],
+  "wall_seconds": 54.19067780999467,
+  "returncode": 0,
+  "timeout": false,
+  "load_before": "8.13 9.04 10.71 3/3161 2554657\n",
+  "load_after": "7.41 8.69 10.49 2/3178 2554902\n",
+  "power_error": null,
+  "package0_joules": 6520.500336,
+  "package1_joules": 5747.738643,
+  "package_combined_joules": 12268.238979,
+  "package_combined_watts": 226.39021091441865,
+  "perf": {
+    "cycles": {
+      "value": 870287398803.0,
+      "raw": "870287398803,,cycles,323030252161,100.00,,"
+    },
+    "instructions": {
+      "value": 1029416339210.0,
+      "raw": "1029416339210,,instructions,323030252161,100.00,1.18,insn per cycle"
+    },
+    "cache-misses": {
+      "value": 6559498.0,
+      "raw": "6559498,,cache-misses,323030252161,100.00,,"
+    },
+    "context-switches": {
+      "value": 3100.0,
+      "raw": "3100,,context-switches,323030252161,100.00,,"
+    },
+    "cpu-migrations": {
+      "value": 8.0,
+      "raw": "8,,cpu-migrations,323030252161,100.00,,"
+    }
+  },
+  "workers": 4,
+  "burst": 4,
+  "schedule": "p",
+  "mode": "latency",
+  "backend": "dlb",
+  "path": "/home/pgpatel/ECE592_Finalproject/reordering/results/research-20261128-sweep/p-w4-b4-latency/dlb-rep0-attempt3",
+  "primary": false,
+  "completed": 625921536,
+  "samples": 54,
+  "reported_mpps": 11.591,
+  "forward_latency_us": 6.025,
+  "valid": true,
+  "wall_mpps": 11.550354439090594,
+  "package_nj_per_event": 19600.28258078661
+}

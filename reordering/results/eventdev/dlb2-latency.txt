@@ -1,0 +1,30 @@
+[33mfwd_latency is valid when nb_stages > 1, disabling[0m
+	driver               : dlb2_event
+	test                 : perf_queue
+	dev                  : 0
+	verbose_level        : 1
+	socket_id            : -1
+	pool_sz              : 16384
+	main lcore           : 0
+	nb_pkts              : 10000000
+	nb_timers            : 100000000
+	available lcores     : {0 1 2 3 }
+	nb_flows             : 1024
+	worker deq depth     : 16
+	fwd_latency          : false
+	nb_prod_lcores       : 1
+	producer lcores      : {1 }
+	nb_worker_lcores     : 2
+	worker lcores        : {2 3 }
+	nb_stages            : 1
+	nb_evdev_ports       : 3
+	nb_evdev_queues      : 1
+	queue_priority       : false
+	sched_type_list      : {A }
+	prod_type            : Synthetic producer lcores
+	prod_enq_burst_sz    : 0
+[32m10.000 mpps avg 10.000 mpps[0m
+Packet distribution across worker cores :
+Worker 0 packets: [32m4c85c7 [0mpercentage:[32m 50.15[0m
+Worker 1 packets: [32m4c10b9 [0mpercentage:[32m 49.85[0m
+Result: [32mSuccess[0m

@@ -1,0 +1,73 @@
+{
+  "command": [
+    "/home/pgpatel/ECE592_Finalproject/reordering/dlb/dpdk/dpdk-stable-25.11.2/build/app/dpdk-test-eventdev",
+    "-l",
+    "0,1,2,4",
+    "--main-lcore",
+    "0",
+    "--no-pci",
+    "--file-prefix=eventbench_2537990",
+    "--vdev=event_sw0",
+    "-S",
+    "4",
+    "--no-huge",
+    "--",
+    "--test=perf_queue",
+    "--dev=0",
+    "--socket_id=0",
+    "--plcores=1",
+    "--wlcores=2",
+    "--stlist=p,p",
+    "--nb_pkts=25705760",
+    "--nb_flows=64",
+    "--pool_sz=16384",
+    "--prod_enq_burst_sz=1",
+    "--worker_deq_depth=1"
+  ],
+  "wall_seconds": 38.097209334839135,
+  "returncode": 0,
+  "timeout": false,
+  "load_before": "2.40 1.36 1.14 1/3044 2538237\n",
+  "load_after": "3.93 1.87 1.32 16/3036 2538356\n",
+  "power_error": null,
+  "package0_joules": 4361.84296,
+  "package1_joules": 4046.242327,
+  "package_combined_joules": 8408.085287,
+  "package_combined_watts": 220.70081861116725,
+  "perf": {
+    "cycles": {
+      "value": 408268931653.0,
+      "raw": "408268931653,,cycles,151541307605,100.00,,"
+    },
+    "instructions": {
+      "value": 242365948096.0,
+      "raw": "242365948096,,instructions,151541307605,100.00,0.59,insn per cycle"
+    },
+    "cache-misses": {
+      "value": 1408651.0,
+      "raw": "1408651,,cache-misses,151541307605,100.00,,"
+    },
+    "context-switches": {
+      "value": 2272.0,
+      "raw": "2272,,context-switches,151541307605,100.00,,"
+    },
+    "cpu-migrations": {
+      "value": 5.0,
+      "raw": "5,,cpu-migrations,151541307605,100.00,,"
+    }
+  },
+  "workers": 1,
+  "burst": 1,
+  "schedule": "p",
+  "mode": "throughput",
+  "backend": "software",
+  "path": "/home/pgpatel/ECE592_Finalproject/reordering/results/research-20261128-sweep/p-w1-b1-throughput/software-rep0-attempt0",
+  "primary": false,
+  "completed": 25705760,
+  "samples": 38,
+  "reported_mpps": 0.676,
+  "forward_latency_us": null,
+  "valid": true,
+  "wall_mpps": 0.6747412854855119,
+  "package_nj_per_event": 327089.54284954036
+}

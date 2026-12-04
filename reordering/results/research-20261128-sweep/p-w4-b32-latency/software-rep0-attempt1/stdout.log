@@ -1,0 +1,38 @@
+EAL: Detected CPU lcores: 111
+EAL: Detected NUMA nodes: 2
+EAL: Detected static linkage of DPDK
+EAL: Multi-process socket /run/user/393440/dpdk/eventbench_2537990/mp_socket
+EAL: Selected IOVA mode 'VA'
+EAL: VFIO support initialized
+[33menabled queue priority for latency measurement[0m
+	driver               : event_sw
+	test                 : perf_queue
+	dev                  : 0
+	verbose_level        : 1
+	socket_id            : 0
+	pool_sz              : 16384
+	main lcore           : 0
+	nb_pkts              : 149005440
+	nb_timers            : 100000000
+	available lcores     : {0 1 2 3 5 6 }
+	nb_flows             : 64
+	worker deq depth     : 32
+	fwd_latency          : true
+	nb_prod_lcores       : 1
+	producer lcores      : {1 }
+	nb_worker_lcores     : 4
+	worker lcores        : {2 3 5 6 }
+	nb_stages            : 2
+	nb_evdev_ports       : 5
+	nb_evdev_queues      : 2
+	queue_priority       : true
+	sched_type_list      : {P P }
+	prod_type            : Synthetic producer lcores
+	prod_enq_burst_sz    : 32
+[32m12.539 mpps avg 12.539 mpps [avg fwd latency 4.796 us] [0m[32m12.648 mpps avg 12.593 mpps [avg fwd latency 4.761 us] [0m[32m12.583 mpps avg 12.590 mpps [avg fwd latency 4.765 us] [0m[32m12.522 mpps avg 12.573 mpps [avg fwd latency 4.771 us] [0m[32m12.526 mpps avg 12.563 mpps [avg fwd latency 4.775 us] [0m[32m12.602 mpps avg 12.570 mpps [avg fwd latency 4.771 us] [0m[32m12.575 mpps avg 12.571 mpps [avg fwd latency 4.772 us] [0m[32m12.576 mpps avg 12.571 mpps [avg fwd latency 4.774 us] [0m[32m12.607 mpps avg 12.575 mpps [avg fwd latency 4.774 us] [0m[32m12.578 mpps avg 12.576 mpps [avg fwd latency 4.773 us] [0m[32m12.551 mpps avg 12.573 mpps [avg fwd latency 4.775 us] [0m[32m10.699 mpps avg 12.417 mpps [avg fwd latency 4.772 us] [0m
+Packet distribution across worker cores :
+Worker 0 packets: [32m2388556 [0mpercentage:[32m 25.00[0m
+Worker 1 packets: [32m2388a70 [0mpercentage:[32m 25.01[0m
+Worker 2 packets: [32m238809f [0mpercentage:[32m 25.00[0m
+Worker 3 packets: [32m238141b [0mpercentage:[32m 24.99[0m
+Result: [32mSuccess[0m

@@ -1,0 +1,74 @@
+{
+  "command": [
+    "/home/pgpatel/ECE592_Finalproject/reordering/dlb/dpdk/dpdk-stable-25.11.2/build/app/dpdk-test-eventdev",
+    "-l",
+    "0,1,2,3,5,6,4",
+    "--main-lcore",
+    "0",
+    "--no-pci",
+    "--file-prefix=eventbench_2537990",
+    "--vdev=event_sw0",
+    "-S",
+    "4",
+    "--no-huge",
+    "--",
+    "--test=perf_queue",
+    "--dev=0",
+    "--socket_id=0",
+    "--plcores=1",
+    "--wlcores=2,3,5,6",
+    "--stlist=o,o",
+    "--nb_pkts=2000000",
+    "--nb_flows=64",
+    "--pool_sz=16384",
+    "--prod_enq_burst_sz=16",
+    "--worker_deq_depth=16",
+    "--fwd_latency"
+  ],
+  "wall_seconds": 4.062745335046202,
+  "returncode": 0,
+  "timeout": false,
+  "load_before": "11.26 11.77 11.92 4/3169 2601726\n",
+  "load_after": "11.24 11.76 11.92 3/3167 2601759\n",
+  "power_error": null,
+  "package0_joules": 474.250556,
+  "package1_joules": 426.787055,
+  "package_combined_joules": 901.037611,
+  "package_combined_watts": 221.78048011708646,
+  "perf": {
+    "cycles": {
+      "value": 65337865215.0,
+      "raw": "65337865215,,cycles,24252101678,100.00,,"
+    },
+    "instructions": {
+      "value": 29082376347.0,
+      "raw": "29082376347,,instructions,24252101678,100.00,0.45,insn per cycle"
+    },
+    "cache-misses": {
+      "value": 442799.0,
+      "raw": "442799,,cache-misses,24252101678,100.00,,"
+    },
+    "context-switches": {
+      "value": 193.0,
+      "raw": "193,,context-switches,24252101678,100.00,,"
+    },
+    "cpu-migrations": {
+      "value": 8.0,
+      "raw": "8,,cpu-migrations,24252101678,100.00,,"
+    }
+  },
+  "workers": 4,
+  "burst": 16,
+  "schedule": "o",
+  "mode": "latency",
+  "backend": "software",
+  "path": "/home/pgpatel/ECE592_Finalproject/reordering/results/research-20261128-sweep/o-w4-b16-latency/software-pilot",
+  "primary": false,
+  "completed": 2000000,
+  "samples": 4,
+  "reported_mpps": 0.5,
+  "forward_latency_us": 3.929,
+  "valid": true,
+  "wall_mpps": 0.4922779635601393,
+  "package_nj_per_event": 450518.8055
+}

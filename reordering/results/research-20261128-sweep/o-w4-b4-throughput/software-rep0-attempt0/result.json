@@ -1,0 +1,73 @@
+{
+  "command": [
+    "/home/pgpatel/ECE592_Finalproject/reordering/dlb/dpdk/dpdk-stable-25.11.2/build/app/dpdk-test-eventdev",
+    "-l",
+    "0,1,2,3,5,6,4",
+    "--main-lcore",
+    "0",
+    "--no-pci",
+    "--file-prefix=eventbench_2537990",
+    "--vdev=event_sw0",
+    "-S",
+    "4",
+    "--no-huge",
+    "--",
+    "--test=perf_queue",
+    "--dev=0",
+    "--socket_id=0",
+    "--plcores=1",
+    "--wlcores=2,3,5,6",
+    "--stlist=o,o",
+    "--nb_pkts=78015968",
+    "--nb_flows=64",
+    "--pool_sz=16384",
+    "--prod_enq_burst_sz=4",
+    "--worker_deq_depth=4"
+  ],
+  "wall_seconds": 24.063715894240886,
+  "returncode": 0,
+  "timeout": false,
+  "load_before": "21.73 20.84 16.82 3/3324 2588574\n",
+  "load_after": "18.04 20.05 16.66 1/3343 2590082\n",
+  "power_error": null,
+  "package0_joules": 2985.344774,
+  "package1_joules": 2550.961304,
+  "package_combined_joules": 5536.306078,
+  "package_combined_watts": 230.0686270703932,
+  "perf": {
+    "cycles": {
+      "value": 452434543765.0,
+      "raw": "452434543765,,cycles,167937409106,100.00,,"
+    },
+    "instructions": {
+      "value": 353964191913.0,
+      "raw": "353964191913,,instructions,167937409106,100.00,0.78,insn per cycle"
+    },
+    "cache-misses": {
+      "value": 3445413.0,
+      "raw": "3445413,,cache-misses,167937409106,100.00,,"
+    },
+    "context-switches": {
+      "value": 4001.0,
+      "raw": "4001,,context-switches,167937409106,100.00,,"
+    },
+    "cpu-migrations": {
+      "value": 8.0,
+      "raw": "8,,cpu-migrations,167937409106,100.00,,"
+    }
+  },
+  "workers": 4,
+  "burst": 4,
+  "schedule": "o",
+  "mode": "throughput",
+  "backend": "software",
+  "path": "/home/pgpatel/ECE592_Finalproject/reordering/results/research-20261128-sweep/o-w4-b4-throughput/software-rep0-attempt0",
+  "primary": false,
+  "completed": 78015968,
+  "samples": 24,
+  "reported_mpps": 3.251,
+  "forward_latency_us": null,
+  "valid": true,
+  "wall_mpps": 3.242058223379847,
+  "package_nj_per_event": 70963.75549682342
+}

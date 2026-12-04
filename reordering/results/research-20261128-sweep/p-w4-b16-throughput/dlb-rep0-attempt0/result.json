@@ -1,0 +1,71 @@
+{
+  "command": [
+    "/home/pgpatel/ECE592_Finalproject/reordering/dlb/dpdk/dpdk-stable-25.11.2/build/app/dpdk-test-eventdev",
+    "-l",
+    "0,1,2,3,5,6,4",
+    "--main-lcore",
+    "0",
+    "--no-pci",
+    "--file-prefix=eventbench_2537990",
+    "--vdev=dlb2_event",
+    "--no-huge",
+    "--",
+    "--test=perf_queue",
+    "--dev=0",
+    "--socket_id=0",
+    "--plcores=1",
+    "--wlcores=2,3,5,6",
+    "--stlist=p,p",
+    "--nb_pkts=78227648",
+    "--nb_flows=64",
+    "--pool_sz=16384",
+    "--prod_enq_burst_sz=16",
+    "--worker_deq_depth=16"
+  ],
+  "wall_seconds": 3.2092766650021076,
+  "returncode": 0,
+  "timeout": false,
+  "load_before": "7.63 7.96 8.97 3/3162 2557940\n",
+  "load_after": "7.63 7.96 8.97 2/3164 2557953\n",
+  "power_error": null,
+  "package0_joules": 383.891473,
+  "package1_joules": 344.037632,
+  "package_combined_joules": 727.9291049999999,
+  "package_combined_watts": 226.82030282344695,
+  "perf": {
+    "cycles": {
+      "value": 45850431222.0,
+      "raw": "45850431222,,cycles,17018826450,100.00,,"
+    },
+    "instructions": {
+      "value": 70107369897.0,
+      "raw": "70107369897,,instructions,17018826450,100.00,1.53,insn per cycle"
+    },
+    "cache-misses": {
+      "value": 237527.0,
+      "raw": "237527,,cache-misses,17018826450,100.00,,"
+    },
+    "context-switches": {
+      "value": 216.0,
+      "raw": "216,,context-switches,17018826450,100.00,,"
+    },
+    "cpu-migrations": {
+      "value": 8.0,
+      "raw": "8,,cpu-migrations,17018826450,100.00,,"
+    }
+  },
+  "workers": 4,
+  "burst": 16,
+  "schedule": "p",
+  "mode": "throughput",
+  "backend": "dlb",
+  "path": "/home/pgpatel/ECE592_Finalproject/reordering/results/research-20261128-sweep/p-w4-b16-throughput/dlb-rep0-attempt0",
+  "primary": false,
+  "completed": 78227648,
+  "samples": 3,
+  "reported_mpps": 26.076,
+  "forward_latency_us": null,
+  "valid": true,
+  "wall_mpps": 24.37547652188741,
+  "package_nj_per_event": 9305.266406577888
+}

@@ -1,0 +1,244 @@
+\documentclass[9pt]{beamer}
+\usepackage{tikz}
+\usepackage{pgfplots}
+\pgfplotsset{compat=1.18,checkpoint sweep/.style={
+    width=\linewidth,height=3.55cm,
+    axis lines=left,axis line style={draw=Ink!85,line width=.55pt},
+    tick align=outside,tick style={draw=Ink!70},major tick length=2pt,
+    ymajorgrids=true,grid style={draw=Ink!16,line width=.35pt},
+    tick label style={font=\fontsize{6.8}{7.5}\selectfont,text=Ink},
+    label style={font=\fontsize{7.2}{8.3}\selectfont,text=Ink},
+    xlabel style={yshift=1pt},ylabel style={yshift=-2pt},
+    scaled ticks=false,clip marker paths=false}}
+% Replace the illustrative coordinates with your own measurements.
+\newcommand{\weightsweep}{%
+  \begin{tikzpicture}\begin{axis}[checkpoint sweep,
+    xmin=-3,xmax=67,xtick={0,16,32,48,64},
+    ymin=2,ymax=8,ytick={2,4,6,8},
+    xlabel={Operand Hamming weight (set bits)},ylabel={Median latency (cycles)}]
+    \addplot+[darkblue,thick,mark=*,mark size=1.6pt,mark options={fill=white,draw=darkblue}] coordinates
+      {(0,3.0)(8,3.2)(16,3.4)(24,3.9)(32,4.7)(40,5.1)(48,5.9)(56,6.2)(64,6.8)};
+  \end{axis}\end{tikzpicture}}
+\newcommand{\plotcaption}[1]{\par\vspace{1pt}{\fontsize{6.8}{8}\selectfont\color{Muted}#1\par}}
+\usetikzlibrary{calc}
+\usetheme{Madrid}
+\usecolortheme[RGB={0,0,140}]{structure}
+\useoutertheme[subsection=true]{miniframes}
+\useinnertheme{default}
+\definecolor{darkblue}{HTML}{233D66}
+\definecolor{Ink}{HTML}{172741}
+\definecolor{Muted}{HTML}{495D71}
+\definecolor{Mist}{HTML}{EDF2F7}
+\definecolor{Accent}{HTML}{9D3444}
+\setbeamersize{text margin left=0.78cm,text margin right=0.78cm}
+\setbeamercolor{normal text}{fg=Ink,bg=white}
+\setbeamercolor{frametitle}{fg=darkblue,bg=white}
+\setbeamercolor{block title}{fg=darkblue,bg=Mist}
+\setbeamercolor{block body}{fg=Ink,bg=Mist}
+\setbeamerfont{frametitle}{size=\fontsize{10.8}{13},series=\bfseries}
+\setbeamerfont{block title}{size=\fontsize{8.5}{10.2},series=\bfseries}
+\setbeamerfont{block body}{size=\small}
+\setbeamerfont{author in head/foot}{size=\fontsize{5.5}{6.4}}
+\setbeamerfont{title in head/foot}{size=\fontsize{5.5}{6.4}}
+\setbeamerfont{date in head/foot}{size=\fontsize{5.5}{6.4}}
+\setbeamercolor{author in head/foot}{fg=white,bg=darkblue}
+\setbeamercolor{title in head/foot}{fg=Muted,bg=Mist}
+\setbeamercolor{date in head/foot}{fg=Ink,bg=Mist}
+\setbeamertemplate{blocks}[default]
+\setbeamertemplate{navigation symbols}{}
+\setbeamertemplate{itemize item}{\raisebox{.25ex}{\color{Accent}\rule{.35em}{.35em}}}
+\setbeamertemplate{frametitle}{\vspace{0.25cm}\usebeamerfont{frametitle}\insertframetitle\par\vspace{0.09cm}{\color{Accent}\rule{0.55cm}{1.1pt}}\par}
+\newcommand{\card}[2]{\begin{block}{#1}#2\end{block}}
+% The compiled PDF shows the audience slide on the left and speaker notes on the right.
+% Edit the note in each frame. For a slide-only PDF, change the option to hide notes.
+\usepackage{pgfpages}
+\setbeameroption{show notes on second screen=right}
+\setbeamertemplate{note page}{\vspace*{0.83cm}\hspace*{0.8cm}\begin{minipage}[t]{0.83\paperwidth}\raggedright{\fontsize{10}{12}\selectfont\bfseries\color{darkblue}Speaker notes\par}\vspace{0.12cm}{\color{Accent}\rule{0.55cm}{1.1pt}}\par\vspace{0.30cm}{\fontsize{8.5}{11}\selectfont\color{Ink}\insertnote}\end{minipage}}
+\newcommand{\talkpoint}[1]{\noindent\hangindent=1.25em\hangafter=1\makebox[1.25em][l]{\color{Accent}\rule{.35em}{.35em}}#1\par\vspace{0.26cm}}
+% Widen the title segment of the footline bar (author | title | page)
+\setbeamertemplate{footline}{%
+  \leavevmode%
+  \hbox{%
+  \begin{beamercolorbox}[wd=.21\paperwidth,ht=2.25ex,dp=1ex,center]{author in head/foot}%
+    \usebeamerfont{author in head/foot}\insertshortauthor
+  \end{beamercolorbox}%
+  \begin{beamercolorbox}[wd=.65\paperwidth,ht=2.25ex,dp=1ex,center]{title in head/foot}%
+    \usebeamerfont{title in head/foot}\insertshorttitle
+  \end{beamercolorbox}%
+  \begin{beamercolorbox}[wd=.14\paperwidth,ht=2.25ex,dp=1ex,center]{date in head/foot}%
+    \usebeamerfont{date in head/foot}\insertframenumber{} / \inserttotalframenumber
+  \end{beamercolorbox}}%
+  \vskip0pt%
+}
+
+
+% Section navigation. Each tab links to its corresponding slide.
+\setbeamercolor{nav active}{fg=white,bg=darkblue}
+\setbeamercolor{nav inactive}{fg=white,bg=Ink}
+\newcommand{\sectiontab}[5]{%
+  \ifnum\value{section}=#1\relax\def\navcolor{nav active}\else\def\navcolor{nav inactive}\fi
+  \begin{beamercolorbox}[wd=#2\paperwidth,ht=0.47cm,dp=0.10cm,center]{\navcolor}%
+    \hyperlink{#3}{\fontsize{6.8}{7.8}\selectfont\ifnum\value{section}=#1\relax\bfseries\fi\shortstack[c]{#4\\#5}}%
+  \end{beamercolorbox}%
+}
+\setbeamertemplate{headline}{\leavevmode\hbox{%
+  \sectiontab{1}{.20}{intro}{Problem}{and Gap}%
+  \sectiontab{2}{.37}{preetresults}{Method and Insightful /}{Promising Early Results}%
+  \sectiontab{3}{.43}{experiments}{End-to-End Attack / Application}{in Progress Plan and Setup}%
+}}
+
+% ===== Privacy / Power / Performance triangle =====
+\definecolor{triPrivacy}{RGB}{160,48,63}
+\definecolor{triPower}{RGB}{31,58,90}
+\definecolor{triPerf}{RGB}{46,125,74}
+\newcommand{\pppTriangle}[1][1]{%
+  \begin{tikzpicture}[scale=#1]
+    \coordinate (Pr) at (0,2);        % Privacy (top)
+    \coordinate (Po) at (-2.3,-1.3);  % Power (bottom left)
+    \coordinate (Pe) at (2.3,-1.3);   % Performance (bottom right)
+    \fill[gray!10] (Pr) -- (Po) -- (Pe) -- cycle;
+    \draw[gray!60, dashed, line width=0.6pt] (Pr) -- (Po) -- (Pe) -- cycle;
+    \draw[gray!40, dashed, line width=0.4pt] (Pr) -- ($(Po)!0.5!(Pe)$);
+    \draw[gray!40, dashed, line width=0.4pt] (Po) -- ($(Pr)!0.5!(Pe)$);
+    \draw[gray!40, dashed, line width=0.4pt] (Pe) -- ($(Pr)!0.5!(Po)$);
+    \tikzset{vtx/.style={rectangle, rounded corners=6pt, fill=##1, text=white,
+                         inner xsep=5pt, inner ysep=5pt,
+                         font=\sffamily\bfseries\small}}
+    \node[vtx=triPrivacy] at (Pr) {Privacy};
+    \node[vtx=triPower]   at (Po) {Power};
+    \node[vtx=triPerf]    at (Pe) {Performance};
+  \end{tikzpicture}}
+
+
+\title[{[Project title]}]{{[Project title]}}
+% Replace the illustrative names, majors, and degree levels with your team.
+\author[ECE 492/592]{Preet Patel (CE, UG)\\[2pt]Ian Ongwacho (ECE, UG)}
+\institute{Microarchitecture Reverse Engineering \& Security\\North Carolina State University}
+\date{December 1, 2026}
+\begin{document}
+% Replace the project title and edit the team list above.
+\setcounter{framenumber}{-1}
+{\setbeamertemplate{headline}{}
+\begin{frame}
+\relax % Keep the opening content group from being parsed as a frame title.
+{\small\bfseries\color{darkblue}ECE 492/592\par}\smallskip
+{\fontsize{12}{14}\selectfont\bfseries\color{Ink}\inserttitle\par}
+\vspace{0.10cm}{\color{Accent}\rule{0.7cm}{1.4pt}}\par
+\vspace{0.22cm}
+\begin{columns}[c,onlytextwidth]
+\begin{column}{.65\textwidth}
+{\fontsize{8.5}{10.2}\selectfont\color{darkblue}\insertauthor\par}
+\end{column}
+\begin{column}{.26\textwidth}\centering
+% Teams may substitute their own project figure here.
+\resizebox{\linewidth}{!}{\pppTriangle[.78]}
+\end{column}\end{columns}
+\vspace{0.36cm}
+{\footnotesize\color{Muted}\insertinstitute\par}\smallskip
+{\footnotesize Professor Samira Mirbagher Ajorpaz\par}
+\vspace{0.08cm}{\scriptsize\color{Muted}\insertdate\par}
+\note{%
+  \talkpoint{Our team members are Preet Patel and Ian Ongwacho}
+  \talkpoint{We are studying [project topic] on [platform].}
+  \talkpoint{Our main question is whether [factor] changes [outcome].}
+}
+\end{frame}}
+\section{Problem and Gap}
+\begin{frame}[t,label=intro]
+\frametitle{DLB reorder buffer: what can contention reveal?}
+\smallskip
+\begin{itemize}\setlength\itemsep{0.25cm}
+\item Intel DLB offloads event scheduling; CPU workers still process the events.
+\item Our target is its internal ordering resources: how they are allocated,
+      shared, and affected by competing work.
+\end{itemize}
+\vspace{0.12cm}
+\card{Research question}{Can we reverse engineer DLB's reorder buffer and identify
+security weaknesses, such as timing leakage or interference between workloads?}
+\vspace{0.12cm}
+{\small\textbf{My contribution:} build a reproducible Eventdev baseline before
+attempting security experiments.}
+\note{%
+  \talkpoint{\textbf{About 20 seconds.} Our goal is to reverse engineer DLB's reorder buffer and investigate security weaknesses. Can competing workloads reveal timing information or interfere with each other? My contribution was building a reliable software-versus-DLB benchmark baseline.}
+}
+\end{frame}
+
+\section{Method and Insightful / Promising Early Results}
+\begin{frame}[t,label=preetresults]
+\frametitle{DLB improved throughput; latency depended on the test}
+{\small CPU software scheduler versus DLB; parallel scheduling, four workers.\par}
+\vspace{0.12cm}
+\begin{center}
+\renewcommand{\arraystretch}{1.35}
+\begin{tabular}{lrr}
+\textbf{Measurement} & \textbf{Software} & \textbf{DLB} \\
+\hline
+Saturated throughput (M events/s) & 1.54 & \textbf{3.39} \\
+Saturated package energy/event ($\mu$J) & 145.84 & \textbf{66.46} \\
+Bundled saturated forward latency ($\mu$s) & 1.42 & 1,395.42 \\
+Matched-rate end-to-end mean ($\mu$s) & 1.88 & \textbf{1.49} \\
+\end{tabular}
+\end{center}
+\vspace{-0.08cm}
+{\scriptsize\color{Muted}Seven paired repetitions per comparison; measured runs $\geq$30 s.
+Matched rate: 700,667 events/s, zero drops. Latency measured in separate runs;
+forward latency excludes first-queue waiting. Package energy includes shared-host activity.\par}
+\vspace{0.12cm}
+\card{What this establishes}{Ordering checks passed at 1--16 workers.
+Queueing and priority differences must be controlled before inferring reorder-buffer behavior.
+\textbf{No vulnerability or physical buffer capacity established yet.}}
+% Sources: results/research-20261128-sweep/runs.json (primary, eligible, p, w4, b1);
+% results/research-20261129-controlled/runs.json (p, below_common, seven pairs).
+% Throughput and energy use throughput runs; forwarding latency uses latency runs.
+% Values are arithmetic run means; these batches are not pooled.
+\note{%
+  \talkpoint{\textbf{About 35--40 seconds.} I verified ordering and compared throughput, latency, and package energy. With four workers, DLB delivered 2.2 times the saturated throughput and used 54 percent less energy per event. But bundled forwarding latency was worse; its measurement excludes initial waiting and changes priorities. My custom equal-rate test measured 1.88 versus 1.49 microseconds end to end, with no drops. This gives us a baseline for reverse engineering, not evidence of a vulnerability.}
+}
+\end{frame}
+
+\begin{frame}[t,label=results]
+\frametitle{[State one result in a sentence.]}
+\smallskip
+\begin{block}{Example wording}
+we did the first analysis of y... We found that (one insightful result)
+\end{block}
+\vspace{0.14cm}
+\begin{columns}[c,onlytextwidth]
+\begin{column}{.48\textwidth}
+\begin{itemize}\setlength\itemsep{0.18cm}
+\item latency of X instruction  grows with operand Hamming weight...
+\item Or Amx power for zero is zero so it skips zero,
+\item or hallucination correlates with power consumption or cache misses
+\item or IAA pipeline has a binary search design to accelerate search in large DBs or a
+\end{itemize}
+\end{column}
+\begin{column}{.50\textwidth}\centering
+\weightsweep\plotcaption{Illustrative data for a 64-bit operand.}
+\end{column}\end{columns}
+\note{%
+  \talkpoint{We tested [hypothesis] by varying [one factor] on [platform].}
+  \talkpoint{We held [control] fixed and measured [quantity and units].}
+  \talkpoint{The clearest comparison is [value A] versus [value B].}
+  \talkpoint{This result suggests [interpretation] under the conditions we tested.}
+}
+\end{frame}
+\section{End-to-End Attack / Application in Progress Plan and Setup}
+\begin{frame}[t,label=experiments]
+\frametitle{What would count as success?}
+\smallskip
+\begin{block}{Example threat models}
+\begin{itemize}\setlength\itemsep{0.20cm}
+\item We plan to build an end-to-end, hardware-assisted hallucination detector that uses a novel side channel. We will test whether it can still detect hallucinations when an AI agent adds dummy tokens to equalize output lengths and fool the detector.
+\item or vicitm is encrypting X with  QAT similar to paper X (cite breach and conqure) we plan to see if our attacker can leaks the key with cache traces or end to end timing...
+\end{itemize}
+\end{block}
+\smallskip
+We will report \textbf{metric C} (e.g., detection accuracy, AUC, leakage rate, success rate, or stealth compared to Flush+Reload) and one concrete example.
+\note{%
+  \talkpoint{In our scenario, [observer] can see [observable] while [protected information] stays private.}
+  \talkpoint{We will compare [test condition] with [baseline].}
+  \talkpoint{Our success metric is [metric], and a successful trial means [criterion].}
+  \talkpoint{One case we will walk through is [input], its expected outcome, and what we actually observe.}
+}
+\end{frame}
+\end{document}

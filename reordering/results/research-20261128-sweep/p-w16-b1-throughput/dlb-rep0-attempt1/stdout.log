@@ -1,0 +1,49 @@
+EAL: Detected CPU lcores: 111
+EAL: Detected NUMA nodes: 2
+EAL: Detected static linkage of DPDK
+EAL: Multi-process socket /run/user/393440/dpdk/eventbench_2537990/mp_socket
+EAL: Selected IOVA mode 'VA'
+EAL: VFIO support initialized
+EAL: Initialising DLB2 dlb2_event on NUMA node 0	driver               : dlb2_event
+	test                 : perf_queue
+	dev                  : 0
+	verbose_level        : 1
+	socket_id            : 0
+	pool_sz              : 16384
+	main lcore           : 0
+	nb_pkts              : 149128576
+	nb_timers            : 100000000
+	available lcores     : {0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 }
+	nb_flows             : 64
+	worker deq depth     : 1
+	fwd_latency          : false
+	nb_prod_lcores       : 1
+	producer lcores      : {1 }
+	nb_worker_lcores     : 16
+	worker lcores        : {2 3 5 6 7 8 9 10 11 12 13 14 15 16 17 18 }
+	nb_stages            : 2
+	nb_evdev_ports       : 17
+	nb_evdev_queues      : 2
+	queue_priority       : false
+	sched_type_list      : {P P }
+	prod_type            : Synthetic producer lcores
+	prod_enq_burst_sz    : 1
+[32m8.122 mpps avg 8.122 mpps[0m[32m8.128 mpps avg 8.125 mpps[0m[32m8.144 mpps avg 8.131 mpps[0m[32m8.187 mpps avg 8.145 mpps[0m[32m8.177 mpps avg 8.152 mpps[0m[32m8.133 mpps avg 8.148 mpps[0m[32m8.151 mpps avg 8.149 mpps[0m[32m8.132 mpps avg 8.147 mpps[0m[32m8.130 mpps avg 8.145 mpps[0m[32m8.150 mpps avg 8.145 mpps[0m[32m8.132 mpps avg 8.144 mpps[0m[32m8.133 mpps avg 8.143 mpps[0m[32m8.131 mpps avg 8.142 mpps[0m[32m8.151 mpps avg 8.143 mpps[0m[32m8.131 mpps avg 8.142 mpps[0m[32m8.138 mpps avg 8.142 mpps[0m[32m8.163 mpps avg 8.143 mpps[0m[32m8.134 mpps avg 8.143 mpps[0m[32m2.561 mpps avg 7.849 mpps[0m
+Packet distribution across worker cores :
+Worker 0 packets: [32m9596e3 [0mpercentage:[32m 6.57[0m
+Worker 1 packets: [32m99b40b [0mpercentage:[32m 6.75[0m
+Worker 2 packets: [32m90b3ee [0mpercentage:[32m 6.36[0m
+Worker 3 packets: [32m936c0a [0mpercentage:[32m 6.48[0m
+Worker 4 packets: [32m8cdf45 [0mpercentage:[32m 6.19[0m
+Worker 5 packets: [32m8b18d2 [0mpercentage:[32m 6.11[0m
+Worker 6 packets: [32m969b25 [0mpercentage:[32m 6.62[0m
+Worker 7 packets: [32m8c93ba [0mpercentage:[32m 6.18[0m
+Worker 8 packets: [32m7bfa16 [0mpercentage:[32m 5.45[0m
+Worker 9 packets: [32m81438b [0mpercentage:[32m 5.68[0m
+Worker 10 packets: [32m8692c4 [0mpercentage:[32m 5.91[0m
+Worker 11 packets: [32m976ffd [0mpercentage:[32m 6.66[0m
+Worker 12 packets: [32m9249da [0mpercentage:[32m 6.43[0m
+Worker 13 packets: [32m8af3e5 [0mpercentage:[32m 6.11[0m
+Worker 14 packets: [32m8e9691 [0mpercentage:[32m 6.27[0m
+Worker 15 packets: [32m8ddef2 [0mpercentage:[32m 6.23[0m
+Result: [32mSuccess[0m

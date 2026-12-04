@@ -1,0 +1,49 @@
+EAL: Detected CPU lcores: 111
+EAL: Detected NUMA nodes: 2
+EAL: Detected static linkage of DPDK
+EAL: Multi-process socket /run/user/393440/dpdk/eventbench_2537990/mp_socket
+EAL: Selected IOVA mode 'VA'
+EAL: VFIO support initialized
+	driver               : event_sw
+	test                 : perf_queue
+	dev                  : 0
+	verbose_level        : 1
+	socket_id            : 0
+	pool_sz              : 16384
+	main lcore           : 0
+	nb_pkts              : 298257152
+	nb_timers            : 100000000
+	available lcores     : {0 1 2 3 5 6 7 8 9 10 11 12 13 14 15 16 17 18 }
+	nb_flows             : 64
+	worker deq depth     : 1
+	fwd_latency          : false
+	nb_prod_lcores       : 1
+	producer lcores      : {1 }
+	nb_worker_lcores     : 16
+	worker lcores        : {2 3 5 6 7 8 9 10 11 12 13 14 15 16 17 18 }
+	nb_stages            : 2
+	nb_evdev_ports       : 17
+	nb_evdev_queues      : 2
+	queue_priority       : false
+	sched_type_list      : {P P }
+	prod_type            : Synthetic producer lcores
+	prod_enq_burst_sz    : 1
+[32m2.472 mpps avg 2.472 mpps[0m[32m2.490 mpps avg 2.481 mpps[0m[32m2.476 mpps avg 2.479 mpps[0m[32m2.484 mpps avg 2.480 mpps[0m[32m2.483 mpps avg 2.481 mpps[0m[32m2.484 mpps avg 2.481 mpps[0m[32m2.485 mpps avg 2.482 mpps[0m[32m2.485 mpps avg 2.482 mpps[0m[32m2.483 mpps avg 2.482 mpps[0m[32m2.500 mpps avg 2.484 mpps[0m[32m2.502 mpps avg 2.486 mpps[0m[32m2.495 mpps avg 2.486 mpps[0m[32m2.494 mpps avg 2.487 mpps[0m[32m2.499 mpps avg 2.488 mpps[0m[32m2.493 mpps avg 2.488 mpps[0m[32m2.497 mpps avg 2.489 mpps[0m[32m2.493 mpps avg 2.489 mpps[0m[32m2.497 mpps avg 2.489 mpps[0m[32m2.495 mpps avg 2.490 mpps[0m[32m2.495 mpps avg 2.490 mpps[0m[32m2.495 mpps avg 2.490 mpps[0m[32m2.489 mpps avg 2.490 mpps[0m[32m2.492 mpps avg 2.490 mpps[0m[32m2.490 mpps avg 2.490 mpps[0m[32m2.491 mpps avg 2.490 mpps[0m[32m2.497 mpps avg 2.491 mpps[0m[32m2.492 mpps avg 2.491 mpps[0m[32m2.501 mpps avg 2.491 mpps[0m[32m2.497 mpps avg 2.491 mpps[0m[32m2.511 mpps avg 2.492 mpps[0m[32m2.496 mpps avg 2.492 mpps[0m[32m2.504 mpps avg 2.492 mpps[0m[32m2.510 mpps avg 2.493 mpps[0m[32m2.503 mpps avg 2.493 mpps[0m[32m2.501 mpps avg 2.493 mpps[0m[32m2.503 mpps avg 2.494 mpps[0m[32m2.507 mpps avg 2.494 mpps[0m[32m2.505 mpps avg 2.494 mpps[0m[32m2.504 mpps avg 2.495 mpps[0m[32m2.508 mpps avg 2.495 mpps[0m[32m2.501 mpps avg 2.495 mpps[0m[32m2.501 mpps avg 2.495 mpps[0m[32m2.500 mpps avg 2.495 mpps[0m[32m2.507 mpps avg 2.496 mpps[0m[32m2.495 mpps avg 2.496 mpps[0m[32m2.493 mpps avg 2.495 mpps[0m[32m2.504 mpps avg 2.496 mpps[0m[32m2.506 mpps avg 2.496 mpps[0m[32m2.500 mpps avg 2.496 mpps[0m[32m2.502 mpps avg 2.496 mpps[0m[32m2.510 mpps avg 2.496 mpps[0m[32m2.508 mpps avg 2.497 mpps[0m[32m2.507 mpps avg 2.497 mpps[0m[32m2.507 mpps avg 2.497 mpps[0m[32m2.502 mpps avg 2.497 mpps[0m[32m2.495 mpps avg 2.497 mpps[0m[32m2.505 mpps avg 2.497 mpps[0m[32m2.506 mpps avg 2.497 mpps[0m[32m2.496 mpps avg 2.497 mpps[0m[32m2.507 mpps avg 2.497 mpps[0m[32m2.501 mpps avg 2.498 mpps[0m[32m2.504 mpps avg 2.498 mpps[0m[32m2.501 mpps avg 2.498 mpps[0m[32m2.504 mpps avg 2.498 mpps[0m[32m2.506 mpps avg 2.498 mpps[0m[32m2.504 mpps avg 2.498 mpps[0m[32m2.509 mpps avg 2.498 mpps[0m[32m2.501 mpps avg 2.498 mpps[0m[32m2.503 mpps avg 2.498 mpps[0m[32m2.501 mpps avg 2.498 mpps[0m[32m2.510 mpps avg 2.498 mpps[0m[32m2.505 mpps avg 2.499 mpps[0m[32m2.505 mpps avg 2.499 mpps[0m[32m2.508 mpps avg 2.499 mpps[0m[32m2.507 mpps avg 2.499 mpps[0m[32m2.506 mpps avg 2.499 mpps[0m[32m2.513 mpps avg 2.499 mpps[0m[32m2.505 mpps avg 2.499 mpps[0m[32m2.510 mpps avg 2.499 mpps[0m[32m2.516 mpps avg 2.500 mpps[0m[32m2.514 mpps avg 2.500 mpps[0m[32m2.513 mpps avg 2.500 mpps[0m[32m2.506 mpps avg 2.500 mpps[0m[32m2.514 mpps avg 2.500 mpps[0m[32m2.512 mpps avg 2.500 mpps[0m[32m2.511 mpps avg 2.500 mpps[0m[32m2.518 mpps avg 2.501 mpps[0m[32m2.505 mpps avg 2.501 mpps[0m[32m2.507 mpps avg 2.501 mpps[0m[32m2.506 mpps avg 2.501 mpps[0m[32m2.502 mpps avg 2.501 mpps[0m[32m2.498 mpps avg 2.501 mpps[0m[32m2.508 mpps avg 2.501 mpps[0m[32m2.507 mpps avg 2.501 mpps[0m[32m2.508 mpps avg 2.501 mpps[0m[32m2.505 mpps avg 2.501 mpps[0m[32m2.519 mpps avg 2.501 mpps[0m[32m2.502 mpps avg 2.501 mpps[0m[32m2.506 mpps avg 2.501 mpps[0m[32m2.508 mpps avg 2.501 mpps[0m[32m2.513 mpps avg 2.501 mpps[0m[32m2.506 mpps avg 2.502 mpps[0m[32m2.509 mpps avg 2.502 mpps[0m[32m2.510 mpps avg 2.502 mpps[0m[32m2.503 mpps avg 2.502 mpps[0m[32m2.492 mpps avg 2.502 mpps[0m[32m2.507 mpps avg 2.502 mpps[0m[32m2.509 mpps avg 2.502 mpps[0m[32m2.499 mpps avg 2.502 mpps[0m[32m2.501 mpps avg 2.502 mpps[0m[32m2.507 mpps avg 2.502 mpps[0m[32m2.506 mpps avg 2.502 mpps[0m[32m2.491 mpps avg 2.502 mpps[0m[32m2.496 mpps avg 2.502 mpps[0m[32m2.496 mpps avg 2.502 mpps[0m[32m2.490 mpps avg 2.501 mpps[0m[32m2.487 mpps avg 2.501 mpps[0m[32m2.505 mpps avg 2.501 mpps[0m[32m2.489 mpps avg 2.501 mpps[0m[32m0.603 mpps avg 2.485 mpps[0m
+Packet distribution across worker cores :
+Worker 0 packets: [32m11c7311 [0mpercentage:[32m 6.25[0m
+Worker 1 packets: [32m11c73dd [0mpercentage:[32m 6.25[0m
+Worker 2 packets: [32m11c7475 [0mpercentage:[32m 6.25[0m
+Worker 3 packets: [32m11c7452 [0mpercentage:[32m 6.25[0m
+Worker 4 packets: [32m11c7462 [0mpercentage:[32m 6.25[0m
+Worker 5 packets: [32m11c73b8 [0mpercentage:[32m 6.25[0m
+Worker 6 packets: [32m11c73cb [0mpercentage:[32m 6.25[0m
+Worker 7 packets: [32m11c7394 [0mpercentage:[32m 6.25[0m
+Worker 8 packets: [32m11c7383 [0mpercentage:[32m 6.25[0m
+Worker 9 packets: [32m11c7337 [0mpercentage:[32m 6.25[0m
+Worker 10 packets: [32m11c72ed [0mpercentage:[32m 6.25[0m
+Worker 11 packets: [32m11c7295 [0mpercentage:[32m 6.25[0m
+Worker 12 packets: [32m11c7247 [0mpercentage:[32m 6.25[0m
+Worker 13 packets: [32m11c46f6 [0mpercentage:[32m 6.25[0m
+Worker 14 packets: [32m11c7290 [0mpercentage:[32m 6.25[0m
+Worker 15 packets: [32m11c73c9 [0mpercentage:[32m 6.25[0m
+Result: [32mSuccess[0m

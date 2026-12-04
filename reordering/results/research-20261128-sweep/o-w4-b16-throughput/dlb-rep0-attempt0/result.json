@@ -1,0 +1,71 @@
+{
+  "command": [
+    "/home/pgpatel/ECE592_Finalproject/reordering/dlb/dpdk/dpdk-stable-25.11.2/build/app/dpdk-test-eventdev",
+    "-l",
+    "0,1,2,3,5,6,4",
+    "--main-lcore",
+    "0",
+    "--no-pci",
+    "--file-prefix=eventbench_2537990",
+    "--vdev=dlb2_event",
+    "--no-huge",
+    "--",
+    "--test=perf_queue",
+    "--dev=0",
+    "--socket_id=0",
+    "--plcores=1",
+    "--wlcores=2,3,5,6",
+    "--stlist=o,o",
+    "--nb_pkts=68458240",
+    "--nb_flows=64",
+    "--pool_sz=16384",
+    "--prod_enq_burst_sz=16",
+    "--worker_deq_depth=16"
+  ],
+  "wall_seconds": 23.208270475268364,
+  "returncode": 0,
+  "timeout": false,
+  "load_before": "11.74 11.75 11.93 3/3171 2600590\n",
+  "load_after": "11.85 11.79 11.94 5/3171 2600769\n",
+  "power_error": null,
+  "package0_joules": 2728.061864,
+  "package1_joules": 2458.673149,
+  "package_combined_joules": 5186.7350129999995,
+  "package_combined_watts": 223.48649454629486,
+  "perf": {
+    "cycles": {
+      "value": 314558190881.0,
+      "raw": "314558190881,,cycles,116757016169,100.00,,"
+    },
+    "instructions": {
+      "value": 440729671481.0,
+      "raw": "440729671481,,instructions,116757016169,100.00,1.40,insn per cycle"
+    },
+    "cache-misses": {
+      "value": 580356.0,
+      "raw": "580356,,cache-misses,116757016169,100.00,,"
+    },
+    "context-switches": {
+      "value": 824.0,
+      "raw": "824,,context-switches,116757016169,100.00,,"
+    },
+    "cpu-migrations": {
+      "value": 8.0,
+      "raw": "8,,cpu-migrations,116757016169,100.00,,"
+    }
+  },
+  "workers": 4,
+  "burst": 16,
+  "schedule": "o",
+  "mode": "throughput",
+  "backend": "dlb",
+  "path": "/home/pgpatel/ECE592_Finalproject/reordering/results/research-20261128-sweep/o-w4-b16-throughput/dlb-rep0-attempt0",
+  "primary": false,
+  "completed": 68458240,
+  "samples": 23,
+  "reported_mpps": 2.976,
+  "forward_latency_us": null,
+  "valid": true,
+  "wall_mpps": 2.9497346677750835,
+  "package_nj_per_event": 75764.94828087898
+}

@@ -1,0 +1,27 @@
+EAL: Detected CPU lcores: 111
+EAL: Detected NUMA nodes: 2
+EAL: Detected static linkage of DPDK
+EAL: Multi-process socket /run/user/393440/dpdk/eventbench_2509171/mp_socket
+EAL: Selected IOVA mode 'VA'
+EAL: VFIO support initialized
+EAL: Initialising DLB2 dlb2_event on NUMA node 0EVENTDEV_DLB2: dlb2_hw_create_ldb_queuedlb2: create LB event queue error, ret=-22 (driver status: DLB2_ST_SEQUENCE_NUMBERS_UNAVAILABLE)
+EVENTDEV_DLB2: dlb2_eventdev_ldb_queue_setupFailed to create the load-balanced queue
+[31merror: order_queue_eventdev_setup() failed to setup queue0 eventdev 0[0m
+[31merror: main() order_queue: eventdev setup failed[0m
+	driver               : dlb2_event
+	test                 : order_queue
+	dev                  : 0
+	verbose_level        : 1
+	socket_id            : 0
+	pool_sz              : 16384
+	main lcore           : 0
+	nb_pkts              : 1000000
+	nb_timers            : 100000000
+	available lcores     : {0 1 2 4 }
+	nb_flows             : 1024
+	worker deq depth     : 1
+	producer lcores      : {1 }
+	nb_worker_lcores     : 1
+	worker lcores        : {2 }
+	nb_evdev_ports       : 2
+	nb_evdev_queues      : 2

@@ -1,0 +1,38 @@
+EAL: Detected CPU lcores: 111
+EAL: Detected NUMA nodes: 2
+EAL: Detected static linkage of DPDK
+EAL: Multi-process socket /run/user/393440/dpdk/eventbench_2537990/mp_socket
+EAL: Selected IOVA mode 'VA'
+EAL: VFIO support initialized
+EAL: Initialising DLB2 dlb2_event on NUMA node 0[33menabled queue priority for latency measurement[0m
+	driver               : dlb2_event
+	test                 : perf_queue
+	dev                  : 0
+	verbose_level        : 1
+	socket_id            : 0
+	pool_sz              : 16384
+	main lcore           : 0
+	nb_pkts              : 136730112
+	nb_timers            : 100000000
+	available lcores     : {0 1 2 3 4 5 6 }
+	nb_flows             : 64
+	worker deq depth     : 1
+	fwd_latency          : true
+	nb_prod_lcores       : 1
+	producer lcores      : {1 }
+	nb_worker_lcores     : 4
+	worker lcores        : {2 3 5 6 }
+	nb_stages            : 2
+	nb_evdev_ports       : 5
+	nb_evdev_queues      : 2
+	queue_priority       : true
+	sched_type_list      : {P P }
+	prod_type            : Synthetic producer lcores
+	prod_enq_burst_sz    : 1
+[32m3.404 mpps avg 3.404 mpps [avg fwd latency 57.804 us] [0m[32m3.408 mpps avg 3.406 mpps [avg fwd latency 130.190 us] [0m[32m3.406 mpps avg 3.406 mpps [avg fwd latency 149.637 us] [0m[32m3.404 mpps avg 3.405 mpps [avg fwd latency 161.297 us] [0m[32m3.406 mpps avg 3.406 mpps [avg fwd latency 164.297 us] [0m[32m3.410 mpps avg 3.406 mpps [avg fwd latency 177.745 us] [0m[32m3.408 mpps avg 3.407 mpps [avg fwd latency 188.932 us] [0m[32m3.407 mpps avg 3.407 mpps [avg fwd latency 196.832 us] [0m[32m3.410 mpps avg 3.407 mpps [avg fwd latency 209.023 us] [0m[32m3.408 mpps avg 3.407 mpps [avg fwd latency 225.479 us] [0m[32m3.405 mpps avg 3.407 mpps [avg fwd latency 264.758 us] [0m[32m3.407 mpps avg 3.407 mpps [avg fwd latency 316.035 us] [0m[32m3.409 mpps avg 3.407 mpps [avg fwd latency 371.546 us] [0m[32m3.406 mpps avg 3.407 mpps [avg fwd latency 439.842 us] [0m[32m3.407 mpps avg 3.407 mpps [avg fwd latency 509.386 us] [0m[32m3.409 mpps avg 3.407 mpps [avg fwd latency 583.708 us] [0m[32m3.408 mpps avg 3.407 mpps [avg fwd latency 664.984 us] [0m[32m3.405 mpps avg 3.407 mpps [avg fwd latency 749.493 us] [0m[32m3.404 mpps avg 3.407 mpps [avg fwd latency 820.341 us] [0m[32m3.410 mpps avg 3.407 mpps [avg fwd latency 886.282 us] [0m[32m3.407 mpps avg 3.407 mpps [avg fwd latency 950.244 us] [0m[32m3.406 mpps avg 3.407 mpps [avg fwd latency 1006.924 us] [0m[32m3.407 mpps avg 3.407 mpps [avg fwd latency 1060.621 us] [0m[32m3.405 mpps avg 3.407 mpps [avg fwd latency 1107.676 us] [0m[32m3.405 mpps avg 3.407 mpps [avg fwd latency 1151.192 us] [0m[32m3.406 mpps avg 3.407 mpps [avg fwd latency 1193.340 us] [0m[32m3.404 mpps avg 3.407 mpps [avg fwd latency 1231.109 us] [0m[32m3.407 mpps avg 3.407 mpps [avg fwd latency 1265.296 us] [0m[32m3.405 mpps avg 3.407 mpps [avg fwd latency 1296.480 us] [0m[32m3.405 mpps avg 3.407 mpps [avg fwd latency 1327.575 us] [0m[32m3.405 mpps avg 3.407 mpps [avg fwd latency 1356.943 us] [0m[32m3.406 mpps avg 3.407 mpps [avg fwd latency 1383.906 us] [0m[32m3.407 mpps avg 3.407 mpps [avg fwd latency 1409.573 us] [0m[32m3.406 mpps avg 3.407 mpps [avg fwd latency 1433.824 us] [0m[32m3.406 mpps avg 3.406 mpps [avg fwd latency 1456.161 us] [0m[32m3.405 mpps avg 3.406 mpps [avg fwd latency 1475.454 us] [0m[32m3.408 mpps avg 3.406 mpps [avg fwd latency 1496.332 us] [0m[32m3.407 mpps avg 3.407 mpps [avg fwd latency 1515.547 us] [0m[32m3.405 mpps avg 3.406 mpps [avg fwd latency 1533.182 us] [0m[32m3.408 mpps avg 3.407 mpps [avg fwd latency 1550.533 us] [0m[32m0.469 mpps avg 3.335 mpps [avg fwd latency 1552.865 us] [0m
+Packet distribution across worker cores :
+Worker 0 packets: [32m20a0ac6 [0mpercentage:[32m 25.02[0m
+Worker 1 packets: [32m2080e57 [0mpercentage:[32m 24.93[0m
+Worker 2 packets: [32m20989a5 [0mpercentage:[32m 25.00[0m
+Worker 3 packets: [32m20ab33e [0mpercentage:[32m 25.05[0m
+Result: [32mSuccess[0m

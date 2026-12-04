@@ -1,0 +1,56 @@
+{
+  "command": [
+    "/home/pgpatel/ECE592_Finalproject/reordering/benchmarks/research/build/arrival",
+    "-l",
+    "8,9,11,14,16,18,26",
+    "--main-lcore",
+    "8",
+    "--no-huge",
+    "--no-pci",
+    "--file-prefix=arrival_2859949",
+    "--vdev=dlb2_event",
+    "--",
+    "--workers=14,16,18,26",
+    "--producer=9",
+    "--service=11",
+    "--schedule=p",
+    "--rate=700667",
+    "--seconds=30",
+    "--burst=1",
+    "--flows=64",
+    "--sequences=64",
+    "--priority=0"
+  ],
+  "wall_seconds": 30.38342127390206,
+  "returncode": 0,
+  "timeout": false,
+  "load_before": "12.27 10.02 8.31 7/3075 2860862\n",
+  "load_after": "11.93 10.16 8.42 9/3076 2860928\n",
+  "power_error": null,
+  "package0_joules": 4692.14259,
+  "package1_joules": 3226.33073,
+  "package_combined_joules": 7918.473320000001,
+  "package_combined_watts": 260.6182249397174,
+  "perf": {
+    "cycles": {
+      "value": 404421852700.0,
+      "raw": "404421852700,,cycles,150207325897,100.00,,"
+    },
+    "instructions": {
+      "value": 604278202565.0,
+      "raw": "604278202565,,instructions,150207325897,100.00,1.49,insn per cycle"
+    },
+    "cache-misses": {
+      "value": 42106291.0,
+      "raw": "42106291,,cache-misses,150207325897,100.00,,"
+    },
+    "context-switches": {
+      "value": 28687.0,
+      "raw": "28687,,context-switches,150207325897,100.00,,"
+    },
+    "cpu-migrations": {
+      "value": 8.0,
+      "raw": "8,,cpu-migrations,150207325897,100.00,,"
+    }
+  }
+}

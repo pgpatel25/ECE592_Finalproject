@@ -1,0 +1,38 @@
+EAL: Detected CPU lcores: 111
+EAL: Detected NUMA nodes: 2
+EAL: Detected static linkage of DPDK
+EAL: Multi-process socket /run/user/393440/dpdk/eventbench_2509478/mp_socket
+EAL: Selected IOVA mode 'VA'
+EAL: VFIO support initialized
+EAL: Initialising DLB2 dlb2_event on NUMA node 0[33menabled queue priority for latency measurement[0m
+	driver               : dlb2_event
+	test                 : perf_queue
+	dev                  : 0
+	verbose_level        : 1
+	socket_id            : 0
+	pool_sz              : 16384
+	main lcore           : 0
+	nb_pkts              : 32000000
+	nb_timers            : 100000000
+	available lcores     : {0 1 2 3 4 5 6 }
+	nb_flows             : 64
+	worker deq depth     : 1
+	fwd_latency          : true
+	nb_prod_lcores       : 1
+	producer lcores      : {1 }
+	nb_worker_lcores     : 4
+	worker lcores        : {2 3 5 6 }
+	nb_stages            : 2
+	nb_evdev_ports       : 5
+	nb_evdev_queues      : 2
+	queue_priority       : true
+	sched_type_list      : {P P }
+	prod_type            : Synthetic producer lcores
+	prod_enq_burst_sz    : 1
+[32m3.451 mpps avg 3.451 mpps [avg fwd latency 243.726 us] [0m[32m3.452 mpps avg 3.451 mpps [avg fwd latency 683.431 us] [0m[32m3.456 mpps avg 3.453 mpps [avg fwd latency 1168.067 us] [0m[32m3.454 mpps avg 3.453 mpps [avg fwd latency 1433.398 us] [0m[32m3.451 mpps avg 3.453 mpps [avg fwd latency 1592.461 us] [0m[32m3.453 mpps avg 3.453 mpps [avg fwd latency 1698.312 us] [0m[32m3.452 mpps avg 3.453 mpps [avg fwd latency 1774.615 us] [0m[32m3.455 mpps avg 3.453 mpps [avg fwd latency 1831.035 us] [0m[32m3.454 mpps avg 3.453 mpps [avg fwd latency 1875.073 us] [0m[32m0.921 mpps avg 3.200 mpps [avg fwd latency 1884.722 us] [0m
+Packet distribution across worker cores :
+Worker 0 packets: [32m7b05e6 [0mpercentage:[32m 25.20[0m
+Worker 1 packets: [32m7964dc [0mpercentage:[32m 24.86[0m
+Worker 2 packets: [32m79e833 [0mpercentage:[32m 24.97[0m
+Worker 3 packets: [32m79f50b [0mpercentage:[32m 24.98[0m
+Result: [32mSuccess[0m

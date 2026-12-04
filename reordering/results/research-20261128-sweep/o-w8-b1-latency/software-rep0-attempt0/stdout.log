@@ -1,0 +1,42 @@
+EAL: Detected CPU lcores: 111
+EAL: Detected NUMA nodes: 2
+EAL: Detected static linkage of DPDK
+EAL: Multi-process socket /run/user/393440/dpdk/eventbench_2537990/mp_socket
+EAL: Selected IOVA mode 'VA'
+EAL: VFIO support initialized
+[33menabled queue priority for latency measurement[0m
+	driver               : event_sw
+	test                 : perf_queue
+	dev                  : 0
+	verbose_level        : 1
+	socket_id            : 0
+	pool_sz              : 16384
+	main lcore           : 0
+	nb_pkts              : 78190336
+	nb_timers            : 100000000
+	available lcores     : {0 1 2 3 5 6 7 8 9 10 }
+	nb_flows             : 64
+	worker deq depth     : 1
+	fwd_latency          : true
+	nb_prod_lcores       : 1
+	producer lcores      : {1 }
+	nb_worker_lcores     : 8
+	worker lcores        : {2 3 5 6 7 8 9 10 }
+	nb_stages            : 2
+	nb_evdev_ports       : 9
+	nb_evdev_queues      : 2
+	queue_priority       : true
+	sched_type_list      : {O O }
+	prod_type            : Synthetic producer lcores
+	prod_enq_burst_sz    : 1
+[32m2.006 mpps avg 2.006 mpps [avg fwd latency 1.946 us] [0m[32m2.007 mpps avg 2.006 mpps [avg fwd latency 1.936 us] [0m[32m2.013 mpps avg 2.009 mpps [avg fwd latency 1.935 us] [0m[32m2.010 mpps avg 2.009 mpps [avg fwd latency 1.934 us] [0m[32m2.002 mpps avg 2.008 mpps [avg fwd latency 1.936 us] [0m[32m2.015 mpps avg 2.009 mpps [avg fwd latency 1.934 us] [0m[32m2.014 mpps avg 2.009 mpps [avg fwd latency 1.932 us] [0m[32m2.015 mpps avg 2.010 mpps [avg fwd latency 1.931 us] [0m[32m2.022 mpps avg 2.011 mpps [avg fwd latency 1.931 us] [0m[32m2.018 mpps avg 2.012 mpps [avg fwd latency 1.931 us] [0m[32m2.017 mpps avg 2.013 mpps [avg fwd latency 1.931 us] [0m[32m2.020 mpps avg 2.013 mpps [avg fwd latency 1.930 us] [0m[32m2.017 mpps avg 2.013 mpps [avg fwd latency 1.930 us] [0m[32m2.020 mpps avg 2.014 mpps [avg fwd latency 1.929 us] [0m[32m2.016 mpps avg 2.014 mpps [avg fwd latency 1.929 us] [0m[32m1.992 mpps avg 2.013 mpps [avg fwd latency 1.930 us] [0m[32m2.020 mpps avg 2.013 mpps [avg fwd latency 1.929 us] [0m[32m2.019 mpps avg 2.013 mpps [avg fwd latency 1.929 us] [0m[32m2.012 mpps avg 2.013 mpps [avg fwd latency 1.929 us] [0m[32m2.008 mpps avg 2.013 mpps [avg fwd latency 1.929 us] [0m[32m2.013 mpps avg 2.013 mpps [avg fwd latency 1.929 us] [0m[32m2.019 mpps avg 2.013 mpps [avg fwd latency 1.929 us] [0m[32m2.014 mpps avg 2.013 mpps [avg fwd latency 1.929 us] [0m[32m2.010 mpps avg 2.013 mpps [avg fwd latency 1.929 us] [0m[32m2.013 mpps avg 2.013 mpps [avg fwd latency 1.929 us] [0m[32m2.017 mpps avg 2.013 mpps [avg fwd latency 1.929 us] [0m[32m2.016 mpps avg 2.013 mpps [avg fwd latency 1.929 us] [0m[32m2.005 mpps avg 2.013 mpps [avg fwd latency 1.929 us] [0m[32m2.008 mpps avg 2.013 mpps [avg fwd latency 1.929 us] [0m[32m2.010 mpps avg 2.013 mpps [avg fwd latency 1.929 us] [0m[32m2.007 mpps avg 2.013 mpps [avg fwd latency 1.929 us] [0m[32m2.004 mpps avg 2.012 mpps [avg fwd latency 1.929 us] [0m[32m2.006 mpps avg 2.012 mpps [avg fwd latency 1.929 us] [0m[32m2.000 mpps avg 2.012 mpps [avg fwd latency 1.929 us] [0m[32m2.004 mpps avg 2.012 mpps [avg fwd latency 1.930 us] [0m[32m1.996 mpps avg 2.011 mpps [avg fwd latency 1.931 us] [0m[32m2.003 mpps avg 2.011 mpps [avg fwd latency 1.931 us] [0m[32m1.605 mpps avg 2.000 mpps [avg fwd latency 1.931 us] [0m[32m1.878 mpps avg 1.997 mpps [avg fwd latency 1.931 us] [0m[32m0.302 mpps avg 1.955 mpps [avg fwd latency 1.931 us] [0m
+Packet distribution across worker cores :
+Worker 0 packets: [32m94a9c2 [0mpercentage:[32m 12.46[0m
+Worker 1 packets: [32m955e77 [0mpercentage:[32m 12.52[0m
+Worker 2 packets: [32m94e94d [0mpercentage:[32m 12.48[0m
+Worker 3 packets: [32m954bf4 [0mpercentage:[32m 12.51[0m
+Worker 4 packets: [32m951444 [0mpercentage:[32m 12.50[0m
+Worker 5 packets: [32m954c1b [0mpercentage:[32m 12.51[0m
+Worker 6 packets: [32m953ab9 [0mpercentage:[32m 12.51[0m
+Worker 7 packets: [32m953e6e [0mpercentage:[32m 12.51[0m
+Result: [32mSuccess[0m

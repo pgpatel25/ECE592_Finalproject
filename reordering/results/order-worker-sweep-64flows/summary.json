@@ -1,0 +1,716 @@
+{
+  "p-w1-throughput": {
+    "comparisons": {
+      "reported_mpps": {
+        "pairs": 5,
+        "dlb_over_software": 1.245806410390498,
+        "bootstrap_95_percent_interval": [
+          1.2308845577211394,
+          1.2761949957145815
+        ],
+        "verdict": "DLB higher"
+      },
+      "job_package_joules": {
+        "pairs": 5,
+        "dlb_over_software": 0.8116357609183641,
+        "bootstrap_95_percent_interval": [
+          0.7888775533363802,
+          0.8258164864954078
+        ],
+        "verdict": "DLB lower"
+      },
+      "job_package_watts": {
+        "pairs": 5,
+        "dlb_over_software": 0.9955631700995866,
+        "bootstrap_95_percent_interval": [
+          0.9917188201843162,
+          1.0008377482285893
+        ],
+        "verdict": "inconclusive"
+      },
+      "job_package_nj_per_event": {
+        "pairs": 5,
+        "dlb_over_software": 0.8116357609183641,
+        "bootstrap_95_percent_interval": [
+          0.7888775533363803,
+          0.8258164864954077
+        ],
+        "verdict": "DLB lower"
+      }
+    },
+    "means": {
+      "software": {
+        "reported_mpps": 0.6592,
+        "job_package_joules": 3600.3304313999997,
+        "job_package_watts": 221.7843913904322,
+        "job_package_nj_per_event": 337362.2967953523
+      },
+      "dlb": {
+        "reported_mpps": 0.821,
+        "job_package_joules": 2921.0681569999997,
+        "job_package_watts": 220.8003167360701,
+        "job_package_nj_per_event": 273713.2830772114
+      }
+    }
+  },
+  "p-w1-latency": {
+    "comparisons": {
+      "reported_mpps": {
+        "pairs": 5,
+        "dlb_over_software": 1.2592618198654721,
+        "bootstrap_95_percent_interval": [
+          1.1989589146289013,
+          1.3351359265286398
+        ],
+        "verdict": "DLB higher"
+      },
+      "job_package_joules": {
+        "pairs": 5,
+        "dlb_over_software": 0.8044201588583849,
+        "bootstrap_95_percent_interval": [
+          0.7589860571138146,
+          0.8479503413911637
+        ],
+        "verdict": "DLB lower"
+      },
+      "job_package_watts": {
+        "pairs": 5,
+        "dlb_over_software": 0.9974554466179921,
+        "bootstrap_95_percent_interval": [
+          0.9936794234999738,
+          1.001283221025138
+        ],
+        "verdict": "inconclusive"
+      },
+      "job_package_nj_per_event": {
+        "pairs": 5,
+        "dlb_over_software": 0.8044201588583848,
+        "bootstrap_95_percent_interval": [
+          0.7589860571138146,
+          0.8479503413911637
+        ],
+        "verdict": "DLB lower"
+      },
+      "forward_latency_us": {
+        "pairs": 5,
+        "dlb_over_software": 2.0475812401962474,
+        "bootstrap_95_percent_interval": [
+          1.9233367383165383,
+          2.1565867397015266
+        ],
+        "verdict": "DLB higher"
+      }
+    },
+    "means": {
+      "software": {
+        "reported_mpps": 0.6532,
+        "job_package_joules": 3641.9251246,
+        "job_package_watts": 221.63457773218937,
+        "job_package_nj_per_event": 341259.850505997,
+        "forward_latency_us": 0.864
+      },
+      "dlb": {
+        "reported_mpps": 0.821,
+        "job_package_joules": 2924.1061984000003,
+        "job_package_watts": 221.07367083241934,
+        "job_package_nj_per_event": 273997.9571214393,
+        "forward_latency_us": 1.7658
+      }
+    }
+  },
+  "p-w2-throughput": {
+    "comparisons": {
+      "reported_mpps": {
+        "pairs": 5,
+        "dlb_over_software": 1.6,
+        "bootstrap_95_percent_interval": [
+          1.6,
+          1.6
+        ],
+        "verdict": "DLB higher"
+      },
+      "job_package_joules": {
+        "pairs": 5,
+        "dlb_over_software": 0.6368315986638302,
+        "bootstrap_95_percent_interval": [
+          0.635778490380773,
+          0.6384149315830228
+        ],
+        "verdict": "DLB lower"
+      },
+      "job_package_watts": {
+        "pairs": 5,
+        "dlb_over_software": 0.9988282070983532,
+        "bootstrap_95_percent_interval": [
+          0.9971842673770864,
+          1.0012597096265041
+        ],
+        "verdict": "inconclusive"
+      },
+      "job_package_nj_per_event": {
+        "pairs": 5,
+        "dlb_over_software": 0.6368315986638302,
+        "bootstrap_95_percent_interval": [
+          0.635778490380773,
+          0.6384149315830228
+        ],
+        "verdict": "DLB lower"
+      }
+    },
+    "means": {
+      "software": {
+        "reported_mpps": 1.0,
+        "job_package_joules": 3577.8450886,
+        "job_package_watts": 223.16249384684326,
+        "job_package_nj_per_event": 223615.3180375
+      },
+      "dlb": {
+        "reported_mpps": 1.6,
+        "job_package_joules": 2278.493398,
+        "job_package_watts": 222.90181454872848,
+        "job_package_nj_per_event": 142405.83737500003
+      }
+    }
+  },
+  "p-w2-latency": {
+    "comparisons": {
+      "reported_mpps": {
+        "pairs": 5,
+        "dlb_over_software": 1.659457784028412,
+        "bootstrap_95_percent_interval": [
+          1.6195787055569442,
+          1.7003188097768334
+        ],
+        "verdict": "DLB higher"
+      },
+      "job_package_joules": {
+        "pairs": 5,
+        "dlb_over_software": 0.6147302177119229,
+        "bootstrap_95_percent_interval": [
+          0.5989119069701511,
+          0.6309663177008465
+        ],
+        "verdict": "DLB lower"
+      },
+      "job_package_watts": {
+        "pairs": 5,
+        "dlb_over_software": 0.9998679485067093,
+        "bootstrap_95_percent_interval": [
+          0.99680245959137,
+          1.0030101998341217
+        ],
+        "verdict": "inconclusive"
+      },
+      "job_package_nj_per_event": {
+        "pairs": 5,
+        "dlb_over_software": 0.6147302177119229,
+        "bootstrap_95_percent_interval": [
+          0.5989119069701511,
+          0.6309663177008465
+        ],
+        "verdict": "DLB lower"
+      },
+      "forward_latency_us": {
+        "pairs": 5,
+        "dlb_over_software": 30.47335145015141,
+        "bootstrap_95_percent_interval": [
+          20.69140110222502,
+          48.52819178755146
+        ],
+        "verdict": "DLB higher"
+      }
+    },
+    "means": {
+      "software": {
+        "reported_mpps": 0.9646,
+        "job_package_joules": 3715.1122178,
+        "job_package_watts": 223.36700989249226,
+        "job_package_nj_per_event": 232194.5136125,
+        "forward_latency_us": 1.0708
+      },
+      "dlb": {
+        "reported_mpps": 1.6,
+        "job_package_joules": 2282.8521637999997,
+        "job_package_watts": 223.33893133422865,
+        "job_package_nj_per_event": 142678.26023749998,
+        "forward_latency_us": 37.5038
+      }
+    }
+  },
+  "p-w4-throughput": {
+    "comparisons": {
+      "reported_mpps": {
+        "pairs": 5,
+        "dlb_over_software": 2.139014855614834,
+        "bootstrap_95_percent_interval": [
+          2.099737532808399,
+          2.179026893147627
+        ],
+        "verdict": "DLB higher"
+      },
+      "job_package_joules": {
+        "pairs": 5,
+        "dlb_over_software": 0.47629691028167753,
+        "bootstrap_95_percent_interval": [
+          0.4660497963506619,
+          0.48676932920099575
+        ],
+        "verdict": "DLB lower"
+      },
+      "job_package_watts": {
+        "pairs": 5,
+        "dlb_over_software": 0.9990972568549935,
+        "bootstrap_95_percent_interval": [
+          0.9958030076197931,
+          1.0024690154768112
+        ],
+        "verdict": "inconclusive"
+      },
+      "job_package_nj_per_event": {
+        "pairs": 5,
+        "dlb_over_software": 0.47629691028167753,
+        "bootstrap_95_percent_interval": [
+          0.4660497963506619,
+          0.4867693292009958
+        ],
+        "verdict": "DLB lower"
+      }
+    },
+    "means": {
+      "software": {
+        "reported_mpps": 1.4964,
+        "job_package_joules": 4842.2919982,
+        "job_package_watts": 225.776773079394,
+        "job_package_nj_per_event": 151321.62494375
+      },
+      "dlb": {
+        "reported_mpps": 3.2,
+        "job_package_joules": 2305.7173642000002,
+        "job_package_watts": 225.57362079445875,
+        "job_package_nj_per_event": 72053.66763125
+      }
+    }
+  },
+  "p-w4-latency": {
+    "comparisons": {
+      "reported_mpps": {
+        "pairs": 5,
+        "dlb_over_software": 2.239243541747897,
+        "bootstrap_95_percent_interval": [
+          2.1993127147766325,
+          2.279899354725879
+        ],
+        "verdict": "DLB higher"
+      },
+      "job_package_joules": {
+        "pairs": 5,
+        "dlb_over_software": 0.45587090674933195,
+        "bootstrap_95_percent_interval": [
+          0.44699446521952163,
+          0.4649236171602198
+        ],
+        "verdict": "DLB lower"
+      },
+      "job_package_watts": {
+        "pairs": 5,
+        "dlb_over_software": 1.000792853071299,
+        "bootstrap_95_percent_interval": [
+          0.9960727625652721,
+          1.0056211675931197
+        ],
+        "verdict": "inconclusive"
+      },
+      "job_package_nj_per_event": {
+        "pairs": 5,
+        "dlb_over_software": 0.4558709067493319,
+        "bootstrap_95_percent_interval": [
+          0.44699446521952163,
+          0.4649236171602198
+        ],
+        "verdict": "DLB lower"
+      },
+      "forward_latency_us": {
+        "pairs": 5,
+        "dlb_over_software": 166.69807684766002,
+        "bootstrap_95_percent_interval": [
+          45.61459304156648,
+          609.1964648108607
+        ],
+        "verdict": "DLB higher"
+      }
+    },
+    "means": {
+      "software": {
+        "reported_mpps": 1.4294,
+        "job_package_joules": 5065.472725600001,
+        "job_package_watts": 225.67533391041158,
+        "job_package_nj_per_event": 158296.02267500001,
+        "forward_latency_us": 1.4112
+      },
+      "dlb": {
+        "reported_mpps": 3.2,
+        "job_package_joules": 2308.6538188,
+        "job_package_watts": 225.85465174389762,
+        "job_package_nj_per_event": 72145.4318375,
+        "forward_latency_us": 600.1216
+      }
+    }
+  },
+  "o-w1-throughput": {
+    "comparisons": {
+      "reported_mpps": {
+        "pairs": 5,
+        "dlb_over_software": 1.3224050634179962,
+        "bootstrap_95_percent_interval": [
+          1.3073248407643312,
+          1.3530893743896957
+        ],
+        "verdict": "DLB higher"
+      },
+      "job_package_joules": {
+        "pairs": 5,
+        "dlb_over_software": 0.7636689132417128,
+        "bootstrap_95_percent_interval": [
+          0.7485317251747816,
+          0.7729418230564686
+        ],
+        "verdict": "DLB lower"
+      },
+      "job_package_watts": {
+        "pairs": 5,
+        "dlb_over_software": 0.9947696432965966,
+        "bootstrap_95_percent_interval": [
+          0.9911067077859004,
+          0.9984691933717346
+        ],
+        "verdict": "DLB lower"
+      },
+      "job_package_nj_per_event": {
+        "pairs": 5,
+        "dlb_over_software": 0.7636689132417128,
+        "bootstrap_95_percent_interval": [
+          0.7485317251747815,
+          0.7729418230564686
+        ],
+        "verdict": "DLB lower"
+      }
+    },
+    "means": {
+      "software": {
+        "reported_mpps": 0.621,
+        "job_package_joules": 3816.8990668,
+        "job_package_watts": 221.49149352947322,
+        "job_package_nj_per_event": 357655.45978260867
+      },
+      "dlb": {
+        "reported_mpps": 0.821,
+        "job_package_joules": 2914.1533428000002,
+        "job_package_watts": 220.33270073813577,
+        "job_package_nj_per_event": 273065.34321589203
+      }
+    }
+  },
+  "o-w1-latency": {
+    "comparisons": {
+      "reported_mpps": {
+        "pairs": 5,
+        "dlb_over_software": 1.2449016596179396,
+        "bootstrap_95_percent_interval": [
+          1.1989589146289013,
+          1.2916661409036012
+        ],
+        "verdict": "DLB higher"
+      },
+      "job_package_joules": {
+        "pairs": 5,
+        "dlb_over_software": 0.8107206121977321,
+        "bootstrap_95_percent_interval": [
+          0.7831572609184785,
+          0.8392540602527627
+        ],
+        "verdict": "DLB lower"
+      },
+      "job_package_watts": {
+        "pairs": 5,
+        "dlb_over_software": 0.9939205790814196,
+        "bootstrap_95_percent_interval": [
+          0.9895994607506595,
+          0.9967278583194759
+        ],
+        "verdict": "DLB lower"
+      },
+      "job_package_nj_per_event": {
+        "pairs": 5,
+        "dlb_over_software": 0.810720612197732,
+        "bootstrap_95_percent_interval": [
+          0.7831572609184785,
+          0.8392540602527628
+        ],
+        "verdict": "DLB lower"
+      },
+      "forward_latency_us": {
+        "pairs": 5,
+        "dlb_over_software": 1.9896260116875923,
+        "bootstrap_95_percent_interval": [
+          1.8785910033715902,
+          2.089501827531825
+        ],
+        "verdict": "DLB higher"
+      }
+    },
+    "means": {
+      "software": {
+        "reported_mpps": 0.6602,
+        "job_package_joules": 3605.7689674000003,
+        "job_package_watts": 222.19671536141257,
+        "job_package_nj_per_event": 337871.9047413793,
+        "forward_latency_us": 0.8912
+      },
+      "dlb": {
+        "reported_mpps": 0.821,
+        "job_package_joules": 2920.6039732,
+        "job_package_watts": 220.8438257717047,
+        "job_package_nj_per_event": 273669.78759370313,
+        "forward_latency_us": 1.7698
+      }
+    }
+  },
+  "o-w2-throughput": {
+    "comparisons": {
+      "reported_mpps": {
+        "pairs": 5,
+        "dlb_over_software": 1.5793816896488593,
+        "bootstrap_95_percent_interval": [
+          1.5389387351641814,
+          1.6
+        ],
+        "verdict": "DLB higher"
+      },
+      "job_package_joules": {
+        "pairs": 5,
+        "dlb_over_software": 0.6443233031506257,
+        "bootstrap_95_percent_interval": [
+          0.6361869509036233,
+          0.6588924852680267
+        ],
+        "verdict": "DLB lower"
+      },
+      "job_package_watts": {
+        "pairs": 5,
+        "dlb_over_software": 0.9976199928187377,
+        "bootstrap_95_percent_interval": [
+          0.993971825692803,
+          1.0009854904508328
+        ],
+        "verdict": "inconclusive"
+      },
+      "job_package_nj_per_event": {
+        "pairs": 5,
+        "dlb_over_software": 0.6443233031506257,
+        "bootstrap_95_percent_interval": [
+          0.6361869509036233,
+          0.6588924852680267
+        ],
+        "verdict": "DLB lower"
+      }
+    },
+    "means": {
+      "software": {
+        "reported_mpps": 1.0134,
+        "job_package_joules": 3535.1409378,
+        "job_package_watts": 223.3346310086678,
+        "job_package_nj_per_event": 220946.3086125
+      },
+      "dlb": {
+        "reported_mpps": 1.6,
+        "job_package_joules": 2277.2021662,
+        "job_package_watts": 222.80211953277828,
+        "job_package_nj_per_event": 142325.1353875
+      }
+    }
+  },
+  "o-w2-latency": {
+    "comparisons": {
+      "reported_mpps": {
+        "pairs": 5,
+        "dlb_over_software": 1.7197603495430525,
+        "bootstrap_95_percent_interval": [
+          1.7003188097768334,
+          1.759312857754715
+        ],
+        "verdict": "DLB higher"
+      },
+      "job_package_joules": {
+        "pairs": 5,
+        "dlb_over_software": 0.5935927158818661,
+        "bootstrap_95_percent_interval": [
+          0.5797955537671136,
+          0.6019335848154029
+        ],
+        "verdict": "DLB lower"
+      },
+      "job_package_watts": {
+        "pairs": 5,
+        "dlb_over_software": 1.0006281855899304,
+        "bootstrap_95_percent_interval": [
+          0.9983795837132962,
+          1.0034954342482245
+        ],
+        "verdict": "inconclusive"
+      },
+      "job_package_nj_per_event": {
+        "pairs": 5,
+        "dlb_over_software": 0.5935927158818662,
+        "bootstrap_95_percent_interval": [
+          0.5797955537671136,
+          0.6019335848154029
+        ],
+        "verdict": "DLB lower"
+      },
+      "forward_latency_us": {
+        "pairs": 5,
+        "dlb_over_software": 19.96120932885529,
+        "bootstrap_95_percent_interval": [
+          14.809687789744292,
+          28.519668206980157
+        ],
+        "verdict": "DLB higher"
+      }
+    },
+    "means": {
+      "software": {
+        "reported_mpps": 0.9306,
+        "job_package_joules": 3845.9871510000003,
+        "job_package_watts": 223.1528812937113,
+        "job_package_nj_per_event": 240374.1969375,
+        "forward_latency_us": 1.1543999999999999
+      },
+      "dlb": {
+        "reported_mpps": 1.6,
+        "job_package_joules": 2282.3882492,
+        "job_package_watts": 223.2935892988737,
+        "job_package_nj_per_event": 142649.265575,
+        "forward_latency_us": 24.7502
+      }
+    }
+  },
+  "o-w4-throughput": {
+    "comparisons": {
+      "reported_mpps": {
+        "pairs": 5,
+        "dlb_over_software": 2.2594800078569235,
+        "bootstrap_95_percent_interval": [
+          2.2191883184731322,
+          2.3005032350826746
+        ],
+        "verdict": "DLB higher"
+      },
+      "job_package_joules": {
+        "pairs": 5,
+        "dlb_over_software": 0.45111726409360287,
+        "bootstrap_95_percent_interval": [
+          0.44319259375644515,
+          0.4593994998232916
+        ],
+        "verdict": "DLB lower"
+      },
+      "job_package_watts": {
+        "pairs": 5,
+        "dlb_over_software": 0.9991390271886582,
+        "bootstrap_95_percent_interval": [
+          0.9971389147847457,
+          1.0010608256578937
+        ],
+        "verdict": "inconclusive"
+      },
+      "job_package_nj_per_event": {
+        "pairs": 5,
+        "dlb_over_software": 0.4511172640936028,
+        "bootstrap_95_percent_interval": [
+          0.44319259375644515,
+          0.45939949982329153
+        ],
+        "verdict": "DLB lower"
+      }
+    },
+    "means": {
+      "software": {
+        "reported_mpps": 1.4166,
+        "job_package_joules": 5119.463884,
+        "job_package_watts": 226.09719711055558,
+        "job_package_nj_per_event": 159983.246375
+      },
+      "dlb": {
+        "reported_mpps": 3.2,
+        "job_package_joules": 2308.964304,
+        "job_package_watts": 225.9024193321637,
+        "job_package_nj_per_event": 72155.1345
+      }
+    }
+  },
+  "o-w4-latency": {
+    "comparisons": {
+      "reported_mpps": {
+        "pairs": 5,
+        "dlb_over_software": 2.458998615157771,
+        "bootstrap_95_percent_interval": [
+          2.4006001500375094,
+          2.53855818880706
+        ],
+        "verdict": "DLB higher"
+      },
+      "job_package_joules": {
+        "pairs": 5,
+        "dlb_over_software": 0.41460680220146184,
+        "bootstrap_95_percent_interval": [
+          0.40229558427688544,
+          0.4243664778205301
+        ],
+        "verdict": "DLB lower"
+      },
+      "job_package_watts": {
+        "pairs": 5,
+        "dlb_over_software": 0.9992821877729099,
+        "bootstrap_95_percent_interval": [
+          0.9970095176339978,
+          1.001178933898859
+        ],
+        "verdict": "inconclusive"
+      },
+      "job_package_nj_per_event": {
+        "pairs": 5,
+        "dlb_over_software": 0.41460680220146184,
+        "bootstrap_95_percent_interval": [
+          0.40229558427688533,
+          0.42436647782053016
+        ],
+        "verdict": "DLB lower"
+      },
+      "forward_latency_us": {
+        "pairs": 5,
+        "dlb_over_software": 79.47826488202898,
+        "bootstrap_95_percent_interval": [
+          50.48334857417068,
+          138.2863785085765
+        ],
+        "verdict": "DLB higher"
+      }
+    },
+    "means": {
+      "software": {
+        "reported_mpps": 1.302,
+        "job_package_joules": 5569.1194832,
+        "job_package_watts": 225.9445624329522,
+        "job_package_nj_per_event": 174034.98385,
+        "forward_latency_us": 1.593
+      },
+      "dlb": {
+        "reported_mpps": 3.2,
+        "job_package_joules": 2307.8586424,
+        "job_package_watts": 225.78204543128942,
+        "job_package_nj_per_event": 72120.582575,
+        "forward_latency_us": 149.9574
+      }
+    }
+  }
+}

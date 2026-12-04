@@ -1,0 +1,41 @@
+EAL: Detected CPU lcores: 111
+EAL: Detected NUMA nodes: 2
+EAL: Detected static linkage of DPDK
+EAL: Multi-process socket /run/user/393440/dpdk/eventbench_2537990/mp_socket
+EAL: Selected IOVA mode 'VA'
+EAL: VFIO support initialized
+EAL: Initialising DLB2 dlb2_event on NUMA node 0	driver               : dlb2_event
+	test                 : perf_queue
+	dev                  : 0
+	verbose_level        : 1
+	socket_id            : 0
+	pool_sz              : 16384
+	main lcore           : 0
+	nb_pkts              : 156448576
+	nb_timers            : 100000000
+	available lcores     : {0 1 2 3 4 5 6 7 8 9 10 }
+	nb_flows             : 64
+	worker deq depth     : 1
+	fwd_latency          : false
+	nb_prod_lcores       : 1
+	producer lcores      : {1 }
+	nb_worker_lcores     : 8
+	worker lcores        : {2 3 5 6 7 8 9 10 }
+	nb_stages            : 2
+	nb_evdev_ports       : 9
+	nb_evdev_queues      : 2
+	queue_priority       : false
+	sched_type_list      : {P P }
+	prod_type            : Synthetic producer lcores
+	prod_enq_burst_sz    : 1
+[32m7.341 mpps avg 7.341 mpps[0m[32m7.345 mpps avg 7.343 mpps[0m[32m7.344 mpps avg 7.343 mpps[0m[32m7.345 mpps avg 7.344 mpps[0m[32m7.343 mpps avg 7.344 mpps[0m[32m7.346 mpps avg 7.344 mpps[0m[32m7.344 mpps avg 7.344 mpps[0m[32m7.340 mpps avg 7.344 mpps[0m[32m7.344 mpps avg 7.344 mpps[0m[32m7.343 mpps avg 7.344 mpps[0m[32m7.342 mpps avg 7.343 mpps[0m[32m7.341 mpps avg 7.343 mpps[0m[32m7.344 mpps avg 7.343 mpps[0m[32m7.341 mpps avg 7.343 mpps[0m[32m7.344 mpps avg 7.343 mpps[0m[32m7.342 mpps avg 7.343 mpps[0m[32m7.345 mpps avg 7.343 mpps[0m[32m7.344 mpps avg 7.343 mpps[0m[32m7.345 mpps avg 7.343 mpps[0m[32m7.345 mpps avg 7.343 mpps[0m[32m7.345 mpps avg 7.344 mpps[0m[32m2.234 mpps avg 7.111 mpps[0m
+Packet distribution across worker cores :
+Worker 0 packets: [32m12aab31 [0mpercentage:[32m 12.51[0m
+Worker 1 packets: [32m1290ee0 [0mpercentage:[32m 12.44[0m
+Worker 2 packets: [32m12b253f [0mpercentage:[32m 12.53[0m
+Worker 3 packets: [32m12a4aad [0mpercentage:[32m 12.50[0m
+Worker 4 packets: [32m12a2893 [0mpercentage:[32m 12.49[0m
+Worker 5 packets: [32m12aa5fa [0mpercentage:[32m 12.51[0m
+Worker 6 packets: [32m12b3b05 [0mpercentage:[32m 12.53[0m
+Worker 7 packets: [32m12a03b1 [0mpercentage:[32m 12.48[0m
+Result: [32mSuccess[0m

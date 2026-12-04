@@ -1,0 +1,7 @@
+# started on Sat Nov 28 16:37:13 2026
+
+46506115562,,cycles,17268563440,100.00,,
+67750297729,,instructions,17268563440,100.00,1.46,insn per cycle
+239443,,cache-misses,17268563440,100.00,,
+184,,context-switches,17268563440,100.00,,
+20,,cpu-migrations,17268563440,100.00,,

@@ -1,0 +1,393 @@
+{
+  "topology": [
+    {
+      "cpu": 0,
+      "core": 0,
+      "package": 0,
+      "node": 0
+    },
+    {
+      "cpu": 1,
+      "core": 1,
+      "package": 0,
+      "node": 0
+    },
+    {
+      "cpu": 2,
+      "core": 2,
+      "package": 0,
+      "node": 0
+    },
+    {
+      "cpu": 3,
+      "core": 3,
+      "package": 0,
+      "node": 0
+    },
+    {
+      "cpu": 4,
+      "core": 4,
+      "package": 0,
+      "node": 0
+    },
+    {
+      "cpu": 5,
+      "core": 5,
+      "package": 0,
+      "node": 0
+    },
+    {
+      "cpu": 6,
+      "core": 6,
+      "package": 0,
+      "node": 0
+    },
+    {
+      "cpu": 7,
+      "core": 7,
+      "package": 0,
+      "node": 0
+    },
+    {
+      "cpu": 8,
+      "core": 8,
+      "package": 0,
+      "node": 0
+    },
+    {
+      "cpu": 9,
+      "core": 9,
+      "package": 0,
+      "node": 0
+    },
+    {
+      "cpu": 10,
+      "core": 10,
+      "package": 0,
+      "node": 0
+    },
+    {
+      "cpu": 11,
+      "core": 11,
+      "package": 0,
+      "node": 0
+    },
+    {
+      "cpu": 12,
+      "core": 12,
+      "package": 0,
+      "node": 0
+    },
+    {
+      "cpu": 13,
+      "core": 13,
+      "package": 0,
+      "node": 0
+    },
+    {
+      "cpu": 14,
+      "core": 14,
+      "package": 0,
+      "node": 0
+    },
+    {
+      "cpu": 15,
+      "core": 15,
+      "package": 0,
+      "node": 0
+    },
+    {
+      "cpu": 16,
+      "core": 16,
+      "package": 0,
+      "node": 0
+    },
+    {
+      "cpu": 17,
+      "core": 17,
+      "package": 0,
+      "node": 0
+    },
+    {
+      "cpu": 18,
+      "core": 18,
+      "package": 0,
+      "node": 0
+    },
+    {
+      "cpu": 19,
+      "core": 19,
+      "package": 0,
+      "node": 0
+    },
+    {
+      "cpu": 20,
+      "core": 20,
+      "package": 0,
+      "node": 0
+    },
+    {
+      "cpu": 21,
+      "core": 21,
+      "package": 0,
+      "node": 0
+    },
+    {
+      "cpu": 22,
+      "core": 22,
+      "package": 0,
+      "node": 0
+    },
+    {
+      "cpu": 23,
+      "core": 23,
+      "package": 0,
+      "node": 0
+    },
+    {
+      "cpu": 24,
+      "core": 24,
+      "package": 0,
+      "node": 0
+    },
+    {
+      "cpu": 25,
+      "core": 25,
+      "package": 0,
+      "node": 0
+    },
+    {
+      "cpu": 26,
+      "core": 26,
+      "package": 0,
+      "node": 0
+    },
+    {
+      "cpu": 27,
+      "core": 27,
+      "package": 0,
+      "node": 0
+    },
+    {
+      "cpu": 56,
+      "core": 0,
+      "package": 0,
+      "node": 0
+    },
+    {
+      "cpu": 57,
+      "core": 1,
+      "package": 0,
+      "node": 0
+    },
+    {
+      "cpu": 58,
+      "core": 2,
+      "package": 0,
+      "node": 0
+    },
+    {
+      "cpu": 59,
+      "core": 3,
+      "package": 0,
+      "node": 0
+    },
+    {
+      "cpu": 60,
+      "core": 4,
+      "package": 0,
+      "node": 0
+    },
+    {
+      "cpu": 61,
+      "core": 5,
+      "package": 0,
+      "node": 0
+    },
+    {
+      "cpu": 62,
+      "core": 6,
+      "package": 0,
+      "node": 0
+    },
+    {
+      "cpu": 63,
+      "core": 7,
+      "package": 0,
+      "node": 0
+    },
+    {
+      "cpu": 64,
+      "core": 8,
+      "package": 0,
+      "node": 0
+    },
+    {
+      "cpu": 65,
+      "core": 9,
+      "package": 0,
+      "node": 0
+    },
+    {
+      "cpu": 66,
+      "core": 10,
+      "package": 0,
+      "node": 0
+    },
+    {
+      "cpu": 67,
+      "core": 11,
+      "package": 0,
+      "node": 0
+    },
+    {
+      "cpu": 69,
+      "core": 13,
+      "package": 0,
+      "node": 0
+    },
+    {
+      "cpu": 70,
+      "core": 14,
+      "package": 0,
+      "node": 0
+    },
+    {
+      "cpu": 71,
+      "core": 15,
+      "package": 0,
+      "node": 0
+    },
+    {
+      "cpu": 72,
+      "core": 16,
+      "package": 0,
+      "node": 0
+    },
+    {
+      "cpu": 73,
+      "core": 17,
+      "package": 0,
+      "node": 0
+    },
+    {
+      "cpu": 74,
+      "core": 18,
+      "package": 0,
+      "node": 0
+    },
+    {
+      "cpu": 75,
+      "core": 19,
+      "package": 0,
+      "node": 0
+    },
+    {
+      "cpu": 76,
+      "core": 20,
+      "package": 0,
+      "node": 0
+    },
+    {
+      "cpu": 77,
+      "core": 21,
+      "package": 0,
+      "node": 0
+    },
+    {
+      "cpu": 78,
+      "core": 22,
+      "package": 0,
+      "node": 0
+    },
+    {
+      "cpu": 79,
+      "core": 23,
+      "package": 0,
+      "node": 0
+    },
+    {
+      "cpu": 80,
+      "core": 24,
+      "package": 0,
+      "node": 0
+    },
+    {
+      "cpu": 81,
+      "core": 25,
+      "package": 0,
+      "node": 0
+    },
+    {
+      "cpu": 82,
+      "core": 26,
+      "package": 0,
+      "node": 0
+    },
+    {
+      "cpu": 83,
+      "core": 27,
+      "package": 0,
+      "node": 0
+    }
+  ],
+  "cores": {
+    "main": 0,
+    "producer": 1,
+    "service": 4,
+    "workers": [
+      2,
+      3,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18
+    ],
+    "observer": 19
+  },
+  "dlb_numa": 0,
+  "resources": {
+    "num_dir_credits": 4096,
+    "num_atomic_inflights": 2048,
+    "num_hist_list_entries": 2048,
+    "num_cos2_ldb_ports": 16,
+    "num_sched_domains": 32,
+    "num_ldb_ports": 64,
+    "num_cos0_ldb_ports": 16,
+    "num_dir_ports": 64,
+    "num_sn0_slots": 16,
+    "num_ldb_credits": 8192,
+    "num_cos3_ldb_ports": 16,
+    "num_sn1_slots": 16,
+    "num_ldb_queues": 32,
+    "num_cos1_ldb_ports": 16,
+    "max_ctg_hl_entries": 2048
+  },
+  "sequence_groups": {
+    "group1_sns_per_queue": 64,
+    "group0_sns_per_queue": 64
+  },
+  "driver_version": "8.14.0",
+  "perf_probe": "899148,,cycles,341575,100.00,,\n762472,,instructions,341575,100.00,0.85,insn per cycle\n2349,,cache-misses,341575,100.00,,\n0,,context-switches,341575,100.00,,\n0,,cpu-migrations,341575,100.00,,\n",
+  "perf_available": true,
+  "uname": [
+    "Linux",
+    "artemisia.ece.ncsu.edu",
+    "6.17.8-1.el9.elrepo.x86_64",
+    "#1 SMP PREEMPT_DYNAMIC Thu Nov 13 18:02:25 EST 2025",
+    "x86_64"
+  ],
+  "meminfo": "MemTotal:       525473572 kB\nMemFree:        231868228 kB\nMemAvailable:   416537132 kB\nBuffers:              20 kB\nCached:         94413388 kB\nSwapCached:         7796 kB\nActive:         29072880 kB\nInactive:       131335228 kB\nActive(anon):     148288 kB\nInactive(anon): 65864540 kB\nActive(file):   28924592 kB\nInactive(file): 65470688 kB\nUnevictable:        3072 kB\nMlocked:               0 kB\nSwapTotal:       4194300 kB\nSwapFree:        4101460 kB\nZswap:                 0 kB\nZswapped:              0 kB\nDirty:                 0 kB\nWriteback:           488 kB\nAnonPages:      65973068 kB\nMapped:          1937836 kB\nShmem:             18072 kB\nKReclaimable:   93685516 kB\nSlab:           109748344 kB\nSReclaimable:   93685516 kB\nSUnreclaim:     16062828 kB\nKernelStack:       56928 kB\nPageTables:       362016 kB\nSecPageTables:     40584 kB\nNFS_Unstable:          0 kB\nBounce:                0 kB\nWritebackTmp:          0 kB\nCommitLimit:    266931084 kB\nCommitted_AS:   1301588784 kB\nVmallocTotal:   13743895347199 kB\nVmallocUsed:      498324 kB\nVmallocChunk:          0 kB\nPercpu:           567168 kB\nHardwareCorrupted:     0 kB\nAnonHugePages:  31920128 kB\nShmemHugePages:        0 kB\nShmemPmdMapped:        0 kB\nFileHugePages:  32348160 kB\nFilePmdMapped:      6144 kB\nCmaTotal:              0 kB\nCmaFree:               0 kB\nUnaccepted:            0 kB\nBalloon:               0 kB\nHugePages_Total:       0\nHugePages_Free:        0\nHugePages_Rsvd:        0\nHugePages_Surp:        0\nHugepagesize:       2048 kB\nHugetlb:               0 kB\nDirectMap4k:    69438700 kB\nDirectMap2M:    456669184 kB\nDirectMap1G:    10485760 kB\n",
+  "loadavg": "11.22 11.55 11.72 3/3175 2604518\n",
+  "perf_event_paranoid": "0"
+}

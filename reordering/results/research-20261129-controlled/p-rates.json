@@ -1,0 +1,12 @@
+{
+  "capacities": {
+    "software": 1401335.0,
+    "dlb": 3592602.3333333335
+  },
+  "rates": {
+    "below_common": 700667,
+    "near_common": 1261201,
+    "near_faster": 3233342
+  },
+  "method": "minimum of 3 saturation trials; same instrumented application"
+}

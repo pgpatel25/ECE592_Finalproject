@@ -1,0 +1,24 @@
+EAL: Detected CPU lcores: 111
+EAL: Detected NUMA nodes: 2
+EAL: Detected static linkage of DPDK
+EAL: Multi-process socket /run/user/393440/dpdk/eventbench_2579812/mp_socket
+EAL: Selected IOVA mode 'VA'
+EAL: VFIO support initialized
+	driver               : event_sw
+	test                 : order_queue
+	dev                  : 0
+	verbose_level        : 1
+	socket_id            : 0
+	pool_sz              : 16384
+	main lcore           : 0
+	nb_pkts              : 1000000
+	nb_timers            : 100000000
+	available lcores     : {0 1 2 3 5 6 7 8 9 10 11 12 13 14 15 16 17 18 }
+	nb_flows             : 64
+	worker deq depth     : 1
+	producer lcores      : {1 }
+	nb_worker_lcores     : 16
+	worker lcores        : {2 3 5 6 7 8 9 10 11 12 13 14 15 16 17 18 }
+	nb_evdev_ports       : 17
+	nb_evdev_queues      : 2
+[32m943520[0m[32m899904[0m[32m858240[0m[32m814368[0m[32m771936[0m[32m732564[0m[32m685120[0m[32m646048[0m[32m602560[0m[32m563392[0m[32m519264[0m[32m472832[0m[32m433568[0m[32m389344[0m[32m345152[0m[32m306160[0m[32m262400[0m[32m220670[0m[32m176640[0m[32m137568[0m[32m91200[0m[32m51680[0m[32m8000[0mResult: [32mSuccess[0m

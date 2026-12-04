@@ -1,0 +1,38 @@
+EAL: Detected CPU lcores: 111
+EAL: Detected NUMA nodes: 2
+EAL: Detected static linkage of DPDK
+EAL: Multi-process socket /run/user/393440/dpdk/eventbench_2537990/mp_socket
+EAL: Selected IOVA mode 'VA'
+EAL: VFIO support initialized
+EAL: Initialising DLB2 dlb2_event on NUMA node 0[33menabled queue priority for latency measurement[0m
+	driver               : dlb2_event
+	test                 : perf_queue
+	dev                  : 0
+	verbose_level        : 1
+	socket_id            : 0
+	pool_sz              : 16384
+	main lcore           : 0
+	nb_pkts              : 136873856
+	nb_timers            : 100000000
+	available lcores     : {0 1 2 3 4 5 6 }
+	nb_flows             : 64
+	worker deq depth     : 1
+	fwd_latency          : true
+	nb_prod_lcores       : 1
+	producer lcores      : {1 }
+	nb_worker_lcores     : 4
+	worker lcores        : {2 3 5 6 }
+	nb_stages            : 2
+	nb_evdev_ports       : 5
+	nb_evdev_queues      : 2
+	queue_priority       : true
+	sched_type_list      : {O O }
+	prod_type            : Synthetic producer lcores
+	prod_enq_burst_sz    : 1
+[32m3.351 mpps avg 3.351 mpps [avg fwd latency 21.558 us] [0m[32m3.355 mpps avg 3.353 mpps [avg fwd latency 23.744 us] [0m[32m3.358 mpps avg 3.355 mpps [avg fwd latency 26.365 us] [0m[32m3.357 mpps avg 3.355 mpps [avg fwd latency 28.254 us] [0m[32m3.356 mpps avg 3.356 mpps [avg fwd latency 26.559 us] [0m[32m3.359 mpps avg 3.356 mpps [avg fwd latency 25.129 us] [0m[32m3.355 mpps avg 3.356 mpps [avg fwd latency 29.732 us] [0m[32m3.356 mpps avg 3.356 mpps [avg fwd latency 30.433 us] [0m[32m3.356 mpps avg 3.356 mpps [avg fwd latency 31.428 us] [0m[32m3.358 mpps avg 3.356 mpps [avg fwd latency 31.831 us] [0m[32m3.354 mpps avg 3.356 mpps [avg fwd latency 30.523 us] [0m[32m3.354 mpps avg 3.356 mpps [avg fwd latency 32.706 us] [0m[32m3.352 mpps avg 3.355 mpps [avg fwd latency 32.440 us] [0m[32m3.355 mpps avg 3.355 mpps [avg fwd latency 31.748 us] [0m[32m3.357 mpps avg 3.356 mpps [avg fwd latency 31.711 us] [0m[32m3.356 mpps avg 3.356 mpps [avg fwd latency 32.751 us] [0m[32m3.355 mpps avg 3.356 mpps [avg fwd latency 32.933 us] [0m[32m3.355 mpps avg 3.356 mpps [avg fwd latency 36.043 us] [0m[32m3.351 mpps avg 3.355 mpps [avg fwd latency 36.270 us] [0m[32m3.357 mpps avg 3.355 mpps [avg fwd latency 38.812 us] [0m[32m3.353 mpps avg 3.355 mpps [avg fwd latency 38.883 us] [0m[32m3.360 mpps avg 3.355 mpps [avg fwd latency 39.491 us] [0m[32m3.354 mpps avg 3.355 mpps [avg fwd latency 39.095 us] [0m[32m3.358 mpps avg 3.356 mpps [avg fwd latency 40.973 us] [0m[32m3.359 mpps avg 3.356 mpps [avg fwd latency 40.364 us] [0m[32m3.354 mpps avg 3.356 mpps [avg fwd latency 39.932 us] [0m[32m3.354 mpps avg 3.356 mpps [avg fwd latency 39.450 us] [0m[32m3.354 mpps avg 3.355 mpps [avg fwd latency 40.011 us] [0m[32m3.355 mpps avg 3.355 mpps [avg fwd latency 41.732 us] [0m[32m3.355 mpps avg 3.355 mpps [avg fwd latency 42.437 us] [0m[32m3.356 mpps avg 3.355 mpps [avg fwd latency 46.386 us] [0m[32m3.359 mpps avg 3.356 mpps [avg fwd latency 47.147 us] [0m[32m3.356 mpps avg 3.356 mpps [avg fwd latency 48.040 us] [0m[32m3.356 mpps avg 3.356 mpps [avg fwd latency 48.056 us] [0m[32m3.357 mpps avg 3.356 mpps [avg fwd latency 47.928 us] [0m[32m3.359 mpps avg 3.356 mpps [avg fwd latency 48.176 us] [0m[32m3.353 mpps avg 3.356 mpps [avg fwd latency 49.062 us] [0m[32m3.356 mpps avg 3.356 mpps [avg fwd latency 49.893 us] [0m[32m3.356 mpps avg 3.356 mpps [avg fwd latency 49.535 us] [0m[32m3.355 mpps avg 3.356 mpps [avg fwd latency 49.995 us] [0m[32m2.648 mpps avg 3.338 mpps [avg fwd latency 49.943 us] [0m
+Packet distribution across worker cores :
+Worker 0 packets: [32m20b4aef [0mpercentage:[32m 25.06[0m
+Worker 1 packets: [32m20a40b8 [0mpercentage:[32m 25.01[0m
+Worker 2 packets: [32m209f605 [0mpercentage:[32m 24.99[0m
+Worker 3 packets: [32m20905d4 [0mpercentage:[32m 24.95[0m
+Result: [32mSuccess[0m

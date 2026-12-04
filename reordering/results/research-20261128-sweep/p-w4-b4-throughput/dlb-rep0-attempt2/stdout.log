@@ -1,0 +1,37 @@
+EAL: Detected CPU lcores: 111
+EAL: Detected NUMA nodes: 2
+EAL: Detected static linkage of DPDK
+EAL: Multi-process socket /run/user/393440/dpdk/eventbench_2537990/mp_socket
+EAL: Selected IOVA mode 'VA'
+EAL: VFIO support initialized
+EAL: Initialising DLB2 dlb2_event on NUMA node 0	driver               : dlb2_event
+	test                 : perf_queue
+	dev                  : 0
+	verbose_level        : 1
+	socket_id            : 0
+	pool_sz              : 16384
+	main lcore           : 0
+	nb_pkts              : 312650880
+	nb_timers            : 100000000
+	available lcores     : {0 1 2 3 4 5 6 }
+	nb_flows             : 64
+	worker deq depth     : 4
+	fwd_latency          : false
+	nb_prod_lcores       : 1
+	producer lcores      : {1 }
+	nb_worker_lcores     : 4
+	worker lcores        : {2 3 5 6 }
+	nb_stages            : 2
+	nb_evdev_ports       : 5
+	nb_evdev_queues      : 2
+	queue_priority       : false
+	sched_type_list      : {P P }
+	prod_type            : Synthetic producer lcores
+	prod_enq_burst_sz    : 4
+[32m11.780 mpps avg 11.780 mpps[0m[32m11.758 mpps avg 11.769 mpps[0m[32m11.771 mpps avg 11.770 mpps[0m[32m11.760 mpps avg 11.767 mpps[0m[32m11.761 mpps avg 11.766 mpps[0m[32m11.754 mpps avg 11.764 mpps[0m[32m11.780 mpps avg 11.766 mpps[0m[32m11.774 mpps avg 11.767 mpps[0m[32m11.765 mpps avg 11.767 mpps[0m[32m11.766 mpps avg 11.767 mpps[0m[32m11.773 mpps avg 11.767 mpps[0m[32m11.778 mpps avg 11.768 mpps[0m[32m11.752 mpps avg 11.767 mpps[0m[32m11.774 mpps avg 11.768 mpps[0m[32m11.781 mpps avg 11.769 mpps[0m[32m11.769 mpps avg 11.769 mpps[0m[32m11.767 mpps avg 11.768 mpps[0m[32m11.769 mpps avg 11.769 mpps[0m[32m11.759 mpps avg 11.768 mpps[0m[32m11.760 mpps avg 11.768 mpps[0m[32m11.768 mpps avg 11.768 mpps[0m[32m11.772 mpps avg 11.768 mpps[0m[32m11.784 mpps avg 11.769 mpps[0m[32m11.766 mpps avg 11.768 mpps[0m[32m11.780 mpps avg 11.769 mpps[0m[32m11.759 mpps avg 11.769 mpps[0m[32m6.668 mpps avg 11.580 mpps[0m
+Packet distribution across worker cores :
+Worker 0 packets: [32m49fce4f [0mpercentage:[32m 24.81[0m
+Worker 1 packets: [32m4a8bd3d [0mpercentage:[32m 25.00[0m
+Worker 2 packets: [32m4b234b8 [0mpercentage:[32m 25.20[0m
+Worker 3 packets: [32m4a7ec3c [0mpercentage:[32m 24.98[0m
+Result: [32mSuccess[0m

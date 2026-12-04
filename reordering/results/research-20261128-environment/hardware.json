@@ -1,0 +1,10 @@
+{
+  "observed_at_utc": "2026-11-28T23:13:39.162338+00:00",
+  "pci_path": "/sys/devices/pci0000:78/0000:78:00.0",
+  "vendor": "0x8086",
+  "device": "0x2710",
+  "revision": "0x00",
+  "numa_node": "0",
+  "driver_ver": "8.14.0",
+  "local_cpulist": "0-27,56-67,69-83"
+}

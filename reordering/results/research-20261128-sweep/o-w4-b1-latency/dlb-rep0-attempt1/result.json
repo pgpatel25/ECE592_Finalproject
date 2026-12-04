@@ -1,0 +1,72 @@
+{
+  "command": [
+    "/home/pgpatel/ECE592_Finalproject/reordering/dlb/dpdk/dpdk-stable-25.11.2/build/app/dpdk-test-eventdev",
+    "-l",
+    "0,1,2,3,5,6,4",
+    "--main-lcore",
+    "0",
+    "--no-pci",
+    "--file-prefix=eventbench_2537990",
+    "--vdev=dlb2_event",
+    "--no-huge",
+    "--",
+    "--test=perf_queue",
+    "--dev=0",
+    "--socket_id=0",
+    "--plcores=1",
+    "--wlcores=2,3,5,6",
+    "--stlist=o,o",
+    "--nb_pkts=136873856",
+    "--nb_flows=64",
+    "--pool_sz=16384",
+    "--prod_enq_burst_sz=1",
+    "--worker_deq_depth=1",
+    "--fwd_latency"
+  ],
+  "wall_seconds": 41.221779530867934,
+  "returncode": 0,
+  "timeout": false,
+  "load_before": "10.27 10.12 9.61 5/3241 2569692\n",
+  "load_after": "10.13 10.06 9.61 2/3234 2569862\n",
+  "power_error": null,
+  "package0_joules": 4926.144738,
+  "package1_joules": 4382.191602,
+  "package_combined_joules": 9308.33634,
+  "package_combined_watts": 225.81112329295917,
+  "perf": {
+    "cycles": {
+      "value": 662329597604.0,
+      "raw": "662329597604,,cycles,245842480132,100.00,,"
+    },
+    "instructions": {
+      "value": 809018423302.0,
+      "raw": "809018423302,,instructions,245842480132,100.00,1.22,insn per cycle"
+    },
+    "cache-misses": {
+      "value": 5717984.0,
+      "raw": "5717984,,cache-misses,245842480132,100.00,,"
+    },
+    "context-switches": {
+      "value": 2750.0,
+      "raw": "2750,,context-switches,245842480132,100.00,,"
+    },
+    "cpu-migrations": {
+      "value": 8.0,
+      "raw": "8,,cpu-migrations,245842480132,100.00,,"
+    }
+  },
+  "workers": 4,
+  "burst": 1,
+  "schedule": "o",
+  "mode": "latency",
+  "backend": "dlb",
+  "path": "/home/pgpatel/ECE592_Finalproject/reordering/results/research-20261128-sweep/o-w4-b1-latency/dlb-rep0-attempt1",
+  "primary": true,
+  "completed": 136873856,
+  "samples": 41,
+  "reported_mpps": 3.338,
+  "forward_latency_us": 49.943,
+  "valid": true,
+  "wall_mpps": 3.320425696263436,
+  "package_nj_per_event": 68006.6786457744
+}

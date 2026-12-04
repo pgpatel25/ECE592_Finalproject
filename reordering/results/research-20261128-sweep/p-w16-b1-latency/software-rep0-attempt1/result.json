@@ -1,0 +1,74 @@
+{
+  "command": [
+    "/home/pgpatel/ECE592_Finalproject/reordering/dlb/dpdk/dpdk-stable-25.11.2/build/app/dpdk-test-eventdev",
+    "-l",
+    "0,1,2,3,5,6,7,8,9,10,11,12,13,14,15,16,17,18,4",
+    "--main-lcore",
+    "0",
+    "--no-pci",
+    "--file-prefix=eventbench_2537990",
+    "--vdev=event_sw0",
+    "-S",
+    "4",
+    "--no-huge",
+    "--",
+    "--test=perf_queue",
+    "--dev=0",
+    "--socket_id=0",
+    "--plcores=1",
+    "--wlcores=2,3,5,6,7,8,9,10,11,12,13,14,15,16,17,18",
+    "--stlist=p,p",
+    "--nb_pkts=149117120",
+    "--nb_flows=64",
+    "--pool_sz=16384",
+    "--prod_enq_burst_sz=1",
+    "--worker_deq_depth=1",
+    "--fwd_latency"
+  ],
+  "wall_seconds": 58.06557946978137,
+  "returncode": 0,
+  "timeout": false,
+  "load_before": "18.26 16.81 12.52 1/2985 2550271\n",
+  "load_after": "18.99 17.27 12.93 1/3072 2550672\n",
+  "power_error": null,
+  "package0_joules": 7731.68974,
+  "package1_joules": 6162.870514,
+  "package_combined_joules": 13894.560254,
+  "package_combined_watts": 239.29082221991845,
+  "perf": {
+    "cycles": {
+      "value": 2968263301880.0,
+      "raw": "2968263301880,,cycles,1101885374851,100.00,,"
+    },
+    "instructions": {
+      "value": 1963032066621.0,
+      "raw": "1963032066621,,instructions,1101885374851,100.00,0.66,insn per cycle"
+    },
+    "cache-misses": {
+      "value": 12616645.0,
+      "raw": "12616645,,cache-misses,1101885374851,100.00,,"
+    },
+    "context-switches": {
+      "value": 3798.0,
+      "raw": "3798,,context-switches,1101885374851,100.00,,"
+    },
+    "cpu-migrations": {
+      "value": 20.0,
+      "raw": "20,,cpu-migrations,1101885374851,100.00,,"
+    }
+  },
+  "workers": 16,
+  "burst": 1,
+  "schedule": "p",
+  "mode": "latency",
+  "backend": "software",
+  "path": "/home/pgpatel/ECE592_Finalproject/reordering/results/research-20261128-sweep/p-w16-b1-latency/software-rep0-attempt1",
+  "primary": false,
+  "completed": 149117120,
+  "samples": 58,
+  "reported_mpps": 2.571,
+  "forward_latency_us": 2.764,
+  "valid": true,
+  "wall_mpps": 2.568081148274838,
+  "package_nj_per_event": 93178.83992126457
+}
