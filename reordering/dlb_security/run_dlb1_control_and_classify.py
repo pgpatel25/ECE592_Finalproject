@@ -9,6 +9,7 @@
    - 4-class: idle vs. steady vs. burst vs. heavy_var
 """
 import csv
+import math
 import signal
 import statistics
 import subprocess
@@ -160,6 +161,57 @@ def eval_nearest_centroid(class_names):
     return correct, total, conf
 
 
+def eval_gnb(class_names):
+    """Leave-one-trial-out cross-validation with Gaussian Naive Bayes."""
+    correct = 0
+    total = 0
+    conf = {c: {c2: 0 for c2 in class_names} for c in class_names}
+
+    for test_trial in range(1, TRIALS + 1):
+        train_trials = [t for t in range(1, TRIALS + 1) if t != test_trial]
+        params = {}
+        for c in class_names:
+            xs = extract_windows(c, train_trials)
+            params[c] = [
+                (
+                    statistics.mean(x[d] for x in xs),
+                    max(statistics.variance(x[d] for x in xs), 1e-9),
+                )
+                for d in range(3)
+            ]
+
+        for true_c in class_names:
+            for x in extract_windows(true_c, [test_trial]):
+                best_c = None
+                best_ll = -float("inf")
+                for c in class_names:
+                    ll = 0.0
+                    for d in range(3):
+                        mu, var = params[c][d]
+                        ll += -0.5 * math.log(2.0 * math.pi * var) - ((x[d] - mu) ** 2) / (2.0 * var)
+                    if ll > best_ll:
+                        best_ll = ll
+                        best_c = c
+                conf[true_c][best_c] += 1
+                total += 1
+                if best_c == true_c:
+                    correct += 1
+
+    return correct, total, conf
+
+
+def print_confusion_matrix(classes, conf):
+    short = {
+        "baseline_dlb0": "idle",
+        "same_dlb0_steady": "steady",
+        "same_dlb0_burst": "burst",
+        "same_dlb0_heavy_var": "heavy_var",
+    }
+    print("    " + f"{'':<12}" + "".join(f"{short[c]:>12}" for c in classes))
+    for r in classes:
+        print("    " + f"{short[r]:<12}" + "".join(f"{conf[r][c]:>12d}" for c in classes))
+
+
 def main():
     for name, att_dev, vic_dev, vic_mode in EXTRA_CONDITIONS:
         if all((RESULTS_DIR / f"{name}_trial{t}.csv").exists() for t in range(1, TRIALS + 1)):
@@ -195,18 +247,42 @@ def main():
         print(f"  p99-p50 spread : Same-DLB0 = {d0_s99:+7.1f} ns | Split-DLB1 = {d1_s99:+7.1f} ns")
 
     print(f"\n=== Workload Fingerprinting (Leave-One-Trial-Out CV, {WINDOW_SIZE}-sample windows ~1.5 ms) ===")
-    c2, t2, conf2 = eval_nearest_centroid(["same_dlb0_steady", "same_dlb0_heavy_var"])
-    print(f"  Binary (Workload A steady vs. Workload B heavy_var): {c2}/{t2} = {100.0 * c2 / t2:.2f}% (random = 50.0%)")
-
+    classes2 = ["same_dlb0_steady", "same_dlb0_heavy_var"]
     classes4 = ["baseline_dlb0", "same_dlb0_steady", "same_dlb0_burst", "same_dlb0_heavy_var"]
-    c4, t4, conf4 = eval_nearest_centroid(classes4)
-    print(f"  4-Class (idle vs. steady vs. burst vs. heavy_var)  : {c4}/{t4} = {100.0 * c4 / t4:.2f}% (random = 25.0%)")
-    print("  4-Class Confusion Matrix (rows=true, cols=pred):")
-    short = {"baseline_dlb0": "idle", "same_dlb0_steady": "steady",
-             "same_dlb0_burst": "burst", "same_dlb0_heavy_var": "heavy_var"}
-    print("    " + f"{'':<12}" + "".join(f"{short[c]:>12}" for c in classes4))
-    for r in classes4:
-        print("    " + f"{short[r]:<12}" + "".join(f"{conf4[r][c]:>12d}" for c in classes4))
+
+    c2_nc, t2_nc, _ = eval_nearest_centroid(classes2)
+    c2_gnb, t2_gnb, _ = eval_gnb(classes2)
+    print(f"  Binary (steady vs. heavy_var) Nearest-Centroid : {c2_nc}/{t2_nc} = {100.0 * c2_nc / t2_nc:.2f}% (random = 50.0%)")
+    print(f"  Binary (steady vs. heavy_var) Gaussian NB      : {c2_gnb}/{t2_gnb} = {100.0 * c2_gnb / t2_gnb:.2f}% (random = 50.0%)")
+
+    c4_nc, t4_nc, conf4_nc = eval_nearest_centroid(classes4)
+    c4_gnb, t4_gnb, conf4_gnb = eval_gnb(classes4)
+    print(f"  4-Class (idle/steady/burst/heavy_var) Nearest-Centroid : {c4_nc}/{t4_nc} = {100.0 * c4_nc / t4_nc:.2f}% (random = 25.0%)")
+    print("  4-Class Nearest-Centroid Confusion Matrix (rows=true, cols=pred):")
+    print_confusion_matrix(classes4, conf4_nc)
+
+    print(f"  4-Class (idle/steady/burst/heavy_var) Gaussian NB      : {c4_gnb}/{t4_gnb} = {100.0 * c4_gnb / t4_gnb:.2f}% (random = 25.0%)")
+    print("  4-Class Gaussian NB Confusion Matrix (rows=true, cols=pred):")
+    print_confusion_matrix(classes4, conf4_gnb)
+
+    summary_csv = RESULTS_DIR / "summary.csv"
+    with open(summary_csv, "w", newline="") as f:
+        w = csv.writer(f)
+        w.writerow([
+            "condition", "med_mean_ns", "med_sd_ns",
+            "p95_mean_ns", "p95_sd_ns", "p99_mean_ns", "p99_sd_ns",
+            "s95_mean_ns", "s95_sd_ns", "s99_mean_ns", "s99_sd_ns",
+        ])
+        for name in ALL_CONDITIONS:
+            s = stats[name]
+            w.writerow([
+                name, f"{s['med']:.2f}", f"{s['med_sd']:.2f}",
+                f"{s['p95']:.2f}", f"{s['p95_sd']:.2f}",
+                f"{s['p99']:.2f}", f"{s['p99_sd']:.2f}",
+                f"{s['s95']:.2f}", f"{s['s95_sd']:.2f}",
+                f"{s['s99']:.2f}", f"{s['s99_sd']:.2f}",
+            ])
+    print(f"\nUpdated {summary_csv} with all {len(ALL_CONDITIONS)} conditions.")
 
 
 if __name__ == "__main__":
