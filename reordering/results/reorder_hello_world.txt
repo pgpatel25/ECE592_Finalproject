@@ -1,0 +1,7 @@
+Submitted event 1
+Submitted event 2
+Worker 2 completed event 2
+Worker 1 completed event 1
+Consumer received event 1
+Consumer received event 2
+PASS: received both events in submission order with no extras.

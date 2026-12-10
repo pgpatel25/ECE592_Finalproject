@@ -1,0 +1,6 @@
+mode,trial,status,requested,samples,missing,duplicates,invalid,order_errors,timing_errors,compute_median_ns,compute_p95_ns,compute_p99_ns,queue_median_ns,queue_p95_ns,queue_p99_ns,e2e_median_ns,e2e_p95_ns,e2e_p99_ns,events_per_s,enqueue_retries,forward_retries,work_unit,period_ns,device,group,queue_window,cq_depth,event_state_per_port,ldb_credits,dir_credits,producer_cpu,worker1_cpu,worker2_cpu,sink_cpu
+software,1,PASS,8192,8192,0,0,0,0,0,1685.0,3314,3910,335.0,482,576,3484.5,4266,4892,200021.936,0,0,64,5000,-1,-1,64,0,0,0,0,0,1,2,3
+software,2,PASS,8192,8192,0,0,0,0,0,1801.5,3299,3746,328.0,485,573,3444.0,4235,4805,200008.101,0,0,64,5000,-1,-1,64,0,0,0,0,0,1,2,3
+software,3,PASS,8192,8192,0,0,0,0,0,1701.0,3308,3867,331.0,507,6665,3510.5,4309,9084,200016.310,0,0,64,5000,-1,-1,64,0,0,0,0,0,1,2,3
+software,4,PASS,8192,8192,0,0,0,0,0,1676.5,3295,3832,328.0,493,582,3450.5,4244,4946,200008.916,0,0,64,5000,-1,-1,64,0,0,0,0,0,1,2,3
+software,5,PASS,8192,8192,0,0,0,0,0,1708.0,3305,4079,328.0,477,569,3403.5,4274,5418,200035.885,0,0,64,5000,-1,-1,64,0,0,0,0,0,1,2,3

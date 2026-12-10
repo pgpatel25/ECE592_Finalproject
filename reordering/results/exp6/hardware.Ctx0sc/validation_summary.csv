@@ -1,0 +1,9 @@
+backend,trial,condition,workload,status,requested,samples,missing,duplicates,invalid,order_errors,timing_errors,queue_median_ns,queue_p95_ns,queue_p99_ns,e2e_median_ns,e2e_p95_ns,e2e_p99_ns,events_per_s,enqueue_retries,forward_retries,worker_empty_polls,sink_empty_polls,overlap_ns,period_ns,work_unit,device,domain,group,queue_window,reserved_slot_size,cq_depth,event_state_per_port,ldb_credits,dir_credits,producer_cpu,worker1_cpu,worker2_cpu,sink_cpu,producer_observed,worker1_observed,worker2_observed,sink_observed
+shared,1,idle,probe,PASS,128,128,0,0,0,0,0,746.0,838,4552,3275.5,3680,12168,200860.562,0,0,6192,3960,0,5000,64,0,0,0,64,64,8,16,512,128,0,1,2,3,0,1,2,3
+shared,1,idle,victim,PASS,0,0,0,0,0,0,0,,,,,,,0.000,0,0,0,0,0,5000,64,0,1,0,64,64,8,16,512,128,4,5,6,7,4,5,6,7
+shared,1,normal,probe,PASS,128,128,0,0,0,0,0,701.5,799,2425,3203.5,3520,4885,200796.913,0,0,6163,3794,637206,5000,64,0,0,0,64,64,8,16,512,128,0,1,2,3,0,1,2,3
+shared,1,normal,victim,PASS,128,128,0,0,0,0,0,731.5,896,1216,3353.5,5010,6906,200728.897,0,0,6063,4228,637206,5000,64,0,1,0,64,64,8,16,512,128,4,5,6,7,4,5,6,7
+shared,1,variable,probe,PASS,128,128,0,0,0,0,0,731.0,802,1889,3257.0,3534,4719,200687.983,0,0,6301,3824,636392,5000,64,0,0,0,64,64,8,16,512,128,0,1,2,3,0,1,2,3
+shared,1,variable,victim,PASS,128,128,0,0,0,0,0,765.5,7747,8129,2099.5,13389,13554,201133.892,0,0,6386,3997,636392,5000,64,0,1,0,64,64,8,16,512,128,4,5,6,7,4,5,6,7
+shared,1,unordered,probe,PASS,128,128,0,0,0,0,0,732.5,824,2802,3253.0,3633,6555,200663.758,0,0,6357,3810,636291,5000,64,0,0,0,64,64,8,16,512,128,0,1,2,3,0,1,2,3
+shared,1,unordered,victim,PASS,128,128,0,0,0,0,0,772.5,7740,10608,1991.0,13324,16357,201165.819,0,0,6165,4082,636291,5000,64,0,1,0,0,64,8,16,512,128,4,5,6,7,4,5,6,7
