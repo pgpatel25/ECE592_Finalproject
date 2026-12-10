@@ -130,7 +130,9 @@ cd dlb/dpdk/dpdk-stable-25.11.2
   --vdev=dlb2_event -- \
   --test=perf_queue --dev=0 --plcores=1 --wlcores=2,3 \
   --stlist=a,a --nb_pkts=10000000 --fwd_latency \
-  | tee /home/pgpatel/ECE592_Finalproject/reordering/results/eventdev/dlb2-latency.txt
+  | tee /home/pgpatel/ECE592_Finalproject/reordering/results/eventdev/dlb2-
+  
+  .txt
 ```
 
 The `--stlist=a` setting tests atomic scheduling. Repeat with `--stlist=p` for

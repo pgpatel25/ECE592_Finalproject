@@ -20,7 +20,7 @@
       {(0,3.0)(8,3.2)(16,3.4)(24,3.9)(32,4.7)(40,5.1)(48,5.9)(56,6.2)(64,6.8)};
   \end{axis}\end{tikzpicture}}
 \newcommand{\plotcaption}[1]{\par\vspace{1pt}{\fontsize{6.8}{8}\selectfont\color{Muted}#1\par}}
-\usetikzlibrary{calc}
+\usetikzlibrary{calc,positioning,arrows.meta}
 \usetheme{Madrid}
 \usecolortheme[RGB={0,0,140}]{structure}
 \useoutertheme[subsection=true]{miniframes}
@@ -35,8 +35,8 @@
 \setbeamercolor{frametitle}{fg=darkblue,bg=white}
 \setbeamercolor{block title}{fg=darkblue,bg=Mist}
 \setbeamercolor{block body}{fg=Ink,bg=Mist}
-\setbeamerfont{frametitle}{size=\fontsize{10.8}{13},series=\bfseries}
-\setbeamerfont{block title}{size=\fontsize{8.5}{10.2},series=\bfseries}
+\setbeamerfont{frametitle}{size=\fontsize{10.8}{13}\selectfont,series=\bfseries}
+\setbeamerfont{block title}{size=\fontsize{8.5}{10.2}\selectfont,series=\bfseries}
 \setbeamerfont{block body}{size=\small}
 \setbeamerfont{author in head/foot}{size=\fontsize{5.5}{6.4}}
 \setbeamerfont{title in head/foot}{size=\fontsize{5.5}{6.4}}
@@ -53,7 +53,16 @@
 % Edit the note in each frame. For a slide-only PDF, change the option to hide notes.
 \usepackage{pgfpages}
 \setbeameroption{show notes on second screen=right}
-\setbeamertemplate{note page}{\vspace*{0.83cm}\hspace*{0.8cm}\begin{minipage}[t]{0.83\paperwidth}\raggedright{\fontsize{10}{12}\selectfont\bfseries\color{darkblue}Speaker notes\par}\vspace{0.12cm}{\color{Accent}\rule{0.55cm}{1.1pt}}\par\vspace{0.30cm}{\fontsize{8.5}{11}\selectfont\color{Ink}\insertnote}\end{minipage}}
+\setbeamertemplate{note page}{%
+  \vspace*{0.48cm}\noindent\hspace*{0.18cm}%
+  \begin{minipage}[t]{0.80\paperwidth}
+    \raggedright
+    {\fontsize{10}{12}\selectfont\bfseries\color{darkblue}Speaker notes\par}
+    \vspace{0.10cm}{\color{Accent}\rule{0.55cm}{1.1pt}}\par
+    \vspace{0.18cm}
+    {\fontsize{8.5}{10.4}\selectfont\color{Ink}\insertnote\par}
+  \end{minipage}%
+}
 \newcommand{\talkpoint}[1]{\noindent\hangindent=1.25em\hangafter=1\makebox[1.25em][l]{\color{Accent}\rule{.35em}{.35em}}#1\par\vspace{0.26cm}}
 % Widen the title segment of the footline bar (author | title | page)
 \setbeamertemplate{footline}{%
@@ -77,7 +86,7 @@
 \setbeamercolor{nav inactive}{fg=white,bg=Ink}
 \newcommand{\sectiontab}[5]{%
   \ifnum\value{section}=#1\relax\def\navcolor{nav active}\else\def\navcolor{nav inactive}\fi
-  \begin{beamercolorbox}[wd=#2\paperwidth,ht=0.47cm,dp=0.10cm,center]{\navcolor}%
+  \begin{beamercolorbox}[wd=#2\paperwidth,ht=0.60cm,dp=0.10cm,center]{\navcolor}%
     \hyperlink{#3}{\fontsize{6.8}{7.8}\selectfont\ifnum\value{section}=#1\relax\bfseries\fi\shortstack[c]{#4\\#5}}%
   \end{beamercolorbox}%
 }
@@ -110,7 +119,47 @@
   \end{tikzpicture}}
 
 
-\title[{[Project title]}]{{[Project title]}}
+% ===== Project-specific measured plot (EXP 3) =====
+\newcommand{\reclaimsweep}{%
+  \begin{tikzpicture}
+    \begin{axis}[checkpoint sweep,
+      height=3.25cm,xmin=-1,xmax=35,ymin=0,ymax=35,
+      xtick={1,8,16,32},ytick={0,8,16,24,32},
+      xlabel={Completed prefix $K$ (events)},
+      ylabel={Newly schedulable events},
+      legend style={font=\tiny,draw=none,fill=white,at={(.04,.96)},anchor=north west}]
+      \addplot[Muted,dashed,thick,domain=0:32,samples=2]{x};
+      \addlegendentry{Model $R(K)=K$}
+      \addplot[Accent,only marks,mark=*,mark size=2pt] coordinates
+        {(1,1)(8,8)(16,16)(32,32)};
+      \addlegendentry{Measured medians}
+    \end{axis}
+  \end{tikzpicture}}
+% ===== Compact inferred datapath (EXP 0--5) =====
+\newcommand{\robdiagram}{%
+\begin{tikzpicture}[
+  x=1cm,y=1cm,>=Stealth,
+  nodefont/.style={font=\scriptsize,align=center},
+  known/.style={nodefont,draw=darkblue,fill=Mist,rounded corners=2pt,
+    minimum height=.48cm,minimum width=3.85cm},
+  measured/.style={nodefont,draw=triPerf,fill=triPerf!9,rounded corners=2pt,
+    minimum height=.55cm,minimum width=3.85cm},
+  inferred/.style={nodefont,draw=Accent,dashed,fill=Accent!5,rounded corners=2pt,
+    minimum height=.72cm,minimum width=3.85cm}]
+  \node[known] (q) at (0,0) {Ordered input queue};
+  \node[measured] (a) at (0,-.70) {Scheduling admission: $W=64$};
+  \node[known] (w) at (0,-1.40) {Worker ports: out-of-order completion};
+  \node[inferred] (r) at (0,-2.25) {Per-queue ordering state\\Contiguous-prefix retirement};
+  \node[known] (d) at (0,-3.10) {Downstream queue / consumer CQ};
+  \draw[->,thick,darkblue] (q)--(a);
+  \draw[->,thick,darkblue] (a)--(w);
+  \draw[->,thick,darkblue] (w)--node[right,font=\tiny]{FWD}(r);
+  \draw[->,thick,darkblue] (r)--(d);
+  \draw[->,thick,Accent,dashed] (r.east)--++(.30,0)|-(a.east);
+  \node[font=\tiny,text=Accent,anchor=west,rotate=90] at (2.28,-2.23) {Reuse feedback};
+\end{tikzpicture}}
+
+\title[{Reverse Engineering Intel DLB 2.0: Performance and Ordering Resources}]{{Reverse Engineering Intel DLB 2.0: Performance and Ordering Resources}}
 % Replace the illustrative names, majors, and degree levels with your team.
 \author[ECE 492/592]{Preet Patel (CE, UG)\\[2pt]Ian Ongwacho (ECE, UG)}
 \institute{Microarchitecture Reverse Engineering \& Security\\North Carolina State University}
@@ -185,60 +234,92 @@ Matched rate: 700,667 events/s, zero drops. Latency measured in separate runs;
 forward latency excludes first-queue waiting. Package energy includes shared-host activity.\par}
 \vspace{0.12cm}
 \card{What this establishes}{Ordering checks passed at 1--16 workers.
-Queueing and priority differences must be controlled before inferring reorder-buffer behavior.
-\textbf{No vulnerability or physical buffer capacity established yet.}}
+Queueing and priority differences must be controlled before inferring reorder-buffer behavior.}
 % Sources: results/research-20261128-sweep/runs.json (primary, eligible, p, w4, b1);
 % results/research-20261129-controlled/runs.json (p, below_common, seven pairs).
 % Throughput and energy use throughput runs; forwarding latency uses latency runs.
 % Values are arithmetic run means; these batches are not pooled.
 \note{%
-  \talkpoint{\textbf{About 35--40 seconds.} I verified ordering and compared throughput, latency, and package energy. With four workers, DLB delivered 2.2 times the saturated throughput and used 54 percent less energy per event. But bundled forwarding latency was worse; its measurement excludes initial waiting and changes priorities. My custom equal-rate test measured 1.88 versus 1.49 microseconds end to end, with no drops. This gives us a baseline for reverse engineering, not evidence of a vulnerability.}
+  \talkpoint{\textbf{About 35--40 seconds.} I verified ordering and compared throughput, latency, and package energy. With four workers, DLB delivered 2.2 times the saturated throughput and used 54 percent less energy per event. But bundled forwarding latency was worse; its measurement excludes initial waiting and changes priorities. My custom equal-rate test measured 1.88 versus 1.49 microseconds end to end, with no drops.}
 }
 \end{frame}
 
+
+% ===== IAN -- local layout and speaker notes =====
+% Stay in the existing Method section: do not create a duplicate section.
+{
+\setbeamertemplate{frametitle}{\vspace{0.16cm}\usebeamerfont{frametitle}\insertframetitle\par\vspace{0.06cm}{\color{Accent}\rule{0.55cm}{1.1pt}}\par}
+
+
 \begin{frame}[t,label=results]
-\frametitle{[State one result in a sentence.]}
-\smallskip
-\begin{block}{Example wording}
-we did the first analysis of y... We found that (one insightful result)
+\frametitle{DLB reclaims ordering capacity in contiguous prefixes}
+\begin{block}{Method: controlled delayed completions (EXP 0--4)}
+Hold the oldest event, forward later events, and probe worker reception.
+Compare unordered controls and two resource profiles on DLB 2.0.
 \end{block}
-\vspace{0.14cm}
-\begin{columns}[c,onlytextwidth]
-\begin{column}{.48\textwidth}
-\begin{itemize}\setlength\itemsep{0.18cm}
-\item latency of X instruction  grows with operand Hamming weight...
-\item Or Amx power for zero is zero so it skips zero,
-\item or hallucination correlates with power consumption or cache misses
-\item or IAA pipeline has a binary search design to accelerate search in large DBs or a
-\end{itemize}
-\end{column}
-\begin{column}{.50\textwidth}\centering
-\weightsweep\plotcaption{Illustrative data for a 64-bit operand.}
-\end{column}\end{columns}
+\vspace{.06cm}
+\begin{columns}[T,onlytextwidth]
+  \begin{column}{.49\textwidth}
+    \small
+    \begin{itemize}\setlength\itemsep{.10cm}
+      \item \textbf{Order recovery:} original enqueue order restored.
+      \item \textbf{Capacity:} 64 positions; event 65 stalls at reception.
+      \item \textbf{Partitioning:} two independent windows (128 positions).
+      \item \textbf{Reclamation:} $K$ completed prefix events permit $K$ new events, even before downstream consumption.
+    \end{itemize}
+  \end{column}
+  \begin{column}{.49\textwidth}\centering
+    \reclaimsweep
+    \plotcaption{EXP 3: all 24 observations matched the model across two resource profiles. $K$ includes the head.}
+  \end{column}
+\end{columns}
+\vspace{.12cm}
+{\scriptsize\color{Muted}Artemisia: Xeon Gold 5420+, Intel libdlb, /dev/dlb1. Configured capacity is documented; reclamation and independent progress were measured.\par}
 \note{%
-  \talkpoint{We tested [hypothesis] by varying [one factor] on [platform].}
-  \talkpoint{We held [control] fixed and measured [quantity and units].}
-  \talkpoint{The clearest comparison is [value A] versus [value B].}
-  \talkpoint{This result suggests [interpretation] under the conditions we tested.}
+  For my part of the project, I focused on reverse engineering the reorder mechanism inside Intel DLB 2.0. I deliberately held the oldest event while forwarding later events, using separate worker ports controlled by one thread.
+  \par\medskip
+  First, we confirmed that DLB restores the original enqueue order. We also verified the configured 64-event ordering window. The 65th event could be submitted, but it could not reach a worker until ordering capacity became available. The unordered control did not have this limit.
+  \par\medskip
+  We then tested two queues and found that each maintained its own 64-event window. One queue could continue processing while the other remained blocked.
+  \par\medskip
+  The graph shows our main finding. When we held events zero and eight, forwarding event zero made exactly eight more events schedulable. The same relationship held for one, sixteen and thirty-two events. Separate probes also showed that capacity could be reused before the downstream consumer received or released any results.
 }
 \end{frame}
+
+% ===== IAN -- reconstruction, timing and progress plan =====
 \section{End-to-End Attack / Application in Progress Plan and Setup}
 \begin{frame}[t,label=experiments]
-\frametitle{What would count as success?}
-\smallskip
-\begin{block}{Example threat models}
-\begin{itemize}\setlength\itemsep{0.20cm}
-\item We plan to build an end-to-end, hardware-assisted hallucination detector that uses a novel side channel. We will test whether it can still detect hallucinations when an AI agent adds dummy tokens to equalize output lengths and fool the detector.
-\item or vicitm is encrypting X with  QAT similar to paper X (cite breach and conqure) we plan to see if our attacker can leaks the key with cache traces or end to end timing...
-\end{itemize}
-\end{block}
-\smallskip
-We will report \textbf{metric C} (e.g., detection accuracy, AUC, leakage rate, success rate, or stealth compared to Flush+Reload) and one concrete example.
+\frametitle{A reusable per-queue ordering window explains our results}
+\begin{columns}[T,onlytextwidth]
+  \begin{column}{.47\textwidth}\centering
+    \vspace{.10cm}
+    \resizebox{.88\linewidth}{!}{\robdiagram}
+    \plotcaption{Blue: documented; green: measured; dashed red: inferred. Intel patent Fig.~22; EXP 0--5.}
+  \end{column}
+  \begin{column}{.51\textwidth}
+    \begin{block}{Measured behavior (EXP 4--5)}
+      \begin{itemize}\setlength\itemsep{.07cm}
+        \item 2,400 sliding advances matched $R(K)=K$; correct 10,000-event runs.
+        \item $\sim$0.78 $\mu$s scheduling recovery; $\sim$1 $\mu$s first delivery (medians).
+        \item Batched drain (64 events): 9.0 vs. 43.3 events/$\mu$s (CQ 8 vs. 32 profiles).
+      \end{itemize}
+    \end{block}
+    \begin{block}{Next: application and security}
+      Validate with an application; compare synthetic workloads alone and under contention. No leakage demonstrated yet.
+    \end{block}
+  \end{column}
+\end{columns}
+\vspace{.12cm}
+{\scriptsize\color{Muted}Limits: physical storage, counter width and internal retirement width unknown. Timings include software observation and possible cross-NUMA overhead.\par}
 \note{%
-  \talkpoint{In our scenario, [observer] can see [observable] while [protected information] stays private.}
-  \talkpoint{We will compare [test condition] with [baseline].}
-  \talkpoint{Our success metric is [metric], and a successful trial means [criterion].}
-  \talkpoint{One case we will walk through is [input], its expected outcome, and what we actually observe.}
+  Based on these findings, we reconstructed a logical model of the reorder mechanism. The diagram shows how events enter an ordered queue, are scheduled to workers, and then return through the reordering logic. The dashed red feedback path represents our inferred mechanism for reclaiming ordering capacity.
+  \par\medskip
+  We tested 2,400 sliding-window advances, and every advance reclaimed the expected number of positions. Workloads of 10,000 events also maintained correct ordering. This supports a continuously reusable logical window.
+  \par\medskip
+  In our timing experiments, a blocked worker event became receivable about 0.78 microseconds after the oldest event's forward call returned. First downstream delivery took about one microsecond. The larger resource profile increased the observed batched drain rate from nine to about forty-three events per microsecond. Similar rates in the control paths show that this is not a direct measurement of internal retirement bandwidth.
+  \par\medskip
+  Our next step is application validation and controlled resource-interference testing. We have not yet demonstrated information leakage or identified the exact physical buffer layout.
 }
 \end{frame}
+}
 \end{document}
